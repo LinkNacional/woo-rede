@@ -1,3 +1,8 @@
+# 5.6.2 - 30/11/26
+* Ajuste: o máximo de parcelas passa a ser um campo livre (`number`, 1 a 99) nos gateways Rede Crédito e Rede Débito, em vez de uma lista fixa (12x no crédito e 24x no débito). O plugin deixou de impor o próprio teto; quem limita a parcela aceita é o credenciamento (PV) na Rede, na hora da transação. O limite salvo é travado em 99 mesmo que a option venha maior.
+* Ajuste: a descrição abaixo do campo alerta que o teto vem do PV (afiliação) e pode variar conforme as configurações da conta na Rede.
+* Correção: o checkout em Blocos (crédito e débito) respeita o mesmo teto de 1 a 99 do checkout por shortcode, em vez de repassar a option crua.
+
 # 5.6.1 - 25/11/26
 * Correção: os juros do parcelamento ficavam travados na taxa de 1x nos gateways Rede Crédito e Rede Débito, qualquer que fosse a parcela escolhida. Ao remover o maxiPago na 5.6.0 saíram o `}` de `resetInstallmentSelects()` e a declaração de `lknRedeDebitCardRender()` em `wooRedeDebit.js` (e de `lknRedeCreditCardRender()` em `wooRedeCredit.js`); o script morria com `ReferenceError` antes de registrar o listener da parcela, então a sessão nunca era atualizada. Agora a troca de parcela volta a gravar a sessão e o checkout aplica a taxa correta de 1x a 12x.
 * Novo: cobertura de testes para o parcelamento dos dois gateways (JS executando os arquivos reais em DOM simulado e PHP validando o contrato do AJAX `lkn_update_installment_session`), além do workflow que roda a suíte em push e pull request.
