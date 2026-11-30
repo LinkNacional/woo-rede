@@ -5,7 +5,7 @@ Donate link: https://www.linknacional.com/wordpress/plugins/
 Tags: rede, pix, cartao credito, itau, pagamento  
 Requires at least: 6.0
 Tested up to: 7.1  
-Stable tag: 5.6.1
+Stable tag: 5.6.2
 Requires PHP: 8.2
 License: GPL-3.0+  
 License URI: http://www.gnu.org/licenses/gpl-3.0.txt
@@ -126,6 +126,11 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 ---
 
 == Changelog ==
+
+### 5.6.2 - 2026-11-30
+* Tweak: the maximum installments setting is now a free `number` field (1 to 99) on the Rede Credit and Rede Debit gateways, instead of a fixed list (12x on credit and 24x on debit). The plugin no longer imposes its own cap; the installment ceiling is enforced by the Rede affiliation (PV) at transaction time. A saved value is clamped to 99 even if the option holds more.
+* Tweak: the description below the field warns that the ceiling comes from the PV (affiliation) and may vary according to the account settings on Rede.
+* Fix: the Blocks checkout (credit and debit) now honors the same 1-to-99 ceiling as the shortcode checkout, instead of passing the raw option through.
 
 ### 5.6.1 - 2026-11-25
 * Fixed: installment interest was locked to the 1x rate on the Rede Credit and Rede Debit gateways, regardless of the installment chosen. Removing MaxiPago in 5.6.0 also removed the closing `}` of `resetInstallmentSelects()` and the `lknRedeDebitCardRender()` declaration in `wooRedeDebit.js` (and `lknRedeCreditCardRender()` in `wooRedeCredit.js`), so the script died before registering the installment listener and the session was never updated. Switching installments now updates the session again and checkout applies the correct 1x to 12x rate.
@@ -340,6 +345,9 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 ---
 
 == Upgrade Notice ==
+
+### 5.6.2 - 2026-11-30
+* Lets you set the maximum installments freely (1 to 99) on the Rede Credit and Debit gateways, with the real ceiling enforced by your Rede PV.
 
 ### 5.6.1 - 2026-11-25
 * Fixes installments being charged at the 1x interest rate on the Rede Credit and Rede Debit gateways. Update to restore the correct rate for every installment.

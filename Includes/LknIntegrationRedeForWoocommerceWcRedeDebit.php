@@ -1235,24 +1235,22 @@ final class LknIntegrationRedeForWoocommerceWcRedeDebit extends LknIntegrationRe
             ),
         );
         
-        // Field to define maximum number of installments with dynamic options
-        $parcels_options = array();
-        for ($i = 1; $i <= 24; $i++) {
-            // translators: %d is the number of installments
-            $parcels_options[$i] = sprintf(__('%dx', 'woo-rede'), $i);
-        }
-
+        // Campo livre para o máximo de parcelas. O lojista digita o limite que
+        // quiser; valores acima do credenciamento são recusados pela própria
+        // Rede na transação. A descrição alerta que o teto vem do PV e pode
+        // variar conforme a configuração da conta na Rede.
         $this->form_fields['max_parcels_number'] = array(
             'title' => __('Maximum Number of Installments (Credit Cards Only)', 'woo-rede'),
-            'type' => 'select',
+            'type' => 'number',
             'desc_tip' => esc_attr__('Credit cards only - debit always uses single payment.', 'woo-rede'),
-            'options' => $parcels_options,
             'custom_attributes' => array(
                 'data-merge-top' => 'true',
-                // translators: %d is the number of installments
-                'data-title-description' => esc_attr__('Maximum number of installments available for credit card transactions. Debit cards are always processed in a single payment.', 'woo-rede')
+                'min' => '1',
+                'max' => '99',
+                'step' => '1',
+                'data-title-description' => esc_attr__('Choose the maximum number of installments per order.', 'woo-rede')
             ),
-            'description' => __('Select the maximum number of installments allowed for credit card payments (up to 24). This setting does not affect debit card transactions, which are always processed as single payments.', 'woo-rede'),
+            'description' => esc_attr__('The maximum accepted by Rede is defined by your PV (affiliation) and may vary according to your account settings on Rede.', 'woo-rede'),
             'default' => '12',
         );
         
@@ -2324,6 +2322,11 @@ final class LknIntegrationRedeForWoocommerceWcRedeDebit extends LknIntegrationRe
 
             $min_value = (float) $installments_result['min_value'];
             $max_parcels = (int) $installments_result['max_parcels'];
+
+            // Teto absoluto do plugin: no máximo 99 parcelas, mesmo que a option
+            // salva traga um valor maior. O limite real de cada credenciamento
+            // continua sendo aplicado pela própria Rede na transação.
+            $max_parcels = min(99, $max_parcels);
 
             // Limita ao menor valor de parcelas permitido entre os produtos do carrinho
             if (function_exists('WC') && WC()->cart && !WC()->cart->is_empty()) {

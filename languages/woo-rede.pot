@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-3.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Integration Rede Itaú for WooCommerce — Payment PIX, Credit Card and Debit 5.6.1\n"
+"Project-Id-Version: Integration Rede Itaú for WooCommerce — Payment PIX, Credit Card and Debit 5.6.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woo-rede\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -4090,10 +4090,6 @@ msgstr ""
 msgid "Enter the minimum value each installment must have."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:480
-msgid "Define the maximum number of credit installments."
-msgstr ""
-
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:483
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:576
 msgid "Choose the maximum number of installments per order."
@@ -4487,15 +4483,6 @@ msgstr ""
 msgid "Credit cards only - debit always uses single payment."
 msgstr ""
 
-#. translators: %d is the number of installments
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1253
-msgid "Maximum number of installments available for credit card transactions. Debit cards are always processed in a single payment."
-msgstr ""
-
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1255
-msgid "Select the maximum number of installments allowed for credit card payments (up to 24). This setting does not affect debit card transactions, which are always processed as single payments."
-msgstr ""
-
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1272
 msgid "Defines whether the installment will apply interest or offer a discount. Save to load more settings."
 msgstr ""
@@ -4884,4 +4871,17 @@ msgstr ""
 
 #: Public/LknIntegrationRedeForWoocommercePublic.php:103
 msgid "Loading price..."
+msgstr ""
+
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:466
+msgid "The maximum number of installments comes from your Rede affiliation (PV) and may vary according to your account settings on Rede."
+msgstr ""
+
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:471
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1252
+msgid "The maximum number of installments is defined by your Rede affiliation (PV) and may vary according to your account settings on Rede."
+msgstr ""
+
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:465
+msgid "The maximum accepted by Rede is defined by your PV (affiliation) and may vary according to your account settings on Rede."
 msgstr ""

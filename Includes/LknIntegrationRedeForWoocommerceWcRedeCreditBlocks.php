@@ -62,14 +62,16 @@ final class LknIntegrationRedeForWoocommerceWcRedeCreditBlocks extends AbstractP
     {
         $cart_total = LknIntegrationRedeForWoocommerceHelper::getCartTotal();
         $settings = get_option('woocommerce_rede_credit_settings');
-        $maxParcels = $settings['max_parcels_number'];
-        $minParcelValue = (float) $settings['min_parcels_value'];
+        // Mesmo teto do checkout por shortcode: 1..99, default 12. O limite
+        // real de cada PV continua sendo aplicado pela Rede na transação.
+        $maxParcels = min(99, max(1, (int) ($settings['max_parcels_number'] ?? 12)));
+        $minParcelValue = (float) ($settings['min_parcels_value'] ?? 5);
 
         $phpArray = array(
             'title' => $this->gateway->title,
             'description' => $this->gateway->description,
             'nonceRedeCredit' => wp_create_nonce('redeCardNonce'),
-            'minInstallmentsRede' => get_option('woocommerce_rede_credit_settings')['min_parcels_value'],
+            'minInstallmentsRede' => $minParcelValue,
             'maxInstallmentsRede' => $maxParcels,
             'cartTotal' => $cart_total,
             // Cartão animado (grátis) — default ligado.

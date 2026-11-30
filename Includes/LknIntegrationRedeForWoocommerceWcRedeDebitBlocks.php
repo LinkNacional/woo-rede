@@ -136,7 +136,8 @@ final class LknIntegrationRedeForWoocommerceWcRedeDebitBlocks extends AbstractPa
             'hideCardTypeSelector' => LknIntegrationRedeForWoocommerceHelper::isHideCardTypeSelectorEnabled($this->name) ? 'yes' : 'no',
             // Recurso PRO: ocultar o campo do titular no checkout em Blocos.
             'hideCardholderName' => $this->gateway->isCardholderNameDisabled() ? 'yes' : 'no',
-            'maxParcels' => $this->gateway->get_option('max_parcels_number', '12'),
+            // Mesmo teto do checkout por shortcode: 1..99, default 12.
+            'maxParcels' => min(99, max(1, (int) $this->gateway->get_option('max_parcels_number', '12'))),
             'minParcelsValue' => $this->gateway->get_option('min_parcels_value', '5'),
             '3dsTemplateStyle' => LknIntegrationRedeForWoocommerceHelper::get3dsTemplateStyle($this->name),
             // Botão de finalizar custom = recurso PRO (controla a renderização do
