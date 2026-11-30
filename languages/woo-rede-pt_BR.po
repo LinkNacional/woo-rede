@@ -4458,10 +4458,6 @@ msgstr ""
 msgid "Enter the minimum value each installment must have."
 msgstr "Insira o valor mínimo que cada parcela deve ter."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:480
-msgid "Define the maximum number of credit installments."
-msgstr "Defina o número máximo de parcelas de crédito."
-
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:483
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:576
 msgid "Choose the maximum number of installments per order."
@@ -5503,3 +5499,21 @@ msgstr "% de juros"
 #: Public/LknIntegrationRedeForWoocommercePublic.php:103
 msgid "Loading price..."
 msgstr "Carregando preço..."
+
+
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:465
+msgid "Define the maximum number of credit installments offered at checkout. The maximum accepted by Rede is defined by your PV (affiliation) and may vary according to your account settings on Rede. Choose a value within the limit enabled for your store."
+msgstr "Defina o número máximo de parcelas de crédito oferecidas no checkout. O máximo aceito pela Rede é definido pelo seu PV (afiliação) e pode variar conforme as configurações da sua conta na Rede. Escolha um valor dentro do limite habilitado para sua loja."
+
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:466
+msgid "The maximum number of installments comes from your Rede affiliation (PV) and may vary according to your account settings on Rede."
+msgstr "O número máximo de parcelas vem da sua afiliação Rede (PV) e pode variar conforme as configurações da sua conta na Rede."
+
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:471
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1252
+msgid "The maximum number of installments is defined by your Rede affiliation (PV) and may vary according to your account settings on Rede."
+msgstr "O número máximo de parcelas é definido pela sua afiliação Rede (PV) e pode variar conforme as configurações da sua conta na Rede."
+
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1254
+msgid "Select the maximum number of installments allowed for credit card payments. The maximum accepted by Rede is defined by your PV (affiliation) and may vary according to your account settings on Rede. This setting does not affect debit card transactions, which are always processed as single payments."
+msgstr "Selecione o número máximo de parcelas permitido para pagamentos com cartão de crédito. O máximo aceito pela Rede é definido pelo seu PV (afiliação) e pode variar conforme as configurações da sua conta na Rede. Esta configuração não afeta transações com cartão de débito, que são sempre processadas como pagamento único."
