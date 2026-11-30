@@ -1236,9 +1236,9 @@ final class LknIntegrationRedeForWoocommerceWcRedeDebit extends LknIntegrationRe
         );
         
         // Campo livre para o máximo de parcelas. O lojista digita o limite que
-        // quiser (1 a 99); valores acima do credenciamento são recusados pela
-        // própria Rede na transação. As opções de checkout são geradas até
-        // `getInstallments()`, que trava o teto em 99.
+        // quiser; valores acima do credenciamento são recusados pela própria
+        // Rede na transação. A descrição alerta que o teto vem do PV e pode
+        // variar conforme a configuração da conta na Rede.
         $this->form_fields['max_parcels_number'] = array(
             'title' => __('Maximum Number of Installments (Credit Cards Only)', 'woo-rede'),
             'type' => 'number',
@@ -1249,9 +1249,9 @@ final class LknIntegrationRedeForWoocommerceWcRedeDebit extends LknIntegrationRe
                 'max' => '99',
                 'step' => '1',
                 // translators: %d is the number of installments
-                'data-title-description' => esc_attr__('Maximum number of installments available for credit card transactions. Debit cards are always processed in a single payment.', 'woo-rede')
+                'data-title-description' => esc_attr__('The maximum number of installments is defined by your Rede affiliation (PV) and may vary according to your account settings on Rede.', 'woo-rede')
             ),
-            'description' => __('Select the maximum number of installments allowed for credit card payments. This setting does not affect debit card transactions, which are always processed as single payments.', 'woo-rede'),
+            'description' => esc_attr__('Select the maximum number of installments allowed for credit card payments. The maximum accepted by Rede is defined by your PV (affiliation) and may vary according to your account settings on Rede. This setting does not affect debit card transactions, which are always processed as single payments.', 'woo-rede'),
             'default' => '12',
         );
         

@@ -316,6 +316,18 @@ check('crédito: max = 99', (string) $creditField['custom_attributes']['max'], '
 check('débito: min = 1', (string) $debitField['custom_attributes']['min'], '1');
 check('débito: max = 99', (string) $debitField['custom_attributes']['max'], '99');
 
+// A descrição precisa alertar que o limite vem do PV e pode variar na Rede.
+check(
+    'crédito: descrição alerta sobre o limite do PV',
+    stripos((string) $creditField['description'], 'PV') !== false && stripos((string) $creditField['description'], 'Rede') !== false,
+    true
+);
+check(
+    'débito: descrição alerta sobre o limite do PV',
+    stripos((string) $debitField['description'], 'PV') !== false && stripos((string) $debitField['description'], 'Rede') !== false,
+    true
+);
+
 echo "\n=== getInstallments() respeita e limita o teto em 99 ===\n";
 $debit99 = installmentsForLimit($DEBIT, 99);
 check('débito: 99x gera 99 opções', count($debit99), 99);

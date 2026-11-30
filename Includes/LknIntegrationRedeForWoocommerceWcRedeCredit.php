@@ -462,13 +462,13 @@ final class LknIntegrationRedeForWoocommerceWcRedeCredit extends LknIntegrationR
                 'title' => esc_attr__('Max installments', 'woo-rede'),
                 'type' => 'number',
                 'default' => '12',
-                'description' => esc_attr__('Define the maximum number of credit installments.', 'woo-rede'),
-                'desc_tip' => esc_attr__('Set the maximum number of installments allowed in credit transactions.', 'woo-rede'),
+                'description' => esc_attr__('Define the maximum number of credit installments offered at checkout. The maximum accepted by Rede is defined by your PV (affiliation) and may vary according to your account settings on Rede. Choose a value within the limit enabled for your store.', 'woo-rede'),
+                'desc_tip' => esc_attr__('The maximum number of installments comes from your Rede affiliation (PV) and may vary according to your account settings on Rede.', 'woo-rede'),
                 'custom_attributes' => array(
                     'min' => '1',
                     'max' => '99',
                     'step' => '1',
-                    'data-title-description' => esc_attr__('Choose the maximum number of installments per order.', 'woo-rede')
+                    'data-title-description' => esc_attr__('The maximum number of installments is defined by your Rede affiliation (PV) and may vary according to your account settings on Rede.', 'woo-rede')
                 )
             ),
 
