@@ -1248,10 +1248,9 @@ final class LknIntegrationRedeForWoocommerceWcRedeDebit extends LknIntegrationRe
                 'min' => '1',
                 'max' => '99',
                 'step' => '1',
-                // translators: %d is the number of installments
-                'data-title-description' => esc_attr__('The maximum number of installments is defined by your Rede affiliation (PV) and may vary according to your account settings on Rede.', 'woo-rede')
+                'data-title-description' => esc_attr__('Choose the maximum number of installments per order.', 'woo-rede')
             ),
-            'description' => esc_attr__('Select the maximum number of installments allowed for credit card payments. The maximum accepted by Rede is defined by your PV (affiliation) and may vary according to your account settings on Rede. This setting does not affect debit card transactions, which are always processed as single payments.', 'woo-rede'),
+            'description' => esc_attr__('The maximum accepted by Rede is defined by your PV (affiliation) and may vary according to your account settings on Rede.', 'woo-rede'),
             'default' => '12',
         );
         

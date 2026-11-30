@@ -4873,11 +4873,6 @@ msgstr ""
 msgid "Loading price..."
 msgstr ""
 
-
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:465
-msgid "Define the maximum number of credit installments offered at checkout. The maximum accepted by Rede is defined by your PV (affiliation) and may vary according to your account settings on Rede. Choose a value within the limit enabled for your store."
-msgstr ""
-
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:466
 msgid "The maximum number of installments comes from your Rede affiliation (PV) and may vary according to your account settings on Rede."
 msgstr ""
@@ -4887,6 +4882,6 @@ msgstr ""
 msgid "The maximum number of installments is defined by your Rede affiliation (PV) and may vary according to your account settings on Rede."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1254
-msgid "Select the maximum number of installments allowed for credit card payments. The maximum accepted by Rede is defined by your PV (affiliation) and may vary according to your account settings on Rede. This setting does not affect debit card transactions, which are always processed as single payments."
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:465
+msgid "The maximum accepted by Rede is defined by your PV (affiliation) and may vary according to your account settings on Rede."
 msgstr ""
