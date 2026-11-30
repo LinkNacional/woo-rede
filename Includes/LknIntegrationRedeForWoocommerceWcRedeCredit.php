@@ -460,26 +460,14 @@ final class LknIntegrationRedeForWoocommerceWcRedeCredit extends LknIntegrationR
             ),
             'max_parcels_number' => array(
                 'title' => esc_attr__('Max installments', 'woo-rede'),
-                'type' => 'select',
-                'class' => 'wc-enhanced-select',
+                'type' => 'number',
                 'default' => '12',
-                'options' => array(
-                    '1' => '1x',
-                    '2' => '2x',
-                    '3' => '3x',
-                    '4' => '4x',
-                    '5' => '5x',
-                    '6' => '6x',
-                    '7' => '7x',
-                    '8' => '8x',
-                    '9' => '9x',
-                    '10' => '10x',
-                    '11' => '11x',
-                    '12' => '12x',
-                ),
                 'description' => esc_attr__('Define the maximum number of credit installments.', 'woo-rede'),
                 'desc_tip' => esc_attr__('Set the maximum number of installments allowed in credit transactions.', 'woo-rede'),
                 'custom_attributes' => array(
+                    'min' => '1',
+                    'max' => '99',
+                    'step' => '1',
                     'data-title-description' => esc_attr__('Choose the maximum number of installments per order.', 'woo-rede')
                 )
             ),
@@ -612,6 +600,11 @@ final class LknIntegrationRedeForWoocommerceWcRedeCredit extends LknIntegrationR
 
         $min_value = (float) $installments_result['min_value'];
         $max_parcels = (int) $installments_result['max_parcels'];
+
+        // Teto absoluto do plugin: no máximo 99 parcelas, mesmo que a option salva
+        // traga um valor maior (ex.: HTML manipulado). O limite real de cada
+        // credenciamento continua sendo aplicado pela própria Rede na transação.
+        $max_parcels = min(99, $max_parcels);
 
         // Limita ao menor valor de parcelas permitido entre os produtos do carrinho
         if (function_exists('WC') && WC()->cart && !WC()->cart->is_empty()) {
