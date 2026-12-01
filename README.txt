@@ -5,7 +5,7 @@ Donate link: https://www.linknacional.com/wordpress/plugins/
 Tags: rede, pix, cartao credito, itau, pagamento  
 Requires at least: 6.0
 Tested up to: 7.1  
-Stable tag: 5.6.2
+Stable tag: 5.6.3
 Requires PHP: 8.2
 License: GPL-3.0+  
 License URI: http://www.gnu.org/licenses/gpl-3.0.txt
@@ -126,6 +126,13 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 ---
 
 == Changelog ==
+
+### 5.6.3 - 2026-12-01
+* Tweak: the plugin is now called "Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit", following the migration from e.Rede to Itaú Checkout. The slug (`woo-rede`), the text domain and the wp.org tags stay the same, so translations and updates keep working.
+* Tweak: the PRO plugin follows the new name ("Rede Itaú Checkout for WooCommerce PRO").
+
+### 5.6.3 - 2026-12-01
+* Renames the plugin to Rede Itaú Checkout for WooCommerce, following the e.Rede to Itaú Checkout migration. Settings, slug, text domain and gateway behavior stay the same.
 
 ### 5.6.2 - 2026-11-30
 * Tweak: the maximum installments setting is now a free `number` field (1 to 99) on the Rede Credit and Rede Debit gateways, instead of a fixed list (12x on credit and 24x on debit). The plugin no longer imposes its own cap; the installment ceiling is enforced by the Rede affiliation (PV) at transaction time. A saved value is clamped to 99 even if the option holds more.

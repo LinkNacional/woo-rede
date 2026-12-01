@@ -1,3 +1,7 @@
+# 5.6.3 - 01/12/26
+* Ajuste: o plugin passa a se chamar "Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit", acompanhando a migração do e.Rede para o Itaú Checkout. O slug (`woo-rede`), o text domain e as tags do wp.org continuam os mesmos, então traduções e atualizações não quebram.
+* Ajuste: o plugin PRO acompanha o novo nome ("Rede Itaú Checkout for WooCommerce PRO").
+
 # 5.6.2 - 30/11/26
 * Ajuste: o máximo de parcelas passa a ser um campo livre (`number`, 1 a 99) nos gateways Rede Crédito e Rede Débito, em vez de uma lista fixa (12x no crédito e 24x no débito). O plugin deixou de impor o próprio teto; quem limita a parcela aceita é o credenciamento (PV) na Rede, na hora da transação. O limite salvo é travado em 99 mesmo que a option venha maior.
 * Ajuste: a descrição abaixo do campo alerta que o teto vem do PV (afiliação) e pode variar conforme as configurações da conta na Rede.
