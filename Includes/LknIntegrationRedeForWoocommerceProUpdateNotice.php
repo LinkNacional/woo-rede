@@ -245,8 +245,8 @@ final class LknIntegrationRedeForWoocommerceProUpdateNotice
             self::NONCE_DISMISS
         );
 
-        $free_name = __('Integration Rede Itaú for WooCommerce', 'woo-rede');
-        $pro_name = __('Integration Rede Itaú for WooCommerce PRO', 'woo-rede');
+        $free_name = __('Rede Itaú Checkout for WooCommerce', 'woo-rede');
+        $pro_name = __('Rede Itaú Checkout for WooCommerce PRO', 'woo-rede');
         $min_version = $this->min_pro_version();
         ?>
         <div class="wrap lkn-pro-update-screen" data-lkn-pro-screen="<?php echo esc_attr(self::SCREEN_SLUG); ?>">
@@ -330,8 +330,8 @@ final class LknIntegrationRedeForWoocommerceProUpdateNotice
         }
 
         $nonce = wp_create_nonce(self::NONCE_DISMISS);
-        $free_name = __('Integration Rede Itaú for WooCommerce', 'woo-rede');
-        $pro_name = __('Integration Rede Itaú for WooCommerce PRO', 'woo-rede');
+        $free_name = __('Rede Itaú Checkout for WooCommerce', 'woo-rede');
+        $pro_name = __('Rede Itaú Checkout for WooCommerce PRO', 'woo-rede');
         ?>
         <div class="notice notice-warning is-dismissible lkn-pro-notice lkn-pro-notice--update"
             data-lkn-pro-screen="<?php echo esc_attr(self::SCREEN_SLUG); ?>"
@@ -494,7 +494,7 @@ final class LknIntegrationRedeForWoocommerceProUpdateNotice
      */
     private function script_data(string $show_on_load = '', string $error_message = ''): array
     {
-        $plugin_name = __('Integration Rede Itaú for WooCommerce', 'woo-rede');
+        $plugin_name = __('Rede Itaú Checkout for WooCommerce', 'woo-rede');
 
         return array(
             'ajaxurl' => admin_url('admin-ajax.php'),

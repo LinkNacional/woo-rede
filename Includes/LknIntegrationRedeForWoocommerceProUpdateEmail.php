@@ -68,7 +68,7 @@ final class LknIntegrationRedeForWoocommerceProUpdateEmail
 
         $subject = sprintf(
             '[%s] %s',
-            __('Integration Rede Itaú for WooCommerce', 'woo-rede'),
+            __('Rede Itaú Checkout for WooCommerce', 'woo-rede'),
             __('Notice: important PRO plugin update', 'woo-rede')
         );
 
@@ -145,8 +145,8 @@ final class LknIntegrationRedeForWoocommerceProUpdateEmail
     private function build_email_body(): string
     {
         $site_name = esc_html(get_bloginfo('name'));
-        $free_name = __('Integration Rede Itaú for WooCommerce', 'woo-rede');
-        $pro_name = __('Integration Rede Itaú for WooCommerce PRO', 'woo-rede');
+        $free_name = __('Rede Itaú Checkout for WooCommerce', 'woo-rede');
+        $pro_name = __('Rede Itaú Checkout for WooCommerce PRO', 'woo-rede');
         $min_version = $this->min_pro_version();
         $plugins_url = esc_url(admin_url('plugins.php'));
 

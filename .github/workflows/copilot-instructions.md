@@ -1,4 +1,4 @@
-# Integration Rede Itaú for WooCommerce — Development Guidelines
+# Rede Itaú Checkout for WooCommerce — Development Guidelines
 
 ## Plugin Overview
 

@@ -2,21 +2,21 @@
 # This file is distributed under the GPL-3.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Integration Rede Itaú for WooCommerce — Payment PIX, Credit Card and Debit 5.6.2\n"
+"Project-Id-Version: Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit 5.6.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woo-rede\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-25T13:07:03+00:00\n"
+"POT-Creation-Date: 2026-12-01T17:19:59+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: woo-rede\n"
 
 #. Plugin Name of the plugin
 #: integration-rede-for-woocommerce.php
-msgid "Integration Rede Itaú for WooCommerce — Payment PIX, Credit Card and Debit"
+msgid "Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit"
 msgstr ""
 
 #. Description of the plugin
@@ -185,7 +185,7 @@ msgstr ""
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeAbstract.php:129
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeAbstract.php:137
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:251
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:83
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:85
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:743
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1221
 #: Includes/templates/creditCard/redePaymentCreditForm.php:225
@@ -393,9 +393,9 @@ msgstr ""
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:721
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:736
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:739
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:637
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:108
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2349
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:630
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:110
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2352
 #, php-format
 msgid "%1$dx of %2$s"
 msgstr ""
@@ -429,7 +429,7 @@ msgstr ""
 #: Includes/LknIntegrationRedeForWoocommerce.php:840
 #: Includes/LknIntegrationRedeForWoocommerce.php:874
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:718
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:84
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:86
 msgid "interest-free"
 msgstr ""
 
@@ -1260,7 +1260,7 @@ msgid "cardNumber: Invalid parameter format"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:237
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1880
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1878
 msgid "cardNumber: Required parameter missing"
 msgstr ""
 
@@ -1954,7 +1954,7 @@ msgid "Cardholder successfully authenticated"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:418
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2080
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2078
 msgid "Authentication not required"
 msgstr ""
 
@@ -1971,7 +1971,7 @@ msgid "Cardholder not registered in the issuer's authentication program"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:422
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2084
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2082
 msgid "Transaction request with authentication received. Redirect URL sent"
 msgstr ""
 
@@ -2024,7 +2024,7 @@ msgid "urls: Required parameter missing (kind/threeDSecureSuccess)"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:435
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2097
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2095
 msgid "ChallengePreference: Invalid parameter format"
 msgstr ""
 
@@ -2081,38 +2081,38 @@ msgid "ScreenWidth: Invalid parameter size"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:449
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2111
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2109
 msgid "ColorDepth: Invalid parameter format"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:450
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2112
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2110
 msgid "DeviceType3ds: Invalid parameter format"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:451
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2113
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2111
 msgid "JavaEnabled: Invalid parameter format"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:452
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2114
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2112
 msgid "Language: Invalid parameter format"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:453
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2115
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2113
 msgid "TimeZoneOffset: Invalid parameter format"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:454
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2116
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2114
 msgid "ScreenHeight: Invalid parameter format"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:455
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2110
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2117
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2108
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2115
 msgid "ScreenWidth: Invalid parameter format"
 msgstr ""
 
@@ -2431,7 +2431,7 @@ msgid "Buy"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:213
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1533
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1531
 msgid "Checkout"
 msgstr ""
 
@@ -2493,35 +2493,35 @@ msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:263
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:195
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:505
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:493
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1206
 msgid "ABECS standard messages"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:265
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:197
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:507
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:495
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1208
 msgid "Enable ABECS-standard return messages"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:267
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:199
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:509
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:497
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1210
 msgid "Use the official e.Rede (ABECS) return messages instead of the default messages."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:268
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:200
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:510
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:498
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1211
 msgid "Default: enabled when the PRO license is active."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:271
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:203
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:513
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:501
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1214
 msgid "Use the official e.Rede (ABECS) return messages. Disable to keep the previous default messages."
 msgstr ""
@@ -2553,7 +2553,7 @@ msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:296
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:168
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:488
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:476
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1050
 msgid "Payment Complete Status"
 msgstr ""
@@ -2594,8 +2594,8 @@ msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:326
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:209
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:520
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1361
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:508
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1359
 msgid "Developer"
 msgstr ""
 
@@ -2616,27 +2616,27 @@ msgid "When enabled, detailed transaction logs will be saved to help troubleshoo
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:357
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:541
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1401
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:529
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1399
 msgid "WhatsApp Support"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:360
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:544
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1404
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:532
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1402
 msgid "Enable Debug Mode and click Save Changes to get quick support via WhatsApp."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:366
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:550
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1410
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:538
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1408
 msgid "Send the settings for this payment method to WordPress Support."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:374
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:248
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:582
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1417
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:570
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1415
 msgid "Transactions"
 msgstr ""
 
@@ -2673,15 +2673,15 @@ msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:517
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:286
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1007
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1796
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1000
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1794
 msgid "Duplicate order attempt."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:521
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:290
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1011
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1800
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1004
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1798
 msgid "This order has already been paid. It is not possible to process the payment again."
 msgstr ""
 
@@ -2692,8 +2692,8 @@ msgstr ""
 #. translators: %s: The original order currency code (e.g., USD, EUR) that was converted to BRL.
 #. translators: %s is the original order currency code (e.g., USD, EUR, etc.)
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:559
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1117
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1934
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1110
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1932
 #, php-format
 msgid "Order currency %s converted to BRL."
 msgstr ""
@@ -2811,7 +2811,7 @@ msgstr ""
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1487
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeAbstract.php:227
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeAbstract.php:243
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1265
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1263
 msgid "Interest"
 msgstr ""
 
@@ -2819,7 +2819,7 @@ msgstr ""
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1488
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeAbstract.php:228
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeAbstract.php:244
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1266
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1264
 msgid "Discount"
 msgstr ""
 
@@ -2845,25 +2845,25 @@ msgid "OAuth token generation failed"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1052
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:82
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:84
 #: Includes/templates/creditCard/redePaymentCreditForm.php:54
 msgid "Name on Card"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1056
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:79
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:81
 #: Includes/templates/creditCard/redePaymentCreditForm.php:97
 msgid "Card Number"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1060
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:80
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:82
 #: Includes/templates/creditCard/redePaymentCreditForm.php:155
 msgid "Card Expiring Date"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1064
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:81
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:83
 #: Includes/templates/creditCard/redePaymentCreditForm.php:190
 msgid "Security Code"
 msgstr ""
@@ -2976,19 +2976,19 @@ msgid "Choose the status for the order after the payment is successfully complet
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1434
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:495
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:483
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1057
 msgid "Processing"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1435
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:496
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:484
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1058
 msgid "Completed"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1436
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:497
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:485
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1059
 msgid "On Hold"
 msgstr ""
@@ -3038,17 +3038,17 @@ msgid "Disables the cardholder name input and uses the billing name instead."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1482
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1261
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1259
 msgid "Installment Settings"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1490
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1270
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1268
 msgid "Allows the user to select discount or interest on credit card installments."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1491
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1269
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1267
 msgid "Select the option interest or discount. Save to continue configuration."
 msgstr ""
 
@@ -3057,7 +3057,7 @@ msgid "Defines whether the installment will apply interest or offer a discount."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1499
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1276
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1274
 msgid "Display interest percentage"
 msgstr ""
 
@@ -3074,7 +3074,7 @@ msgid "Displays the interest percentage at checkout."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1512
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1284
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1282
 msgid "Interest on installments"
 msgstr ""
 
@@ -3083,7 +3083,7 @@ msgid "Allows payment with interest in installments."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1516
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1288
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1286
 msgid "Enable to allow interest to be charged on installment payments."
 msgstr ""
 
@@ -3092,17 +3092,17 @@ msgid "Applies an interest rate to each installment."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1524
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1295
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1293
 msgid "Discount on installments"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1527
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1297
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1295
 msgid "Enable to give a discount when the customer chooses to pay in installments."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1528
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1298
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1296
 msgid "Enables payment with discount on installments."
 msgstr ""
 
@@ -3137,7 +3137,7 @@ msgstr ""
 #. translators: %d: installment count
 #. translators: %d is the number of installments
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1564
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1337
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1335
 #, php-format
 msgid "Interest applied when customer selects to pay in %dx. Leave 0 for no interest."
 msgstr ""
@@ -3153,7 +3153,7 @@ msgstr ""
 #. translators: %d: installment count
 #. translators: %d is the number of installments
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1585
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1354
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1352
 #, php-format
 msgid "Discount applied when customer selects to pay in %dx. Leave 0 for no discount."
 msgstr ""
@@ -3164,7 +3164,7 @@ msgid "Max installments"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1604
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:481
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:466
 msgid "Set the maximum number of installments allowed in credit transactions."
 msgstr ""
 
@@ -3228,7 +3228,7 @@ msgstr ""
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:248
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:333
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:497
-msgid "Integration Rede Itaú for WooCommerce"
+msgid "Rede Itaú Checkout for WooCommerce"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceMaxipagoRemovedNotice.php:103
@@ -3298,7 +3298,7 @@ msgstr ""
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateEmail.php:149
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:249
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:334
-msgid "Integration Rede Itaú for WooCommerce PRO"
+msgid "Rede Itaú Checkout for WooCommerce PRO"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateEmail.php:169
@@ -3509,9 +3509,9 @@ msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixHelper.php:65
 #: Includes/LknIntegrationRedeForWoocommerceWcPixHelper.php:75
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:873
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:879
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:883
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:866
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:872
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:876
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:389
 msgid "Request error: "
 msgstr ""
@@ -3640,82 +3640,82 @@ msgid "Displays the \"Finish and Generate PIX\" button at checkout."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:213
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:525
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1366
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:513
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1364
 msgid "Debug"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:215
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:527
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1368
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:515
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1366
 msgid "Enable debug logs."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:215
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:527
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1368
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:515
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1366
 msgid "See logs"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:217
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:530
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1370
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:518
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1368
 msgid "Enable transaction logging."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:218
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:232
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:529
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1371
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1384
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:517
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1369
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1382
 msgid "Enable this option to log payment requests and responses for troubleshooting purposes."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:220
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:532
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1373
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:520
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1371
 msgid "When enabled, all Rede transactions will be logged."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:227
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:558
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1379
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:546
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1377
 msgid "View Order Log"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:229
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:560
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1381
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:548
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1379
 msgid "Enables viewing the transaction log within the order."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:231
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:563
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1383
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:551
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1381
 msgid "Useful for quickly viewing payment log data without accessing the system log files."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:234
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:565
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1386
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:553
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1384
 msgid "Enable this to show the transaction details for Rede payments directly in each order’s admin panel."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:238
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:569
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1390
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:557
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1388
 msgid "Clear Order Logs"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:242
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:574
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1394
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:562
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1392
 msgid "Use only if you no longer need the Rede transaction logs for past orders."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:243
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:573
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1395
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:561
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1393
 msgid "Click this button to delete all Rede log data stored in orders."
 msgstr ""
 
@@ -4059,7 +4059,7 @@ msgid "Enable to improve the visual experience at checkout."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:445
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebitBlocks.php:163
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebitBlocks.php:164
 #: Includes/templates/admin/lkn-rede-fields-preview.php:89
 #: Includes/templates/debitCard/redePaymentDebitCompactForm.php:71
 #: Includes/templates/debitCard/redePaymentDebitCompactForm.php:75
@@ -4090,123 +4090,129 @@ msgstr ""
 msgid "Enter the minimum value each installment must have."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:483
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:576
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:465
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1253
+msgid "The maximum accepted by Rede is defined by your PV (affiliation) and may vary according to your account settings on Rede."
+msgstr ""
+
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:471
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:564
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1251
 msgid "Choose the maximum number of installments per order."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:491
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:479
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1053
 msgid "Choose what status to set orders after successful payment."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:492
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:480
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1054
 msgid "Select the order status that will be applied when payment is successfully processed."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:500
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:488
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1062
 msgid "Choose the status that approved payments should have. \"Processing\" is recommended for most cases."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:562
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:550
 msgid "Displays Rede transaction logs inside WooCommerce order details."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:782
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:775
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:228
 msgid "Could not obtain the OAuth2 authentication token for "
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:899
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:901
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:892
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:894
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:442
 msgid "Transaction error"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:941
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:943
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:934
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:936
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:487
 msgid "Transaction declined"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:993
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1783
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:986
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1781
 msgid "Your payment session has expired. Please review the order and try again."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1051
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1057
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1887
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1044
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1050
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1885
 msgid "CardNumber: Required parameter missing"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1061
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1054
 msgid "Please enter a valid credit card number"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1070
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1076
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1903
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1910
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1063
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1069
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1901
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1908
 msgid "CardNumber: Invalid parameter format"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1080
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1914
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1073
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1912
 msgid "One or more invalid fields"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1089
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1082
 msgid "Invalid installments number"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1095
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1088
 msgid "Invalid installments"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1099
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1092
 msgid "Invalid number of installments"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1273
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2208
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1266
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2206
 msgid "Refund request error: "
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1281
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2216
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1274
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2214
 msgid "Refund error"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1305
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2240
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1298
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2238
 msgid "Total refund already processed, check the order notes block."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1311
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2246
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1304
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2244
 msgid "Order or transaction invalid for refund."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1332
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2267
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1325
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2265
 msgid "Partial refunds are not allowed. You must refund the total order amount."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1353
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2288
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1346
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2286
 msgid "Refunded:"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1356
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2291
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1349
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2289
 msgid "Invalid refund amount."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:78
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebitBlocks.php:156
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:80
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebitBlocks.php:157
 msgid "Please fill in all fields correctly."
 msgstr ""
 
@@ -4469,223 +4475,217 @@ msgstr ""
 msgid "Choose between basic and modern 3DS authentication templates. Modern template provides enhanced visual design and better user experience during payment authentication."
 msgstr ""
 
-#. translators: %d is the number of installments
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1242
-#, php-format
-msgid "%dx"
-msgstr ""
-
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1246
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1243
 msgid "Maximum Number of Installments (Credit Cards Only)"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1248
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1245
 msgid "Credit cards only - debit always uses single payment."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1272
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1270
 msgid "Defines whether the installment will apply interest or offer a discount. Save to load more settings."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1277
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1275
 msgid "Display interest percentage."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1279
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1277
 msgid "By enabling this feature, the percentage applied to each installment will be displayed to the customer during checkout."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1286
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1284
 msgid "Enables payment with interest on installments."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1289
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1287
 msgid "Allows payment with interest in installments. Save to continue configuration."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1291
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1289
 msgid "Applies an interest rate to each installment. Use this if you want to charge extra per installment."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1300
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1298
 msgid "Applies a discount per installment when selected. Useful to encourage multi-payment options."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1308
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1306
 msgid "Minimum Interest"
 msgstr ""
 
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1314
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1316
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1318
 msgid "Minimum interest percentage that will be applied regardless of installment number."
 msgstr ""
 
 #. translators: %d is the number of installments
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1327
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1325
 #, php-format
 msgid "Interest %dx"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1339
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1337
 msgid "This option defines the interest on the installment as a percentage. Only accepts numbers. For example, for 10% interest, enter 10. Leave it blank or enter zero for an installment without an interest rate."
 msgstr ""
 
 #. translators: %d is the number of installments
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1345
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1343
 #, php-format
 msgid "Discount %dx"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1356
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1354
 msgid "This option defines the discount on the installment as a percentage. Only accepts numbers. For example, for 10% discount, enter 10. Leave it blank or enter zero for an installment without a discount rate."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1524
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1522
 msgid "Fields"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1537
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1535
 msgid "Choose which checkout is previewed below so you can edit its labels/placeholders."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1538
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1536
 msgid "Detected automatically from the WordPress checkout page. Block (Gutenberg) uses floating labels; the classic shortcode shows the label above the input, which allows setting a placeholder."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1540
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1538
 msgid "Block (Gutenberg)"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1541
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1539
 msgid "Shortcode/Classic"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1546
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1544
 msgid "Select which checkout the preview uses."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1556
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1554
 msgid "Preview"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1558
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1556
 msgid "Below is the result: the checkout form rendered with the selected checkout and template."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1559
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1557
 msgid "Click the pencil next to a label or placeholder to edit it, then use \"Save changes\" to apply."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1832
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1830
 msgid "Invalid card type."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1835
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1833
 msgid "The selected card type is not accepted by this gateway."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1891
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1889
 msgid "Please enter a valid debit/credit card number"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1966
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1964
 msgid "3D Secure authentication required. Customer redirected to bank authentication."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2000
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1998
 msgid "3D Secure authentication completed without challenge (frictionless)."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2003
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2001
 msgid "Payment processed successfully without 3D Secure authentication."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2079
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2077
 msgid "Authentication completed successfully"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2081
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2079
 msgid "Cardholder not authenticated"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2082
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2080
 msgid "Service not enabled. Please contact Rede"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2083
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2081
 msgid "Cardholder not enrolled in the card network authentication program"
 msgstr ""
 
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2083
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2085
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2087
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2090
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2088
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2091
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2092
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2093
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2094
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2095
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2096
 msgid "Required parameter is missing"
+msgstr ""
+
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2084
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2087
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2090
+msgid "Invalid parameter format"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2086
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2089
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2092
-msgid "Invalid parameter format"
-msgstr ""
-
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2088
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2091
 msgid "Parameter sent with invalid length"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2098
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2096
 msgid "ColorDepth: Required parameter is missing"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2099
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2097
 msgid "DeviceType3ds: Required parameter is missing"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2100
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2098
 msgid "JavaEnabled: Required parameter is missing"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2101
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2099
 msgid "Language: Required parameter is missing"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2102
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2100
 msgid "TimeZoneOffset: Required parameter is missing"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2103
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2101
 msgid "ScreenHeight: Required parameter is missing"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2104
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2102
 msgid "ScreenWidth: Required parameter is missing"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2105
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2103
 msgid "ColorDepth: Invalid parameter length"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2106
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2104
 msgid "DeviceType3ds: Invalid parameter length"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2107
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2105
 msgid "Language: Invalid parameter length"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2108
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2106
 msgid "TimeZoneOffset: Invalid parameter length"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2109
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2107
 msgid "ScreenHeight: Invalid parameter length"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebitBlocks.php:148
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebitBlocks.php:149
 #: Includes/templates/admin/lkn-rede-fields-preview.php:90
 #: Includes/templates/debitCard/redePaymentDebitCompactForm.php:264
 #: Includes/templates/debitCard/redePaymentDebitForm.php:239
@@ -4693,7 +4693,7 @@ msgstr ""
 msgid "Pay for your purchase with a debit card through"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebitBlocks.php:162
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebitBlocks.php:163
 #: Includes/templates/admin/lkn-rede-fields-preview.php:89
 #: Includes/templates/debitCard/redePaymentDebitCompactForm.php:70
 #: Includes/templates/debitCard/redePaymentDebitCompactForm.php:78
@@ -4787,7 +4787,7 @@ msgid "? - By clicking this button, we will check if the payment has been succes
 msgstr ""
 
 #: Includes/views/notices/html-notice-woocommerce-missing.php:22
-msgid "Integration Rede Itaú for WooCommerce — Payment PIX, Credit Card and Debit Disabled"
+msgid "Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit Disabled"
 msgstr ""
 
 #. translators: %s is the name of the plugin required for this one to work.
@@ -4871,17 +4871,4 @@ msgstr ""
 
 #: Public/LknIntegrationRedeForWoocommercePublic.php:103
 msgid "Loading price..."
-msgstr ""
-
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:466
-msgid "The maximum number of installments comes from your Rede affiliation (PV) and may vary according to your account settings on Rede."
-msgstr ""
-
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:471
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1252
-msgid "The maximum number of installments is defined by your Rede affiliation (PV) and may vary according to your account settings on Rede."
-msgstr ""
-
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:465
-msgid "The maximum accepted by Rede is defined by your PV (affiliation) and may vary according to your account settings on Rede."
 msgstr ""

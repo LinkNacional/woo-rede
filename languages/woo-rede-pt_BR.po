@@ -1,9 +1,8 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Integration Rede Itaú for WooCommerce — Payment PIX, "
-"Credit Card and Debit\n"
+"Project-Id-Version: Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woo-rede\n"
-"POT-Creation-Date: 2026-11-25T13:07:03+00:00\n"
+"POT-Creation-Date: 2026-12-01T17:19:59+00:00\n"
 "PO-Revision-Date: 2026-11-23 13:39+0000\n"
 "Last-Translator: \n"
 "Language-Team: Português do Brasil\n"
@@ -20,18 +19,13 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: integration-rede-for-woocommerce.php
-msgid ""
-"Integration Rede Itaú for WooCommerce — Payment PIX, Credit Card and Debit"
+msgid "Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit"
 msgstr "Integração da Rede para WooCommerce"
 
 #. Description of the plugin
 #: integration-rede-for-woocommerce.php
-msgid ""
-"Receive payments with credit and debit cards from different brands, using "
-"3DS authentication and advanced fraud protection features."
-msgstr ""
-"Receba pagamentos com cartões de crédito e débito de diferentes bandeiras, "
-"usando autenticação 3DS e recursos avançados de proteção contra fraudes."
+msgid "Receive payments with credit and debit cards from different brands, using 3DS authentication and advanced fraud protection features."
+msgstr "Receba pagamentos com cartões de crédito e débito de diferentes bandeiras, usando autenticação 3DS e recursos avançados de proteção contra fraudes."
 
 #. Author of the plugin
 #: integration-rede-for-woocommerce.php
@@ -49,14 +43,8 @@ msgid "PRO"
 msgstr "PRO"
 
 #: Admin/LknIntegrationRedeForWoocommerceAdmin.php:88
-msgid ""
-"The features marked with the PRO badge are a preview in the free plan. You "
-"can adjust them freely to explore them, but they only take effect with an "
-"active PRO license."
-msgstr ""
-"Os recursos marcados com o selo PRO são uma prévia no plano gratuito. Você "
-"pode ajustá-los livremente para explorá-los, mas eles só entram em vigor com "
-"uma licença PRO ativa."
+msgid "The features marked with the PRO badge are a preview in the free plan. You can adjust them freely to explore them, but they only take effect with an active PRO license."
+msgstr "Os recursos marcados com o selo PRO são uma prévia no plano gratuito. Você pode ajustá-los livremente para explorá-los, mas eles só entram em vigor com uma licença PRO ativa."
 
 #: Admin/LknIntegrationRedeForWoocommerceAdmin.php:121
 #: Admin/LknIntegrationRedeForWoocommerceAdmin.php:123
@@ -107,11 +95,8 @@ msgid "Rede Orders Spreadsheet"
 msgstr "Planilha de Pedidos Rede"
 
 #: Admin/LknIntegrationRedeForWoocommerceAdmin.php:288
-msgid ""
-"This feature requires the Rede PRO plugin to be active with a valid license."
-msgstr ""
-"Este recurso requer que o plugin Rede PRO esteja ativo com uma licença "
-"válida."
+msgid "This feature requires the Rede PRO plugin to be active with a valid license."
+msgstr "Este recurso requer que o plugin Rede PRO esteja ativo com uma licença válida."
 
 #: Admin/LknIntegrationRedeForWoocommerceAdmin.php:293
 msgid "You do not have permission to export orders."
@@ -203,7 +188,7 @@ msgstr "Autenticação 3DS"
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeAbstract.php:129
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeAbstract.php:137
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:251
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:83
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:85
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:743
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1221
 #: Includes/templates/creditCard/redePaymentCreditForm.php:225
@@ -411,9 +396,9 @@ msgstr "Erro ao atualizar a opção."
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:721
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:736
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:739
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:637
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:108
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2349
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:630
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:110
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2352
 #, php-format
 msgid "%1$dx of %2$s"
 msgstr "%1$dx de %2$s"
@@ -447,7 +432,7 @@ msgstr "Sessão do WooCommerce não disponível"
 #: Includes/LknIntegrationRedeForWoocommerce.php:840
 #: Includes/LknIntegrationRedeForWoocommerce.php:874
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:718
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:84
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:86
 msgid "interest-free"
 msgstr "sem juros"
 
@@ -465,26 +450,15 @@ msgstr "(%s%% de juros)"
 
 #: Includes/LknIntegrationRedeForWoocommerce.php:950
 msgid "⚠️ Plugin Update Required - Rede Integration for WooCommerce Pro"
-msgstr ""
-"⚠️ Atualização do Plugin Necessária - Integração Rede para WooCommerce Pro"
+msgstr "⚠️ Atualização do Plugin Necessária - Integração Rede para WooCommerce Pro"
 
 #: Includes/LknIntegrationRedeForWoocommerce.php:953
 msgid "Important:"
 msgstr "Importante:"
 
 #: Includes/LknIntegrationRedeForWoocommerce.php:954
-msgid ""
-"Rede's authentication protocol will be changed to OAuth 2.0 on 01/05/2026. "
-"All customers using e.Rede must update the plugin. This measure will "
-"contribute to security and help prevent targeted attacks on your "
-"transactions. After the deadline, transactions can only be performed using "
-"the updated plugin."
-msgstr ""
-"O protocolo de autenticação da Rede será alterado para OAuth 2.0 em "
-"01/05/2026. Todos os clientes que usam o e.Rede devem atualizar o plugin. "
-"Esta medida contribuirá para a segurança e ajudará a prevenir ataques "
-"direcionados às suas transações. Após o prazo, as transações só poderão ser "
-"realizadas usando o plugin atualizado."
+msgid "Rede's authentication protocol will be changed to OAuth 2.0 on 01/05/2026. All customers using e.Rede must update the plugin. This measure will contribute to security and help prevent targeted attacks on your transactions. After the deadline, transactions can only be performed using the updated plugin."
+msgstr "O protocolo de autenticação da Rede será alterado para OAuth 2.0 em 01/05/2026. Todos os clientes que usam o e.Rede devem atualizar o plugin. Esta medida contribuirá para a segurança e ajudará a prevenir ataques direcionados às suas transações. Após o prazo, as transações só poderão ser realizadas usando o plugin atualizado."
 
 #: Includes/LknIntegrationRedeForWoocommerce.php:957
 msgid "Action Required (For PRO Users):"
@@ -493,12 +467,8 @@ msgstr "Ação Necessária (Para Usuários PRO):"
 #. translators: %1$s is the current PRO version, %2$s is the required version
 #: Includes/LknIntegrationRedeForWoocommerce.php:961
 #, php-format
-msgid ""
-"Your Rede Plugin PRO version %1$s needs to be updated to version %2$s or "
-"higher."
-msgstr ""
-"Sua versão %1$s do Plugin Rede PRO precisa ser atualizada para a versão %2$s "
-"ou superior."
+msgid "Your Rede Plugin PRO version %1$s needs to be updated to version %2$s or higher."
+msgstr "Sua versão %1$s do Plugin Rede PRO precisa ser atualizada para a versão %2$s ou superior."
 
 #: Includes/LknIntegrationRedeForWoocommerce.php:969
 msgid "Check what changes"
@@ -517,19 +487,12 @@ msgid "Check PIX Status"
 msgstr "Verificar Status do PIX"
 
 #: Includes/LknIntegrationRedeForWoocommerce.php:1025
-msgid ""
-"PIX Verification: This action applies only to orders using the PIX payment "
-"method."
-msgstr ""
-"Verificação PIX: Esta ação se aplica apenas a pedidos que usam o método de "
-"pagamento PIX."
+msgid "PIX Verification: This action applies only to orders using the PIX payment method."
+msgstr "Verificação PIX: Esta ação se aplica apenas a pedidos que usam o método de pagamento PIX."
 
 #: Includes/LknIntegrationRedeForWoocommerce.php:1038
-msgid ""
-"PIX Verification: Transaction identifier not found in the order metadata."
-msgstr ""
-"Verificação PIX: Identificador da transação não encontrado nos metadados do "
-"pedido."
+msgid "PIX Verification: Transaction identifier not found in the order metadata."
+msgstr "Verificação PIX: Identificador da transação não encontrado nos metadados do pedido."
 
 #: Includes/LknIntegrationRedeForWoocommerce.php:1053
 msgid "Error obtaining the authentication token."
@@ -547,16 +510,12 @@ msgid "Manual PIX Verification: Payment of %s confirmed by Rede."
 msgstr "Verificação PIX Manual: Pagamento de %s confirmado pela Rede."
 
 #: Includes/LknIntegrationRedeForWoocommerce.php:1097
-msgid ""
-"Manual PIX Verification: Payment not confirmed by Rede. Transaction status: "
-msgstr ""
-"Verificação PIX Manual: Pagamento não confirmado pela Rede. Status da "
-"transação: "
+msgid "Manual PIX Verification: Payment not confirmed by Rede. Transaction status: "
+msgstr "Verificação PIX Manual: Pagamento não confirmado pela Rede. Status da transação: "
 
 #: Includes/LknIntegrationRedeForWoocommerce.php:1101
 msgid "Manual PIX Verification: Failed to query payment from Rede. Details: "
-msgstr ""
-"Verificação PIX Manual: Falha ao consultar o pagamento na Rede. Detalhes: "
+msgstr "Verificação PIX Manual: Falha ao consultar o pagamento na Rede. Detalhes: "
 
 #: Includes/LknIntegrationRedeForWoocommerce.php:1130
 #: Includes/LknIntegrationRedeForWoocommerce.php:1267
@@ -690,12 +649,8 @@ msgid "Support"
 msgstr "Suporte"
 
 #: Includes/LknIntegrationRedeForWoocommerce.php:1739
-msgid ""
-"#support Hello! I need support with my Rede payment gateway. I am having "
-"problems with the transaction and here are the data for verification:"
-msgstr ""
-"#support Olá! Preciso de suporte com meu gateway de pagamento Rede. Estou "
-"tendo problemas com a transação e aqui estão os dados para verificação:"
+msgid "#support Hello! I need support with my Rede payment gateway. I am having problems with the transaction and here are the data for verification:"
+msgstr "#support Olá! Preciso de suporte com meu gateway de pagamento Rede. Estou tendo problemas com a transação e aqui estão os dados para verificação:"
 
 #: Includes/LknIntegrationRedeForWoocommerce.php:1740
 msgid "Order:"
@@ -1137,11 +1092,8 @@ msgid "Transaction previously sent"
 msgstr "Transação enviada anteriormente"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:192
-msgid ""
-"Unauthorized. Bearer requested the end of the recurrences in the issuer."
-msgstr ""
-"Não autorizado. Portador solicitou o encerramento das recorrências no "
-"emissor."
+msgid "Unauthorized. Bearer requested the end of the recurrences in the issuer."
+msgstr "Não autorizado. Portador solicitou o encerramento das recorrências no emissor."
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:193
 msgid "Unauthorized. Contact Rede"
@@ -1311,7 +1263,7 @@ msgid "cardNumber: Invalid parameter format"
 msgstr "cardNumber: Formato de parâmetro inválido"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:237
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1880
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1878
 msgid "cardNumber: Required parameter missing"
 msgstr "cardNumber: Parâmetro obrigatório ausente"
 
@@ -1361,8 +1313,7 @@ msgstr "installments: Formato de parâmetro inválido"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:249
 msgid "Product or service disabled for this merchant. Contact Rede"
-msgstr ""
-"Produto ou serviço desabilitado para este estabelecimento. Contate a Rede"
+msgstr "Produto ou serviço desabilitado para este estabelecimento. Contate a Rede"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:250
 msgid "Transaction not allowed for the issuer. Contact Rede."
@@ -1448,8 +1399,7 @@ msgstr "Falha na comunicação. Tente novamente"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:271
 msgid "departureTax: Parameter should not be sent for this type of transaction"
-msgstr ""
-"departureTax: O parâmetro não deve ser enviado para este tipo de transação"
+msgstr "departureTax: O parâmetro não deve ser enviado para este tipo de transação"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:272
 msgid "kind: Invalid parameter format"
@@ -1461,8 +1411,7 @@ msgstr "A transação não existe"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:274
 msgid "Expired card. Transaction cannot be resubmitted. Contact issuer."
-msgstr ""
-"Cartão expirado. A transação não pode ser reenviada. Contate o emissor."
+msgstr "Cartão expirado. A transação não pode ser reenviada. Contate o emissor."
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:275
 msgid "Unauthorized. Contact issuer. (Insufficient funds)"
@@ -1482,16 +1431,11 @@ msgstr "Cartão expirado"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:281
 msgid "At least one of the following fields must be filled: tid or reference"
-msgstr ""
-"Pelo menos um dos seguintes campos deve ser preenchido: tid ou reference"
+msgstr "Pelo menos um dos seguintes campos deve ser preenchido: tid ou reference"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:282
-msgid ""
-"Merchant not approved. Regulate your website and contact the Rede to return "
-"to transact."
-msgstr ""
-"Estabelecimento não aprovado. Regularize seu site e entre em contato com a "
-"Rede para voltar a transacionar."
+msgid "Merchant not approved. Regulate your website and contact the Rede to return to transact."
+msgstr "Estabelecimento não aprovado. Regularize seu site e entre em contato com a Rede para voltar a transacionar."
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:284
 msgid "tid: Invalid parameter size"
@@ -1668,18 +1612,15 @@ msgstr "Tipo de processamento de carteira: Formato de parâmetro inválido"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:327
 msgid "Wallet Sender Tax Identification: Invalid Parameter Missing"
-msgstr ""
-"Identificação fiscal do remetente da carteira: Parâmetro inválido ausente"
+msgstr "Identificação fiscal do remetente da carteira: Parâmetro inválido ausente"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:328
 msgid "Wallet Sender Tax Identification: Invalid Parameter Size"
-msgstr ""
-"Identificação fiscal do remetente da carteira: Tamanho de parâmetro inválido"
+msgstr "Identificação fiscal do remetente da carteira: Tamanho de parâmetro inválido"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:329
 msgid "Wallet Sender Tax Identification: Invalid Parameter Format"
-msgstr ""
-"Identificação fiscal do remetente da carteira: Formato de parâmetro inválido"
+msgstr "Identificação fiscal do remetente da carteira: Formato de parâmetro inválido"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:330
 msgid "SubMerchant: Tax Identification Number Invalid Size."
@@ -1762,12 +1703,8 @@ msgid "QrCode: Expiration Date invalid size."
 msgstr "QrCode: Tamanho de data de expiração inválido."
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:350
-msgid ""
-"Error generating QrCode Image. Please use the GET Transaction for this "
-"operation."
-msgstr ""
-"Erro ao gerar a imagem do QrCode. Por favor, use a transação GET para esta "
-"operação."
+msgid "Error generating QrCode Image. Please use the GET Transaction for this operation."
+msgstr "Erro ao gerar a imagem do QrCode. Por favor, use a transação GET para esta operação."
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:351
 msgid "Error generating QrCode Image. Please try again"
@@ -1827,27 +1764,19 @@ msgstr "Dados do recebedor Sobrenome: Formato de parâmetro inválido."
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:365
 msgid "Receiver Data Tax Id Number: Invalid parameter size."
-msgstr ""
-"Dados do recebedor Número de identificação fiscal: Tamanho de parâmetro "
-"inválido."
+msgstr "Dados do recebedor Número de identificação fiscal: Tamanho de parâmetro inválido."
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:366
 msgid "Receiver Data Tax Id Number: Invalid parameter format."
-msgstr ""
-"Dados do recebedor Número de identificação fiscal: Formato de parâmetro "
-"inválido."
+msgstr "Dados do recebedor Número de identificação fiscal: Formato de parâmetro inválido."
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:367
 msgid "Receiver Data Wallet Account Identification: Invalid parameter size."
-msgstr ""
-"Dados do recebedor Identificação da conta da carteira: Tamanho de parâmetro "
-"inválido."
+msgstr "Dados do recebedor Identificação da conta da carteira: Tamanho de parâmetro inválido."
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:368
 msgid "Receiver Data Wallet Account Identification: Invalid parameter format."
-msgstr ""
-"Dados do recebedor Identificação da conta da carteira: Formato de parâmetro "
-"inválido."
+msgstr "Dados do recebedor Identificação da conta da carteira: Formato de parâmetro inválido."
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:369
 msgid "Payment Destination: Invalid parameter format."
@@ -1871,14 +1800,11 @@ msgstr "Dados do recebedor Sobrenome: Parâmetro obrigatório ausente."
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:374
 msgid "Receiver Data Tax Id Number: Required parameter missing."
-msgstr ""
-"Dados do recebedor Número de identificação fiscal: Parâmetro obrigatório "
-"ausente."
+msgstr "Dados do recebedor Número de identificação fiscal: Parâmetro obrigatório ausente."
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:375
 msgid "Receiver Data Account Identification: Required parameter missing."
-msgstr ""
-"Dados do recebedor Identificação da conta: Parâmetro obrigatório ausente."
+msgstr "Dados do recebedor Identificação da conta: Parâmetro obrigatório ausente."
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:376
 msgid "Payment Destination: Parameter not allowed."
@@ -2031,7 +1957,7 @@ msgid "Cardholder successfully authenticated"
 msgstr "Portador do cartão autenticado com sucesso"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:418
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2080
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2078
 msgid "Authentication not required"
 msgstr "Autenticação não exigida"
 
@@ -2040,23 +1966,17 @@ msgid "Unauthenticated cardholder"
 msgstr "Portador do cartão não autenticado"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:420
-msgid ""
-"Authentication service not registered for the merchant. Please contact Rede"
-msgstr ""
-"Serviço de autenticação não registrado para o estabelecimento. Entre em "
-"contato com a Rede"
+msgid "Authentication service not registered for the merchant. Please contact Rede"
+msgstr "Serviço de autenticação não registrado para o estabelecimento. Entre em contato com a Rede"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:421
 msgid "Cardholder not registered in the issuer's authentication program"
-msgstr ""
-"Portador do cartão não registrado no programa de autenticação do emissor"
+msgstr "Portador do cartão não registrado no programa de autenticação do emissor"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:422
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2084
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2082
 msgid "Transaction request with authentication received. Redirect URL sent"
-msgstr ""
-"Solicitação de transação com autenticação recebida. URL de redirecionamento "
-"enviada"
+msgstr "Solicitação de transação com autenticação recebida. URL de redirecionamento enviada"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:423
 msgid "onFailure: Required parameter missing"
@@ -2107,7 +2027,7 @@ msgid "urls: Required parameter missing (kind/threeDSecureSuccess)"
 msgstr "urls: parâmetro obrigatório ausente (kind/threeDSecureSuccess)"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:435
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2097
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2095
 msgid "ChallengePreference: Invalid parameter format"
 msgstr "ChallengePreference: formato de parâmetro inválido"
 
@@ -2164,38 +2084,38 @@ msgid "ScreenWidth: Invalid parameter size"
 msgstr "ScreenWidth: tamanho de parâmetro inválido"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:449
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2111
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2109
 msgid "ColorDepth: Invalid parameter format"
 msgstr "ColorDepth: formato de parâmetro inválido"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:450
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2112
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2110
 msgid "DeviceType3ds: Invalid parameter format"
 msgstr "DeviceType3ds: formato de parâmetro inválido"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:451
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2113
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2111
 msgid "JavaEnabled: Invalid parameter format"
 msgstr "JavaEnabled: formato de parâmetro inválido"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:452
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2114
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2112
 msgid "Language: Invalid parameter format"
 msgstr "Language: formato de parâmetro inválido"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:453
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2115
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2113
 msgid "TimeZoneOffset: Invalid parameter format"
 msgstr "TimeZoneOffset: formato de parâmetro inválido"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:454
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2116
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2114
 msgid "ScreenHeight: Invalid parameter format"
 msgstr "ScreenHeight: formato de parâmetro inválido"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:455
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2110
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2117
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2108
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2115
 msgid "ScreenWidth: Invalid parameter format"
 msgstr "ScreenWidth: formato de parâmetro inválido"
 
@@ -2221,11 +2141,8 @@ msgid "Sum of amount refunds greater than the transaction amount"
 msgstr "Soma dos valores de reembolso maior que o valor da transação"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:463
-msgid ""
-"Sum of amount refunds greater than the value processed available for refund"
-msgstr ""
-"Soma dos valores de reembolso maior que o valor processado disponível para "
-"reembolso"
+msgid "Sum of amount refunds greater than the value processed available for refund"
+msgstr "Soma dos valores de reembolso maior que o valor processado disponível para reembolso"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:464
 msgid "Refund successful"
@@ -2257,8 +2174,7 @@ msgstr "Reembolso não encontrado"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:471
 msgid "Transaction not available for refund. Try again in a few hours"
-msgstr ""
-"Transação não disponível para reembolso. Tente novamente em algumas horas"
+msgstr "Transação não disponível para reembolso. Tente novamente em algumas horas"
 
 #: Includes/LknIntegrationRedeForWoocommerceAbecsCodes.php:472
 msgid "No further Refund allowed"
@@ -2324,19 +2240,15 @@ msgstr "Habilitar"
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:112
 msgid "Check this box and save to enable Google Pay settings."
-msgstr ""
-"Marque esta caixa e salve para habilitar as configurações do Google Pay."
+msgstr "Marque esta caixa e salve para habilitar as configurações do Google Pay."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:113
 msgid "Enable or disable the Google Pay payment method."
 msgstr "Habilite ou desabilite o método de pagamento Google Pay."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:115
-msgid ""
-"Enable this option to allow customers to pay with Google Pay using Rede API."
-msgstr ""
-"Habilite esta opção para permitir que os clientes paguem com Google Pay "
-"usando a API da Rede."
+msgid "Enable this option to allow customers to pay with Google Pay using Rede API."
+msgstr "Habilite esta opção para permitir que os clientes paguem com Google Pay usando a API da Rede."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:119
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:78
@@ -2354,11 +2266,8 @@ msgstr "Pague com Google Pay"
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:81
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:329
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:971
-msgid ""
-"Enter the title that will be shown to customers during the checkout process."
-msgstr ""
-"Insira o título que será exibido aos clientes durante o processo de "
-"finalização."
+msgid "Enter the title that will be shown to customers during the checkout process."
+msgstr "Insira o título que será exibido aos clientes durante o processo de finalização."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:123
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:82
@@ -2368,14 +2277,8 @@ msgid "This controls the title which the user sees during checkout."
 msgstr "Isto controla o título que o usuário vê durante a finalização."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:125
-msgid ""
-"This text will appear as the payment method title during checkout. Choose "
-"something your customers will easily understand, like \"Pay with Google "
-"Pay\"."
-msgstr ""
-"Este texto aparecerá como o título do método de pagamento durante a "
-"finalização. Escolha algo que seus clientes entendam facilmente, como "
-"\"Pague com Google Pay\"."
+msgid "This text will appear as the payment method title during checkout. Choose something your customers will easily understand, like \"Pay with Google Pay\"."
+msgstr "Este texto aparecerá como o título do método de pagamento durante a finalização. Escolha algo que seus clientes entendam facilmente, como \"Pague com Google Pay\"."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:129
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:88
@@ -2393,38 +2296,26 @@ msgstr "Pague com segurança com Google Pay"
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:92
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:340
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:980
-msgid ""
-"This description appears below the payment method title at checkout. Use it "
-"to inform your customers about the payment processing details."
-msgstr ""
-"Esta descrição aparece abaixo do título do método de pagamento na "
-"finalização. Use-a para informar seus clientes sobre os detalhes do "
-"processamento do pagamento."
+msgid "This description appears below the payment method title at checkout. Use it to inform your customers about the payment processing details."
+msgstr "Esta descrição aparece abaixo do título do método de pagamento na finalização. Use-a para informar seus clientes sobre os detalhes do processamento do pagamento."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:133
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:93
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:341
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:981
 msgid "Payment method description that the customer will see on your checkout."
-msgstr ""
-"Descrição do método de pagamento que o cliente verá na sua finalização."
+msgstr "Descrição do método de pagamento que o cliente verá na sua finalização."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:135
-msgid ""
-"Provide a brief message that informs the customer how the payment will be "
-"processed. For example: \"Your payment will be securely processed by Rede.\""
-msgstr ""
-"Forneça uma mensagem breve que informe ao cliente como o pagamento será "
-"processado. Por exemplo: \"Seu pagamento será processado com segurança pela "
-"Rede.\""
+msgid "Provide a brief message that informs the customer how the payment will be processed. For example: \"Your payment will be securely processed by Rede.\""
+msgstr "Forneça uma mensagem breve que informe ao cliente como o pagamento será processado. Por exemplo: \"Seu pagamento será processado com segurança pela Rede.\""
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:141
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:130
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:354
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:989
 msgid "Choose between production or development mode for Rede API."
-msgstr ""
-"Escolha entre o modo de produção ou de desenvolvimento para a API da Rede."
+msgstr "Escolha entre o modo de produção ou de desenvolvimento para a API da Rede."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:142
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:131
@@ -2435,12 +2326,8 @@ msgstr "Escolha o ambiente"
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:144
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:133
-msgid ""
-"Select 'Tests' to test transactions in sandbox mode. Use 'Production' for "
-"real transactions."
-msgstr ""
-"Selecione 'Tests' para testar transações no modo sandbox. Use 'Production' "
-"para transações reais."
+msgid "Select 'Tests' to test transactions in sandbox mode. Use 'Production' for real transactions."
+msgstr "Selecione 'Tests' para testar transações no modo sandbox. Use 'Production' para transações reais."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:147
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:136
@@ -2488,17 +2375,12 @@ msgid "Google Pay"
 msgstr "Google Pay"
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:180
-msgid ""
-"Enter the name that will be displayed to customers in the Google Pay sheet."
+msgid "Enter the name that will be displayed to customers in the Google Pay sheet."
 msgstr "Insira o nome que será exibido aos clientes na tela do Google Pay."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:181
-msgid ""
-"Required for Production. This is the business name customers will see during "
-"the payment process."
-msgstr ""
-"Obrigatório para Produção. Este é o nome comercial que os clientes verão "
-"durante o processo de pagamento."
+msgid "Required for Production. This is the business name customers will see during the payment process."
+msgstr "Obrigatório para Produção. Este é o nome comercial que os clientes verão durante o processo de pagamento."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:184
 msgid "Merchant Name"
@@ -2514,26 +2396,21 @@ msgstr "ID de Comerciante do Google"
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:191
 msgid "Your unique Merchant ID is required to process live transactions."
-msgstr ""
-"Seu ID de Comerciante exclusivo é necessário para processar transações reais."
+msgstr "Seu ID de Comerciante exclusivo é necessário para processar transações reais."
 
 #. translators: %s: HTML link to the Google Pay Console for finding the Merchant ID.
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:194
 #, php-format
 msgid "Required for Production. Find your ID in the Google Pay Console. %s"
-msgstr ""
-"Obrigatório para Produção. Encontre seu ID no Console do Google Pay. %s"
+msgstr "Obrigatório para Produção. Encontre seu ID no Console do Google Pay. %s"
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:195
 msgid "Click here"
 msgstr "Clique aqui"
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:200
-msgid ""
-"The unique identifier provided by Google after your account is approved."
-msgstr ""
-"O identificador exclusivo fornecido pelo Google após a aprovação da sua "
-"conta."
+msgid "The unique identifier provided by Google after your account is approved."
+msgstr "O identificador exclusivo fornecido pelo Google após a aprovação da sua conta."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:205
 msgid "Google Pay Button Text"
@@ -2557,7 +2434,7 @@ msgid "Buy"
 msgstr "Comprar"
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:213
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1533
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1531
 msgid "Checkout"
 msgstr "Finalização"
 
@@ -2574,18 +2451,12 @@ msgid "Enable 3D Secure authentication"
 msgstr "Habilitar autenticação 3D Secure"
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:229
-msgid ""
-"When enabled, 3D Secure authentication will be required for transactions."
-msgstr ""
-"Quando habilitado, a autenticação 3D Secure será exigida para as transações."
+msgid "When enabled, 3D Secure authentication will be required for transactions."
+msgstr "Quando habilitado, a autenticação 3D Secure será exigida para as transações."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:230
-msgid ""
-"3D Secure adds an extra layer of security to transactions, but may reduce "
-"conversion rates."
-msgstr ""
-"O 3D Secure adiciona uma camada extra de segurança às transações, mas pode "
-"reduzir as taxas de conversão."
+msgid "3D Secure adds an extra layer of security to transactions, but may reduce conversion rates."
+msgstr "O 3D Secure adiciona uma camada extra de segurança às transações, mas pode reduzir as taxas de conversão."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:235
 msgid "Requires 3D Secure authentication for greater security."
@@ -2604,12 +2475,8 @@ msgid "This key will be sent to the front-end."
 msgstr "Esta chave será enviada para o front-end."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:248
-msgid ""
-"Base64 public key for Google Pay. This key will be used to encrypt card data "
-"on the front-end."
-msgstr ""
-"Chave pública Base64 para o Google Pay. Esta chave será usada para "
-"criptografar os dados do cartão no front-end."
+msgid "Base64 public key for Google Pay. This key will be used to encrypt card data on the front-end."
+msgstr "Chave pública Base64 para o Google Pay. Esta chave será usada para criptografar os dados do cartão no front-end."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:252
 msgid "Private Key (PEM)"
@@ -2620,60 +2487,47 @@ msgid "Private key generated for Google Pay."
 msgstr "Chave privada gerada para o Google Pay."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:255
-msgid ""
-"PEM format (-----BEGIN PRIVATE KEY-----). Never exposed on the front-end."
+msgid "PEM format (-----BEGIN PRIVATE KEY-----). Never exposed on the front-end."
 msgstr "Formato PEM (-----BEGIN PRIVATE KEY-----). Nunca exposta no front-end."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:259
-msgid ""
-"PEM private key for Google Pay. This key is used to decrypt card data on the "
-"back-end and should never be exposed."
-msgstr ""
-"Chave privada PEM para o Google Pay. Esta chave é usada para descriptografar "
-"os dados do cartão no back-end e nunca deve ser exposta."
+msgid "PEM private key for Google Pay. This key is used to decrypt card data on the back-end and should never be exposed."
+msgstr "Chave privada PEM para o Google Pay. Esta chave é usada para descriptografar os dados do cartão no back-end e nunca deve ser exposta."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:263
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:195
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:505
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:493
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1206
 msgid "ABECS standard messages"
 msgstr "Mensagens padrão ABECS"
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:265
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:197
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:507
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:495
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1208
 msgid "Enable ABECS-standard return messages"
 msgstr "Habilitar mensagens de retorno no padrão ABECS"
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:267
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:199
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:509
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:497
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1210
-msgid ""
-"Use the official e.Rede (ABECS) return messages instead of the default "
-"messages."
-msgstr ""
-"Use as mensagens de retorno oficiais do e.Rede (ABECS) em vez das mensagens "
-"padrão."
+msgid "Use the official e.Rede (ABECS) return messages instead of the default messages."
+msgstr "Use as mensagens de retorno oficiais do e.Rede (ABECS) em vez das mensagens padrão."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:268
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:200
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:510
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:498
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1211
 msgid "Default: enabled when the PRO license is active."
 msgstr "Padrão: habilitado quando a licença PRO está ativa."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:271
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:203
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:513
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:501
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1214
-msgid ""
-"Use the official e.Rede (ABECS) return messages. Disable to keep the "
-"previous default messages."
-msgstr ""
-"Use as mensagens de retorno oficiais do e.Rede (ABECS). Desabilite para "
-"manter as mensagens padrão anteriores."
+msgid "Use the official e.Rede (ABECS) return messages. Disable to keep the previous default messages."
+msgstr "Use as mensagens de retorno oficiais do e.Rede (ABECS). Desabilite para manter as mensagens padrão anteriores."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:277
 msgid "Pro Settings"
@@ -2693,24 +2547,16 @@ msgstr "Converte automaticamente os valores de pagamento para BRL."
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:286
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1366
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:145
-msgid ""
-"If enabled, automatically converts the order amount to BRL when processing "
-"payment."
-msgstr ""
-"Se habilitado, converte automaticamente o valor do pedido para BRL ao "
-"processar o pagamento."
+msgid "If enabled, automatically converts the order amount to BRL when processing payment."
+msgstr "Se habilitado, converte automaticamente o valor do pedido para BRL ao processar o pagamento."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:290
-msgid ""
-"When enabled, orders in other currencies will be automatically converted to "
-"BRL during payment processing."
-msgstr ""
-"Quando habilitado, pedidos em outras moedas serão convertidos "
-"automaticamente para BRL durante o processamento do pagamento."
+msgid "When enabled, orders in other currencies will be automatically converted to BRL during payment processing."
+msgstr "Quando habilitado, pedidos em outras moedas serão convertidos automaticamente para BRL durante o processamento do pagamento."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:296
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:168
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:488
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:476
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1050
 msgid "Payment Complete Status"
 msgstr "Status de pagamento concluído"
@@ -2720,20 +2566,12 @@ msgid "Choose the order status after successful payment."
 msgstr "Escolha o status do pedido após o pagamento bem-sucedido."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:299
-msgid ""
-"Choose the status that will be automatically attributed to the order when "
-"payment is confirmed."
-msgstr ""
-"Escolha o status que será atribuído automaticamente ao pedido quando o "
-"pagamento for confirmado."
+msgid "Choose the status that will be automatically attributed to the order when payment is confirmed."
+msgstr "Escolha o status que será atribuído automaticamente ao pedido quando o pagamento for confirmado."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:305
-msgid ""
-"Select the order status that should be set after payment is successfully "
-"completed."
-msgstr ""
-"Selecione o status do pedido que deve ser definido após o pagamento ser "
-"concluído com sucesso."
+msgid "Select the order status that should be set after payment is successfully completed."
+msgstr "Selecione o status do pedido que deve ser definido após o pagamento ser concluído com sucesso."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:311
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1388
@@ -2746,32 +2584,21 @@ msgid "Enable automatic capture"
 msgstr "Habilitar captura automática"
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:314
-msgid ""
-"When enabled, payments will be captured automatically. When disabled, you "
-"will need to manually capture payments."
-msgstr ""
-"Quando ativado, os pagamentos serão capturados automaticamente. Quando "
-"desativado, você precisará capturar os pagamentos manualmente."
+msgid "When enabled, payments will be captured automatically. When disabled, you will need to manually capture payments."
+msgstr "Quando ativado, os pagamentos serão capturados automaticamente. Quando desativado, você precisará capturar os pagamentos manualmente."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:315
-msgid ""
-"Choose whether to automatically capture payments or require manual capture."
-msgstr ""
-"Escolha se deve capturar os pagamentos automaticamente ou exigir captura "
-"manual."
+msgid "Choose whether to automatically capture payments or require manual capture."
+msgstr "Escolha se deve capturar os pagamentos automaticamente ou exigir captura manual."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:319
-msgid ""
-"For Google Pay, automatic capture is recommended to provide immediate "
-"payment confirmation."
-msgstr ""
-"Para o Google Pay, a captura automática é recomendada para fornecer "
-"confirmação imediata do pagamento."
+msgid "For Google Pay, automatic capture is recommended to provide immediate payment confirmation."
+msgstr "Para o Google Pay, a captura automática é recomendada para fornecer confirmação imediata do pagamento."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:326
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:209
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:520
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1361
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:508
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1359
 msgid "Developer"
 msgstr "Desenvolvedor"
 
@@ -2781,52 +2608,38 @@ msgstr "Modo de depuração"
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:332
 msgid "Enable debug mode to log transaction details for troubleshooting."
-msgstr ""
-"Ative o modo de depuração para registrar detalhes da transação para solução "
-"de problemas."
+msgstr "Ative o modo de depuração para registrar detalhes da transação para solução de problemas."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:333
-msgid ""
-"Save transaction data for debugging and analysis. Helps identify integration "
-"issues."
-msgstr ""
-"Salve os dados da transação para depuração e análise. Ajuda a identificar "
-"problemas de integração."
+msgid "Save transaction data for debugging and analysis. Helps identify integration issues."
+msgstr "Salve os dados da transação para depuração e análise. Ajuda a identificar problemas de integração."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:335
-msgid ""
-"When enabled, detailed transaction logs will be saved to help troubleshoot "
-"any payment issues."
-msgstr ""
-"Quando ativado, logs detalhados da transação serão salvos para ajudar a "
-"solucionar quaisquer problemas de pagamento."
+msgid "When enabled, detailed transaction logs will be saved to help troubleshoot any payment issues."
+msgstr "Quando ativado, logs detalhados da transação serão salvos para ajudar a solucionar quaisquer problemas de pagamento."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:357
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:541
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1401
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:529
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1399
 msgid "WhatsApp Support"
 msgstr "Suporte via WhatsApp"
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:360
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:544
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1404
-msgid ""
-"Enable Debug Mode and click Save Changes to get quick support via WhatsApp."
-msgstr ""
-"Ative o Modo de Depuração e clique em Salvar Alterações para obter suporte "
-"rápido via WhatsApp."
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:532
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1402
+msgid "Enable Debug Mode and click Save Changes to get quick support via WhatsApp."
+msgstr "Ative o Modo de Depuração e clique em Salvar Alterações para obter suporte rápido via WhatsApp."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:366
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:550
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1410
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:538
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1408
 msgid "Send the settings for this payment method to WordPress Support."
-msgstr ""
-"Envie as configurações deste método de pagamento para o Suporte do WordPress."
+msgstr "Envie as configurações deste método de pagamento para o Suporte do WordPress."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:374
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:248
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:582
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1417
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:570
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1415
 msgid "Transactions"
 msgstr "Transações"
 
@@ -2863,20 +2676,17 @@ msgstr "Pedido não encontrado."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:517
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:286
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1007
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1796
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1000
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1794
 msgid "Duplicate order attempt."
 msgstr "Tentativa de pedido duplicado."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:521
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:290
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1011
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1800
-msgid ""
-"This order has already been paid. It is not possible to process the payment "
-"again."
-msgstr ""
-"Este pedido já foi pago. Não é possível processar o pagamento novamente."
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1004
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1798
+msgid "This order has already been paid. It is not possible to process the payment again."
+msgstr "Este pedido já foi pago. Não é possível processar o pagamento novamente."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:537
 msgid "Google Pay token data is required."
@@ -2885,8 +2695,8 @@ msgstr "Os dados do token do Google Pay são obrigatórios."
 #. translators: %s: The original order currency code (e.g., USD, EUR) that was converted to BRL.
 #. translators: %s is the original order currency code (e.g., USD, EUR, etc.)
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:559
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1117
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1934
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1110
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1932
 #, php-format
 msgid "Order currency %s converted to BRL."
 msgstr "Moeda do pedido %s convertida para BRL."
@@ -2937,12 +2747,8 @@ msgid "MAC verification failed. Google used a different key."
 msgstr "Verificação MAC falhou. O Google usou uma chave diferente."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:993
-msgid ""
-"Error generating OpenSSL keys. Check that the PHP OpenSSL extension is "
-"enabled."
-msgstr ""
-"Erro ao gerar chaves OpenSSL. Verifique se a extensão OpenSSL do PHP está "
-"ativa."
+msgid "Error generating OpenSSL keys. Check that the PHP OpenSSL extension is enabled."
+msgstr "Erro ao gerar chaves OpenSSL. Verifique se a extensão OpenSSL do PHP está ativa."
 
 #: Includes/LknIntegrationRedeForWoocommerceGooglePay.php:1045
 msgid "ECv2 key pair for Google Pay generated automatically."
@@ -3008,7 +2814,7 @@ msgstr "Bandeira do cartão"
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1487
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeAbstract.php:227
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeAbstract.php:243
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1265
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1263
 msgid "Interest"
 msgstr "Juros"
 
@@ -3016,7 +2822,7 @@ msgstr "Juros"
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1488
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeAbstract.php:228
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeAbstract.php:244
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1266
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1264
 msgid "Discount"
 msgstr "Desconto"
 
@@ -3042,25 +2848,25 @@ msgid "OAuth token generation failed"
 msgstr "Falha na geração do token OAuth"
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1052
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:82
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:84
 #: Includes/templates/creditCard/redePaymentCreditForm.php:54
 msgid "Name on Card"
 msgstr "Nome impresso no cartão"
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1056
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:79
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:81
 #: Includes/templates/creditCard/redePaymentCreditForm.php:97
 msgid "Card Number"
 msgstr "Número do cartão"
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1060
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:80
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:82
 #: Includes/templates/creditCard/redePaymentCreditForm.php:155
 msgid "Card Expiring Date"
 msgstr "Validade do cartão"
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1064
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:81
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:83
 #: Includes/templates/creditCard/redePaymentCreditForm.php:190
 msgid "Security Code"
 msgstr "Código de segurança"
@@ -3091,8 +2897,7 @@ msgstr "Valida sua chave de licença para desbloquear todos os recursos PRO."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1336
 msgid "Enter your Link Nacional license key to activate PRO features."
-msgstr ""
-"Insira sua chave de licença da Link Nacional para ativar os recursos PRO."
+msgstr "Insira sua chave de licença da Link Nacional para ativar os recursos PRO."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1363
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:147
@@ -3112,12 +2917,8 @@ msgid "View Currencies and Quotes"
 msgstr "Ver Moedas e Cotações"
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1381
-msgid ""
-"These are the real-time exchange rates, indicating the value of each listed "
-"foreign currency in Brazilian Reais (BRL)."
-msgstr ""
-"Estas são as taxas de câmbio em tempo real, indicando o valor de cada moeda "
-"estrangeira listada em Reais brasileiros (BRL)."
+msgid "These are the real-time exchange rates, indicating the value of each listed foreign currency in Brazilian Reais (BRL)."
+msgstr "Estas são as taxas de câmbio em tempo real, indicando o valor de cada moeda estrangeira listada em Reais brasileiros (BRL)."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1392
 msgid "Automatically captures the payment once authorized."
@@ -3125,10 +2926,8 @@ msgstr "Captura automaticamente o pagamento após a autorização."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1393
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1159
-msgid ""
-"Allows the transaction to be captured after authentication automatically."
-msgstr ""
-"Permite que a transação seja capturada automaticamente após a autenticação."
+msgid "Allows the transaction to be captured after authentication automatically."
+msgstr "Permite que a transação seja capturada automaticamente após a autenticação."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1395
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1162
@@ -3176,24 +2975,23 @@ msgid "Select the default status for successfully paid orders."
 msgstr "Selecione o status padrão para pedidos pagos com sucesso."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1432
-msgid ""
-"Choose the status for the order after the payment is successfully completed."
+msgid "Choose the status for the order after the payment is successfully completed."
 msgstr "Escolha o status do pedido após o pagamento ser concluído com sucesso."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1434
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:495
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:483
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1057
 msgid "Processing"
 msgstr "Processando"
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1435
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:496
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:484
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1058
 msgid "Completed"
 msgstr "Concluído"
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1436
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:497
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:485
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1059
 msgid "On Hold"
 msgstr "Em espera"
@@ -3211,20 +3009,12 @@ msgid "Enable automatic refund when the order is cancelled."
 msgstr "Ative o reembolso automático quando o pedido for cancelado."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1450
-msgid ""
-"When enabled, cancelling an order will automatically trigger a refund "
-"through this gateway."
-msgstr ""
-"Quando ativado, cancelar um pedido acionará automaticamente um reembolso por "
-"meio deste gateway."
+msgid "When enabled, cancelling an order will automatically trigger a refund through this gateway."
+msgstr "Quando ativado, cancelar um pedido acionará automaticamente um reembolso por meio deste gateway."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1451
-msgid ""
-"If enabled, WooCommerce will automatically issue a refund via this gateway "
-"when an order is cancelled."
-msgstr ""
-"Se ativado, o WooCommerce emitirá automaticamente um reembolso via este "
-"gateway quando um pedido for cancelado."
+msgid "If enabled, WooCommerce will automatically issue a refund via this gateway when an order is cancelled."
+msgstr "Se ativado, o WooCommerce emitirá automaticamente um reembolso via este gateway quando um pedido for cancelado."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1453
 msgid "Automatically refunds the customer when an order is cancelled."
@@ -3239,53 +3029,38 @@ msgid "Disable the cardholder name field"
 msgstr "Desativar o campo nome do portador do cartão"
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1465
-msgid ""
-"Hide the cardholder name field and use the billing name from the order "
-"instead."
-msgstr ""
-"Oculte o campo nome do portador do cartão e use o nome de cobrança do pedido "
-"em vez disso."
+msgid "Hide the cardholder name field and use the billing name from the order instead."
+msgstr "Oculte o campo nome do portador do cartão e use o nome de cobrança do pedido em vez disso."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1466
-msgid ""
-"Enable this option to use the billing name instead of collecting the "
-"cardholder name separately."
-msgstr ""
-"Ative esta opção para usar o nome de cobrança em vez de coletar o nome do "
-"portador do cartão separadamente."
+msgid "Enable this option to use the billing name instead of collecting the cardholder name separately."
+msgstr "Ative esta opção para usar o nome de cobrança em vez de coletar o nome do portador do cartão separadamente."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1468
 msgid "Disables the cardholder name input and uses the billing name instead."
-msgstr ""
-"Desativa o campo nome do portador do cartão e usa o nome de cobrança em vez "
-"disso."
+msgstr "Desativa o campo nome do portador do cartão e usa o nome de cobrança em vez disso."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1482
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1261
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1259
 msgid "Installment Settings"
 msgstr "Configurações de Parcelamento"
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1490
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1270
-msgid ""
-"Allows the user to select discount or interest on credit card installments."
-msgstr ""
-"Permite que o usuário selecione desconto ou juros nas parcelas do cartão de "
-"crédito."
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1268
+msgid "Allows the user to select discount or interest on credit card installments."
+msgstr "Permite que o usuário selecione desconto ou juros nas parcelas do cartão de crédito."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1491
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1269
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1267
 msgid "Select the option interest or discount. Save to continue configuration."
-msgstr ""
-"Selecione a opção juros ou desconto. Salve para continuar a configuração."
+msgstr "Selecione a opção juros ou desconto. Salve para continuar a configuração."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1493
-msgid ""
-"Defines whether the installment will apply interest or offer a discount."
+msgid "Defines whether the installment will apply interest or offer a discount."
 msgstr "Define se a parcela aplicará juros ou oferecerá desconto."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1499
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1276
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1274
 msgid "Display interest percentage"
 msgstr "Exibir porcentagem de juros"
 
@@ -3294,19 +3069,15 @@ msgid "Display interest percentage. Default (enabled)"
 msgstr "Exibir porcentagem de juros. Padrão (ativado)"
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1503
-msgid ""
-"The percentage applied to each installment will be displayed to the customer "
-"during checkout."
-msgstr ""
-"A porcentagem aplicada a cada parcela será exibida ao cliente durante a "
-"finalização da compra."
+msgid "The percentage applied to each installment will be displayed to the customer during checkout."
+msgstr "A porcentagem aplicada a cada parcela será exibida ao cliente durante a finalização da compra."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1506
 msgid "Displays the interest percentage at checkout."
 msgstr "Exibe a porcentagem de juros na finalização da compra."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1512
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1284
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1282
 msgid "Interest on installments"
 msgstr "Juros do parcelamento"
 
@@ -3315,29 +3086,26 @@ msgid "Allows payment with interest in installments."
 msgstr "Permite pagamento com juros em parcelas."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1516
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1288
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1286
 msgid "Enable to allow interest to be charged on installment payments."
-msgstr ""
-"Ative para permitir que sejam cobrados juros nos pagamentos parcelados."
+msgstr "Ative para permitir que sejam cobrados juros nos pagamentos parcelados."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1518
 msgid "Applies an interest rate to each installment."
 msgstr "Aplica uma taxa de juros a cada parcela."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1524
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1295
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1293
 msgid "Discount on installments"
 msgstr "Desconto nas parcelas"
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1527
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1297
-msgid ""
-"Enable to give a discount when the customer chooses to pay in installments."
-msgstr ""
-"Ative para conceder um desconto quando o cliente escolher pagar em parcelas."
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1295
+msgid "Enable to give a discount when the customer chooses to pay in installments."
+msgstr "Ative para conceder um desconto quando o cliente escolher pagar em parcelas."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1528
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1298
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1296
 msgid "Enables payment with discount on installments."
 msgstr "Habilita pagamento com desconto nas parcelas."
 
@@ -3354,12 +3122,8 @@ msgid "Sets the minimum accepted installment value."
 msgstr "Define o valor mínimo aceito por parcela."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1540
-msgid ""
-"Set the minimum value of each installment for the sale to be considered "
-"interest-free."
-msgstr ""
-"Defina o valor mínimo de cada parcela para que a venda seja considerada sem "
-"juros."
+msgid "Set the minimum value of each installment for the sale to be considered interest-free."
+msgstr "Defina o valor mínimo de cada parcela para que a venda seja considerada sem juros."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1545
 msgid "Defines the lowest possible value for each installment."
@@ -3370,48 +3134,32 @@ msgid "Installment interest"
 msgstr "Juros de parcelamento"
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1557
-msgid ""
-"This option defines the interest on the installment as a percentage. Only "
-"accepts numbers."
-msgstr ""
-"Esta opção define os juros da parcela como porcentagem. Aceita apenas "
-"números."
+msgid "This option defines the interest on the installment as a percentage. Only accepts numbers."
+msgstr "Esta opção define os juros da parcela como porcentagem. Aceita apenas números."
 
 #. translators: %d: installment count
 #. translators: %d is the number of installments
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1564
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1337
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1335
 #, php-format
-msgid ""
-"Interest applied when customer selects to pay in %dx. Leave 0 for no "
-"interest."
-msgstr ""
-"Juros aplicados quando o cliente seleciona pagar em %dx. Deixe 0 para sem "
-"juros."
+msgid "Interest applied when customer selects to pay in %dx. Leave 0 for no interest."
+msgstr "Juros aplicados quando o cliente seleciona pagar em %dx. Deixe 0 para sem juros."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1573
 msgid "Installment discount"
 msgstr "Desconto de parcelamento"
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1577
-msgid ""
-"This option defines the discount on the installment as a percentage. Only "
-"accepts numbers."
-msgstr ""
-"Esta opção define o desconto da parcela como porcentagem. Aceita apenas "
-"números."
+msgid "This option defines the discount on the installment as a percentage. Only accepts numbers."
+msgstr "Esta opção define o desconto da parcela como porcentagem. Aceita apenas números."
 
 #. translators: %d: installment count
 #. translators: %d is the number of installments
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1585
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1354
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1352
 #, php-format
-msgid ""
-"Discount applied when customer selects to pay in %dx. Leave 0 for no "
-"discount."
-msgstr ""
-"Desconto aplicado quando o cliente seleciona pagar em %dx. Deixe 0 para sem "
-"desconto."
+msgid "Discount applied when customer selects to pay in %dx. Leave 0 for no discount."
+msgstr "Desconto aplicado quando o cliente seleciona pagar em %dx. Deixe 0 para sem desconto."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1600
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:462
@@ -3419,10 +3167,9 @@ msgid "Max installments"
 msgstr "Máximo de parcelas"
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1604
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:481
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:466
 msgid "Set the maximum number of installments allowed in credit transactions."
-msgstr ""
-"Defina o número máximo de parcelas permitidas nas transações de crédito."
+msgstr "Defina o número máximo de parcelas permitidas nas transações de crédito."
 
 #: Includes/LknIntegrationRedeForWoocommerceHelper.php:1608
 msgid "Maximum number of installments."
@@ -3484,22 +3231,16 @@ msgstr "Falhou"
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:248
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:333
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:497
-msgid "Integration Rede Itaú for WooCommerce"
-msgstr "Integration Rede Itaú for WooCommerce"
+msgid "Rede Itaú Checkout for WooCommerce"
+msgstr "Rede Itaú Checkout for WooCommerce"
 
 #: Includes/LknIntegrationRedeForWoocommerceMaxipagoRemovedNotice.php:103
 msgid "You do not have permission to dismiss this notice."
 msgstr "Você não tem permissão para dispensar este aviso."
 
 #: Includes/LknIntegrationRedeForWoocommerceMccInfo.php:130
-msgid ""
-"Some business activities, identified by the MCC code, must be registered "
-"with the card brand monitoring programs. Without this registration Rede may "
-"decline the transaction — that is not a failure of this plugin."
-msgstr ""
-"Algumas atividades comerciais, identificadas pelo código MCC, precisam de "
-"cadastro nos programas de monitoramento das bandeiras. Sem esse cadastro a "
-"Rede pode recusar a transação — isso não é uma falha do plugin."
+msgid "Some business activities, identified by the MCC code, must be registered with the card brand monitoring programs. Without this registration Rede may decline the transaction — that is not a failure of this plugin."
+msgstr "Algumas atividades comerciais, identificadas pelo código MCC, precisam de cadastro nos programas de monitoramento das bandeiras. Sem esse cadastro a Rede pode recusar a transação — isso não é uma falha do plugin."
 
 #: Includes/LknIntegrationRedeForWoocommerceMccInfo.php:131
 msgid "Which MCCs require registration?"
@@ -3518,12 +3259,8 @@ msgid "Brands"
 msgstr "Bandeiras"
 
 #: Includes/LknIntegrationRedeForWoocommerceMccInfo.php:136
-msgid ""
-"To register, contact Rede and request enrollment in the monitoring program "
-"of each brand."
-msgstr ""
-"Para se cadastrar, procure a Rede e solicite a inclusão no programa de "
-"monitoramento de cada bandeira."
+msgid "To register, contact Rede and request enrollment in the monitoring program of each brand."
+msgstr "Para se cadastrar, procure a Rede e solicite a inclusão no programa de monitoramento de cada bandeira."
 
 #: Includes/LknIntegrationRedeForWoocommerceMccInfo.php:150
 msgid "Pharmaceuticals and pharmacies — wholesale"
@@ -3564,8 +3301,8 @@ msgstr "Aviso: atualização importante do plugin PRO"
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateEmail.php:149
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:249
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:334
-msgid "Integration Rede Itaú for WooCommerce PRO"
-msgstr "Integration Rede Itaú for WooCommerce PRO"
+msgid "Rede Itaú Checkout for WooCommerce PRO"
+msgstr "Rede Itaú Checkout for WooCommerce PRO"
 
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateEmail.php:169
 msgid "Notice"
@@ -3578,21 +3315,14 @@ msgstr "Olá!"
 #. translators: %1$s: PRO plugin name
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateEmail.php:180
 #, php-format
-msgid ""
-"An important update for the %1$s plugin is available and needs to be applied."
-msgstr ""
-"Uma atualização importante para o plugin %1$s está disponível e precisa ser "
-"aplicada."
+msgid "An important update for the %1$s plugin is available and needs to be applied."
+msgstr "Uma atualização importante para o plugin %1$s está disponível e precisa ser aplicada."
 
 #. translators: %1$s: minimum PRO version
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateEmail.php:187
 #, php-format
-msgid ""
-"This version of the free plugin requires PRO version %1$s or higher to avoid "
-"failures on the settings screen and at checkout."
-msgstr ""
-"Esta versão do plugin gratuito requer a versão PRO %1$s ou superior para "
-"evitar falhas na tela de configurações e na finalização da compra."
+msgid "This version of the free plugin requires PRO version %1$s or higher to avoid failures on the settings screen and at checkout."
+msgstr "Esta versão do plugin gratuito requer a versão PRO %1$s ou superior para evitar falhas na tela de configurações e na finalização da compra."
 
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateEmail.php:191
 msgid "How to update:"
@@ -3608,21 +3338,15 @@ msgstr "Vá para a página \"Plugins\"."
 
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateEmail.php:195
 msgid "Update the PRO plugin using the update notification shown in the admin."
-msgstr ""
-"Atualize o plugin PRO usando a notificação de atualização exibida no painel "
-"administrativo."
+msgstr "Atualize o plugin PRO usando a notificação de atualização exibida no painel administrativo."
 
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateEmail.php:198
 msgid "Go to Plugins"
 msgstr "Ir para Plugins"
 
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateEmail.php:200
-msgid ""
-"We recommend performing the update as soon as possible. Your data will not "
-"be changed."
-msgstr ""
-"Recomendamos realizar a atualização o quanto antes. Seus dados não serão "
-"alterados."
+msgid "We recommend performing the update as soon as possible. Your data will not be changed."
+msgstr "Recomendamos realizar a atualização o quanto antes. Seus dados não serão alterados."
 
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateEmail.php:205
 msgid "Sincerely, the Link Nacional team"
@@ -3648,20 +3372,12 @@ msgstr "Atualização importante do plugin PRO"
 #. translators: %1$s: FREE plugin name, %2$s: PRO plugin name, %3$s: minimum PRO version
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:268
 #, php-format
-msgid ""
-"The plugin %1$s requires version %3$s or higher of %2$s. Your installed "
-"version is out of date."
-msgstr ""
-"O plugin %1$s requer a versão %3$s ou superior do %2$s. Sua versão instalada "
-"está desatualizada."
+msgid "The plugin %1$s requires version %3$s or higher of %2$s. Your installed version is out of date."
+msgstr "O plugin %1$s requer a versão %3$s ou superior do %2$s. Sua versão instalada está desatualizada."
 
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:278
-msgid ""
-"Update the PRO plugin to avoid failures on the settings screen and at "
-"checkout. Your data will not be changed."
-msgstr ""
-"Atualize o plugin PRO para evitar falhas na tela de configurações e na "
-"finalização da compra. Seus dados não serão alterados."
+msgid "Update the PRO plugin to avoid failures on the settings screen and at checkout. Your data will not be changed."
+msgstr "Atualize o plugin PRO para evitar falhas na tela de configurações e na finalização da compra. Seus dados não serão alterados."
 
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:281
 msgid "More secure transactions"
@@ -3691,12 +3407,8 @@ msgstr "Atualizar"
 #. translators: %1$s: PRO plugin name, %2$s: minimum PRO version
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:353
 #, php-format
-msgid ""
-"An important update for the %1$s plugin is available (version %2$s or "
-"higher). Update it to avoid failures in the configuration and at checkout."
-msgstr ""
-"Uma atualização importante para o plugin %1$s está disponível (versão %2$s "
-"ou superior). Atualize-o para evitar falhas na configuração e na finalização."
+msgid "An important update for the %1$s plugin is available (version %2$s or higher). Update it to avoid failures in the configuration and at checkout."
+msgstr "Uma atualização importante para o plugin %1$s está disponível (versão %2$s ou superior). Atualize-o para evitar falhas na configuração e na finalização."
 
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:364
 #: Includes/views/notices/lkn-integration-rede-for-woocommerce-notice-maxipago-removed.php:57
@@ -3709,9 +3421,7 @@ msgstr "Você não tem permissão para atualizar plugins."
 
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:414
 msgid "No update available at the moment. Update from the Plugins screen."
-msgstr ""
-"Nenhuma atualização disponível no momento. Atualize a partir da tela de "
-"Plugins."
+msgstr "Nenhuma atualização disponível no momento. Atualize a partir da tela de Plugins."
 
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:422
 msgid "Updated successfully. Reloading…"
@@ -3802,9 +3512,9 @@ msgstr "Autenticação 3D Secure concluída com desafio"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixHelper.php:65
 #: Includes/LknIntegrationRedeForWoocommerceWcPixHelper.php:75
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:873
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:879
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:883
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:866
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:872
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:876
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:389
 msgid "Request error: "
 msgstr "Erro na requisição: "
@@ -3843,22 +3553,15 @@ msgstr "Habilite ou desabilite o método de pagamento Pix."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:74
 msgid "Enable this option to allow customers to pay with pix using Rede API."
-msgstr ""
-"Habilite esta opção para permitir que os clientes paguem com Pix usando a "
-"API da Rede."
+msgstr "Habilite esta opção para permitir que os clientes paguem com Pix usando a API da Rede."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:80
 msgid "Pay with the Rede Pix"
 msgstr "Pague com o Rede Pix"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:84
-msgid ""
-"This text will appear as the payment method title during checkout. Choose "
-"something your customers will easily understand, like “Pay with Pix (Rede)”."
-msgstr ""
-"Este texto aparecerá como o título do método de pagamento durante a "
-"finalização. Escolha algo que seus clientes entendam facilmente, como “Pagar "
-"com Pix (Rede)”."
+msgid "This text will appear as the payment method title during checkout. Choose something your customers will easily understand, like “Pay with Pix (Rede)”."
+msgstr "Este texto aparecerá como o título do método de pagamento durante a finalização. Escolha algo que seus clientes entendam facilmente, como “Pagar com Pix (Rede)”."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:90
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRedeBlocks.php:52
@@ -3869,25 +3572,16 @@ msgstr "Pague sua compra com Pix através de "
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:95
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:343
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:983
-msgid ""
-"Provide a brief message that informs the customer how the payment will be "
-"processed. For example: “Your payment will be securely processed by Rede.”"
-msgstr ""
-"Forneça uma mensagem breve que informe ao cliente como o pagamento será "
-"processado. Por exemplo: “Seu pagamento será processado com segurança pela "
-"Rede.”"
+msgid "Provide a brief message that informs the customer how the payment will be processed. For example: “Your payment will be securely processed by Rede.”"
+msgstr "Forneça uma mensagem breve que informe ao cliente como o pagamento será processado. Por exemplo: “Seu pagamento será processado com segurança pela Rede.”"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:99
 msgid "Endpoint"
 msgstr "Endpoint"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:101
-msgid ""
-"Return URL to automatically update the status of orders paid via debit on "
-"the Rede."
-msgstr ""
-"URL de retorno para atualizar automaticamente o status dos pedidos pagos via "
-"débito na Rede."
+msgid "Return URL to automatically update the status of orders paid via debit on the Rede."
+msgstr "URL de retorno para atualizar automaticamente o status dos pedidos pagos via débito na Rede."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:107
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:369
@@ -3949,101 +3643,84 @@ msgid "Displays the \"Finish and Generate PIX\" button at checkout."
 msgstr "Exibe o botão \"Finalizar e gerar PIX\" na finalização."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:213
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:525
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1366
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:513
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1364
 msgid "Debug"
 msgstr "Depurar"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:215
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:527
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1368
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:515
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1366
 msgid "Enable debug logs."
 msgstr "Ativar logs de depuração."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:215
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:527
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1368
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:515
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1366
 msgid "See logs"
 msgstr "Ver logs"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:217
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:530
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1370
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:518
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1368
 msgid "Enable transaction logging."
 msgstr "Habilitar a geração de registros das transações."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:218
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:232
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:529
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1371
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1384
-msgid ""
-"Enable this option to log payment requests and responses for troubleshooting "
-"purposes."
-msgstr ""
-"Habilite esta opção para registrar solicitações e respostas de pagamento "
-"para fins de solução de problemas."
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:517
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1369
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1382
+msgid "Enable this option to log payment requests and responses for troubleshooting purposes."
+msgstr "Habilite esta opção para registrar solicitações e respostas de pagamento para fins de solução de problemas."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:220
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:532
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1373
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:520
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1371
 msgid "When enabled, all Rede transactions will be logged."
 msgstr "Quando habilitado, todas as transações da Rede serão registradas."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:227
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:558
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1379
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:546
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1377
 msgid "View Order Log"
 msgstr "Ver log do pedido"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:229
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:560
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1381
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:548
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1379
 msgid "Enables viewing the transaction log within the order."
 msgstr "Permite visualizar o log da transação dentro do pedido."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:231
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:563
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1383
-msgid ""
-"Useful for quickly viewing payment log data without accessing the system log "
-"files."
-msgstr ""
-"Útil para visualizar rapidamente os dados de log de pagamento sem acessar os "
-"arquivos de log do sistema."
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:551
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1381
+msgid "Useful for quickly viewing payment log data without accessing the system log files."
+msgstr "Útil para visualizar rapidamente os dados de log de pagamento sem acessar os arquivos de log do sistema."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:234
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:565
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1386
-msgid ""
-"Enable this to show the transaction details for Rede payments directly in "
-"each order’s admin panel."
-msgstr ""
-"Habilite isto para mostrar os detalhes da transação de pagamentos da Rede "
-"diretamente no painel administrativo de cada pedido."
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:553
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1384
+msgid "Enable this to show the transaction details for Rede payments directly in each order’s admin panel."
+msgstr "Habilite isto para mostrar os detalhes da transação de pagamentos da Rede diretamente no painel administrativo de cada pedido."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:238
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:569
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1390
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:557
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1388
 msgid "Clear Order Logs"
 msgstr "Limpar logs do pedido"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:242
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:574
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1394
-msgid ""
-"Use only if you no longer need the Rede transaction logs for past orders."
-msgstr ""
-"Use somente se você não precisar mais dos logs de transação da Rede de "
-"pedidos anteriores."
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:562
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1392
+msgid "Use only if you no longer need the Rede transaction logs for past orders."
+msgstr "Use somente se você não precisar mais dos logs de transação da Rede de pedidos anteriores."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:243
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:573
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1395
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:561
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1393
 msgid "Click this button to delete all Rede log data stored in orders."
-msgstr ""
-"Clique neste botão para excluir todos os dados de log da Rede armazenados "
-"nos pedidos."
+msgstr "Clique neste botão para excluir todos os dados de log da Rede armazenados nos pedidos."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:330
 msgid "Invalid PIX response from Rede API."
@@ -4272,27 +3949,15 @@ msgstr "Permite pagamento com Rede"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:318
 msgid "Check this box and save to enable credit card settings."
-msgstr ""
-"Marque esta caixa e salve para habilitar as configurações de cartão de "
-"crédito."
+msgstr "Marque esta caixa e salve para habilitar as configurações de cartão de crédito."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:322
-msgid ""
-"Enable this option to allow customers to pay with credit cards using Rede "
-"API."
-msgstr ""
-"Habilite esta opção para permitir que os clientes paguem com cartões de "
-"crédito usando a API da Rede."
+msgid "Enable this option to allow customers to pay with credit cards using Rede API."
+msgstr "Habilite esta opção para permitir que os clientes paguem com cartões de crédito usando a API da Rede."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:332
-msgid ""
-"This text will appear as the payment method title during checkout. Choose "
-"something your customers will easily understand, like “Pay with credit card "
-"(Rede)”."
-msgstr ""
-"Este texto aparecerá como o título do método de pagamento durante a "
-"finalização. Escolha algo que seus clientes entendam facilmente, como “Pagar "
-"com cartão de crédito (Rede)”."
+msgid "This text will appear as the payment method title during checkout. Choose something your customers will easily understand, like “Pay with credit card (Rede)”."
+msgstr "Este texto aparecerá como o título do método de pagamento durante a finalização. Escolha algo que seus clientes entendam facilmente, como “Pagar com cartão de crédito (Rede)”."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:339
 #: Includes/templates/creditCard/redePaymentCreditForm.php:24
@@ -4300,12 +3965,8 @@ msgid "Pay for your purchase with a credit card through "
 msgstr "Pague sua compra com cartão de crédito através de "
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:362
-msgid ""
-"Select \"Tests\" to test transactions in sandbox mode. Use \"Production\" "
-"for real transactions."
-msgstr ""
-"Selecione \"Testes\" para testar transações no modo sandbox. Use "
-"\"Produção\" para transações reais."
+msgid "Select \"Tests\" to test transactions in sandbox mode. Use \"Production\" for real transactions."
+msgstr "Selecione \"Testes\" para testar transações no modo sandbox. Use \"Produção\" para transações reais."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:390
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:402
@@ -4317,12 +3978,8 @@ msgid "Enable sending the payment description to Rede."
 msgstr "Habilite o envio da descrição do pagamento para a Rede."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:393
-msgid ""
-"Send payment description to the Rede. If errors occur, disable this option "
-"to ensure correct transaction processing."
-msgstr ""
-"Envie a descrição do pagamento para a Rede. Se ocorrerem erros, desabilite "
-"esta opção para garantir o processamento correto da transação."
+msgid "Send payment description to the Rede. If errors occur, disable this option to ensure correct transaction processing."
+msgstr "Envie a descrição do pagamento para a Rede. Se ocorrerem erros, desabilite esta opção para garantir o processamento correto da transação."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:394
 msgid "I have enabled the payment description feature in the"
@@ -4346,11 +4003,8 @@ msgid "Description to be sent to Rede."
 msgstr "Descrição a ser enviada para a Rede."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:405
-msgid ""
-"Set the description to be sent to Rede along with the payment transaction."
-msgstr ""
-"Defina a descrição que será enviada para a Rede junto com a transação de "
-"pagamento."
+msgid "Set the description to be sent to Rede along with the payment transaction."
+msgstr "Defina a descrição que será enviada para a Rede junto com a transação de pagamento."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:410
 msgid "Payment description sent to Rede."
@@ -4367,12 +4021,8 @@ msgstr "Desabilite para carregar o plugin durante a finalização."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:419
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1069
-msgid ""
-"Disable to load the plugin during checkout. Enable to prevent infinite "
-"loading errors."
-msgstr ""
-"Desabilite para carregar o plugin durante a finalização. Habilite para "
-"evitar erros de carregamento infinito."
+msgid "Disable to load the plugin during checkout. Enable to prevent infinite loading errors."
+msgstr "Desabilite para carregar o plugin durante a finalização. Habilite para evitar erros de carregamento infinito."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:420
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1074
@@ -4381,14 +4031,8 @@ msgstr "Carregar plugin no checkout. Padrão (ativado)"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:423
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1072
-msgid ""
-"This feature controls the plugin's loading on the checkout page. It's "
-"enabled by default to prevent infinite loading errors and should only be "
-"disabled if you're experiencing issues with the gateway."
-msgstr ""
-"Este recurso controla o carregamento do plugin na página de finalização. Ele "
-"é habilitado por padrão para evitar erros de carregamento infinito e só deve "
-"ser desabilitado se você estiver enfrentando problemas com o gateway."
+msgid "This feature controls the plugin's loading on the checkout page. It's enabled by default to prevent infinite loading errors and should only be disabled if you're experiencing issues with the gateway."
+msgstr "Este recurso controla o carregamento do plugin na página de finalização. Ele é habilitado por padrão para evitar erros de carregamento infinito e só deve ser desabilitado se você estiver enfrentando problemas com o gateway."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:428
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1079
@@ -4409,11 +4053,8 @@ msgstr "Mostrar cartão animado durante a finalização"
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:440
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1087
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1091
-msgid ""
-"Displays a card with visual animations during the order payment checkout."
-msgstr ""
-"Exibe um cartão com animações visuais durante a finalização do pagamento do "
-"pedido."
+msgid "Displays a card with visual animations during the order payment checkout."
+msgstr "Exibe um cartão com animações visuais durante a finalização do pagamento do pedido."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:437
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1088
@@ -4421,7 +4062,7 @@ msgid "Enable to improve the visual experience at checkout."
 msgstr "Ative para melhorar a experiência visual na finalização."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:445
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebitBlocks.php:163
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebitBlocks.php:164
 #: Includes/templates/admin/lkn-rede-fields-preview.php:89
 #: Includes/templates/debitCard/redePaymentDebitCompactForm.php:71
 #: Includes/templates/debitCard/redePaymentDebitCompactForm.php:75
@@ -4439,157 +4080,142 @@ msgstr "Valor da menor parcela"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:453
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1228
-msgid ""
-"Set the minimum installment value for credit card payments. Accepted minimum "
-"value by REDE: 5."
-msgstr ""
-"Defina o valor mínimo da parcela para pagamentos com cartão de crédito. "
-"Valor mínimo aceito pela REDE: 5."
+msgid "Set the minimum installment value for credit card payments. Accepted minimum value by REDE: 5."
+msgstr "Defina o valor mínimo da parcela para pagamentos com cartão de crédito. Valor mínimo aceito pela REDE: 5."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:454
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1229
-msgid ""
-"Set the minimum allowed amount for each installment in credit transactions."
-msgstr ""
-"Defina o valor mínimo permitido para cada parcela nas transações de crédito."
+msgid "Set the minimum allowed amount for each installment in credit transactions."
+msgstr "Defina o valor mínimo permitido para cada parcela nas transações de crédito."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:458
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1233
 msgid "Enter the minimum value each installment must have."
 msgstr "Insira o valor mínimo que cada parcela deve ter."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:483
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:576
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:465
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1253
+msgid "The maximum accepted by Rede is defined by your PV (affiliation) and may vary according to your account settings on Rede."
+msgstr "O máximo aceito pela Rede é definido pelo seu PV (afiliação) e pode variar conforme as configurações da sua conta na Rede."
+
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:471
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:564
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1251
 msgid "Choose the maximum number of installments per order."
 msgstr "Escolha o número máximo de parcelas por pedido."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:491
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:479
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1053
 msgid "Choose what status to set orders after successful payment."
-msgstr ""
-"Escolha qual status definir para os pedidos após o pagamento bem-sucedido."
+msgstr "Escolha qual status definir para os pedidos após o pagamento bem-sucedido."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:492
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:480
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1054
-msgid ""
-"Select the order status that will be applied when payment is successfully "
-"processed."
-msgstr ""
-"Selecione o status do pedido que será aplicado quando o pagamento for "
-"processado com sucesso."
+msgid "Select the order status that will be applied when payment is successfully processed."
+msgstr "Selecione o status do pedido que será aplicado quando o pagamento for processado com sucesso."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:500
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:488
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1062
-msgid ""
-"Choose the status that approved payments should have. \"Processing\" is "
-"recommended for most cases."
-msgstr ""
-"Escolha o status que os pagamentos aprovados devem ter. \"Processando\" é "
-"recomendado para a maioria dos casos."
+msgid "Choose the status that approved payments should have. \"Processing\" is recommended for most cases."
+msgstr "Escolha o status que os pagamentos aprovados devem ter. \"Processando\" é recomendado para a maioria dos casos."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:562
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:550
 msgid "Displays Rede transaction logs inside WooCommerce order details."
-msgstr ""
-"Exibe os logs de transação da Rede dentro dos detalhes do pedido do "
-"WooCommerce."
+msgstr "Exibe os logs de transação da Rede dentro dos detalhes do pedido do WooCommerce."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:782
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:775
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:228
 msgid "Could not obtain the OAuth2 authentication token for "
 msgstr "Não foi possível obter token de autenticação OAuth2 para "
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:899
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:901
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:892
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:894
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:442
 msgid "Transaction error"
 msgstr "Erro na transação"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:941
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:943
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:934
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:936
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:487
 msgid "Transaction declined"
 msgstr "Transação recusada"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:993
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1783
-msgid ""
-"Your payment session has expired. Please review the order and try again."
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:986
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1781
+msgid "Your payment session has expired. Please review the order and try again."
 msgstr "Sua sessão de pagamento expirou. Revise o pedido e tente novamente."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1051
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1057
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1887
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1044
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1050
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1885
 msgid "CardNumber: Required parameter missing"
 msgstr "CardNumber: parâmetro obrigatório ausente"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1061
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1054
 msgid "Please enter a valid credit card number"
 msgstr "Por favor, insira um número de cartão de crédito válido"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1070
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1076
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1903
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1910
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1063
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1069
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1901
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1908
 msgid "CardNumber: Invalid parameter format"
 msgstr "CardNumber: formato de parâmetro inválido"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1080
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1914
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1073
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1912
 msgid "One or more invalid fields"
 msgstr "Um ou mais campos inválidos"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1089
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1082
 msgid "Invalid installments number"
 msgstr "Número de parcelas inválido"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1095
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1088
 msgid "Invalid installments"
 msgstr "Parcelas inválidas"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1099
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1092
 msgid "Invalid number of installments"
 msgstr "Número de parcelas inválido"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1273
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2208
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1266
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2206
 msgid "Refund request error: "
 msgstr "Erro na requisição de reembolso: "
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1281
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2216
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1274
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2214
 msgid "Refund error"
 msgstr "Erro no reembolso"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1305
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2240
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1298
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2238
 msgid "Total refund already processed, check the order notes block."
 msgstr "Reembolso total já processado, verifique o bloco de notas do pedido."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1311
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2246
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1304
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2244
 msgid "Order or transaction invalid for refund."
 msgstr "Pedido ou transação inválido para reembolso."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1332
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2267
-msgid ""
-"Partial refunds are not allowed. You must refund the total order amount."
-msgstr ""
-"Reembolsos parciais não são permitidos. Você deve reembolsar o valor total "
-"do pedido."
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1325
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2265
+msgid "Partial refunds are not allowed. You must refund the total order amount."
+msgstr "Reembolsos parciais não são permitidos. Você deve reembolsar o valor total do pedido."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1353
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2288
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1346
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2286
 msgid "Refunded:"
 msgstr "Reembolsado:"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1356
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2291
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:1349
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2289
 msgid "Invalid refund amount."
 msgstr "Valor de reembolso inválido."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:78
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebitBlocks.php:156
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeCreditBlocks.php:80
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebitBlocks.php:157
 msgid "Please fill in all fields correctly."
 msgstr "Por favor, preencha todos os campos corretamente."
 
@@ -4599,37 +4225,20 @@ msgid "Pay with Rede Debit and Credit 3DS"
 msgstr "Pague com Rede Débito e Crédito 3DS"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:31
-msgid ""
-"Enables and configures payments with Rede Debit and Credit cards using 3D "
-"Secure"
-msgstr ""
-"Habilita e configura pagamentos com cartões de Débito e Crédito Rede usando "
-"3D Secure"
+msgid "Enables and configures payments with Rede Debit and Credit cards using 3D Secure"
+msgstr "Habilita e configura pagamentos com cartões de Débito e Crédito Rede usando 3D Secure"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:425
-msgid ""
-"Card not enrolled in 3D Secure. Retrying transaction without 3DS (fallback "
-"\"continue without 3DS\")."
-msgstr ""
-"Cartão não cadastrado no 3D Secure. Tentando novamente a transação sem 3DS "
-"(fallback \"continuar sem 3DS\")."
+msgid "Card not enrolled in 3D Secure. Retrying transaction without 3DS (fallback \"continue without 3DS\")."
+msgstr "Cartão não cadastrado no 3D Secure. Tentando novamente a transação sem 3DS (fallback \"continuar sem 3DS\")."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:454
-msgid ""
-"3D Secure authentication is mandatory for debit card transactions but is not "
-"available for this card. Transaction declined for regulatory compliance."
-msgstr ""
-"A autenticação 3D Secure é obrigatória para transações com cartão de débito, "
-"mas não está disponível para este cartão. Transação recusada por "
-"conformidade regulatória."
+msgid "3D Secure authentication is mandatory for debit card transactions but is not available for this card. Transaction declined for regulatory compliance."
+msgstr "A autenticação 3D Secure é obrigatória para transações com cartão de débito, mas não está disponível para este cartão. Transação recusada por conformidade regulatória."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:457
-msgid ""
-"3D Secure authentication is not available for this card. Transaction "
-"declined for security compliance."
-msgstr ""
-"A autenticação 3D Secure não está disponível para este cartão. Transação "
-"recusada por conformidade de segurança."
+msgid "3D Secure authentication is not available for this card. Transaction declined for security compliance."
+msgstr "A autenticação 3D Secure não está disponível para este cartão. Transação recusada por conformidade de segurança."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:609
 msgid "Invalid order or order key."
@@ -4644,12 +4253,8 @@ msgid "Customer returned from 3D Secure authentication - Failure"
 msgstr "Cliente retornou da autenticação 3D Secure - Falha"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:641
-msgid ""
-"Payment failed during 3D Secure authentication. Please try again or use a "
-"different payment method."
-msgstr ""
-"O pagamento falhou durante a autenticação 3D Secure. Tente novamente ou use "
-"um método de pagamento diferente."
+msgid "Payment failed during 3D Secure authentication. Please try again or use a different payment method."
+msgstr "O pagamento falhou durante a autenticação 3D Secure. Tente novamente ou use um método de pagamento diferente."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:746
 msgid "CVV"
@@ -4661,77 +4266,44 @@ msgid "Rede Debit/Credit:"
 msgstr "Rede Debit/Credit:"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:922
-msgid ""
-"The minimum installment value must be a number greater than or equal to 5. "
-"The value has been automatically adjusted to 5."
-msgstr ""
-"O valor mínimo da parcela deve ser um número maior ou igual a 5. O valor foi "
-"ajustado automaticamente para 5."
+msgid "The minimum installment value must be a number greater than or equal to 5. The value has been automatically adjusted to 5."
+msgstr "O valor mínimo da parcela deve ser um número maior ou igual a 5. O valor foi ajustado automaticamente para 5."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:935
-msgid ""
-"The minimum installment value must be greater than or equal to 5. The value "
-"has been automatically adjusted to 5."
-msgstr ""
-"O valor mínimo da parcela deve ser maior ou igual a 5. O valor foi ajustado "
-"automaticamente para 5."
+msgid "The minimum installment value must be greater than or equal to 5. The value has been automatically adjusted to 5."
+msgstr "O valor mínimo da parcela deve ser maior ou igual a 5. O valor foi ajustado automaticamente para 5."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:960
 msgid "Enable or disable the debit and credit card payment method."
-msgstr ""
-"Ative ou desative o método de pagamento com cartão de débito e crédito."
+msgstr "Ative ou desative o método de pagamento com cartão de débito e crédito."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:961
 msgid "Check this box and save to enable debit and credit card settings."
-msgstr ""
-"Marque esta caixa e salve para habilitar as configurações de cartão de "
-"débito e crédito."
+msgstr "Marque esta caixa e salve para habilitar as configurações de cartão de débito e crédito."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:963
-msgid ""
-"Enable this option to allow customers to pay with debit and credit cards "
-"using Rede API with 3D Secure."
-msgstr ""
-"Ative esta opção para permitir que os clientes paguem com cartões de débito "
-"e crédito usando a API Rede com 3D Secure."
+msgid "Enable this option to allow customers to pay with debit and credit cards using Rede API with 3D Secure."
+msgstr "Ative esta opção para permitir que os clientes paguem com cartões de débito e crédito usando a API Rede com 3D Secure."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:973
-msgid ""
-"This text will appear as the payment method title during checkout. Choose "
-"something your customers will easily understand, like “Pay with debit and "
-"credit card (Rede 3DS)”."
-msgstr ""
-"Este texto aparecerá como o título do método de pagamento durante a "
-"finalização. Escolha algo que seus clientes entendam facilmente, como “Pague "
-"com cartão de débito e crédito (Rede 3DS)”."
+msgid "This text will appear as the payment method title during checkout. Choose something your customers will easily understand, like “Pay with debit and credit card (Rede 3DS)”."
+msgstr "Este texto aparecerá como o título do método de pagamento durante a finalização. Escolha algo que seus clientes entendam facilmente, como “Pague com cartão de débito e crédito (Rede 3DS)”."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:979
-msgid ""
-"Pay for your purchase with a debit or credit card through Rede with 3D "
-"Secure authentication"
-msgstr ""
-"Pague sua compra com cartão de débito ou crédito pela Rede com autenticação "
-"3D Secure"
+msgid "Pay for your purchase with a debit or credit card through Rede with 3D Secure authentication"
+msgstr "Pague sua compra com cartão de débito ou crédito pela Rede com autenticação 3D Secure"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:992
-msgid ""
-"Select \"Tests\" to test transactions in sandbox mode. Use \"Production\" "
-"for real transactions.”"
-msgstr ""
-"Selecione \"Testes\" para testar transações no modo sandbox. Use "
-"\"Produção\" para transações reais.”"
+msgid "Select \"Tests\" to test transactions in sandbox mode. Use \"Production\" for real transactions.”"
+msgstr "Selecione \"Testes\" para testar transações no modo sandbox. Use \"Produção\" para transações reais.”"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1026
 msgid "Enable Payment Description"
 msgstr "Habilitar descrição do pagamento"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1028
-msgid ""
-"Send a custom payment description to Rede that appears on customer "
-"statements. Disable if it causes transaction errors."
-msgstr ""
-"Envie uma descrição de pagamento personalizada para a Rede que apareça nas "
-"faturas do cliente. Desative se causar erros na transação."
+msgid "Send a custom payment description to Rede that appears on customer statements. Disable if it causes transaction errors."
+msgstr "Envie uma descrição de pagamento personalizada para a Rede que apareça nas faturas do cliente. Desative se causar erros na transação."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1029
 msgid "Enable payment descriptions in the"
@@ -4742,49 +4314,32 @@ msgid "first"
 msgstr "primeiro"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1031
-msgid ""
-"Allow custom payment descriptions to be sent to Rede for customer statement "
-"identification."
-msgstr ""
-"Permitir que descrições de pagamento personalizadas sejam enviadas para a "
-"Rede para identificação na fatura do cliente."
+msgid "Allow custom payment descriptions to be sent to Rede for customer statement identification."
+msgstr "Permitir que descrições de pagamento personalizadas sejam enviadas para a Rede para identificação na fatura do cliente."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1033
 msgid "Enable custom payment description feature for Rede transactions."
-msgstr ""
-"Habilitar o recurso de descrição de pagamento personalizada para transações "
-"Rede."
+msgstr "Habilitar o recurso de descrição de pagamento personalizada para transações Rede."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1038
 msgid "Payment Description Text"
 msgstr "Texto da descrição do pagamento"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1040
-msgid ""
-"Enter the custom description (max 20 characters) that will appear on "
-"customer credit card statements."
-msgstr ""
-"Digite a descrição personalizada (máx. 20 caracteres) que aparecerá na "
-"fatura do cartão de crédito do cliente."
+msgid "Enter the custom description (max 20 characters) that will appear on customer credit card statements."
+msgstr "Digite a descrição personalizada (máx. 20 caracteres) que aparecerá na fatura do cartão de crédito do cliente."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1041
 msgid "Custom text displayed on customer statements (maximum 20 characters)."
-msgstr ""
-"Texto personalizado exibido nas faturas do cliente (máximo de 20 caracteres)."
+msgstr "Texto personalizado exibido nas faturas do cliente (máximo de 20 caracteres)."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1043
 msgid "Custom identifier text for customer credit card statements."
-msgstr ""
-"Texto de identificação personalizado para as faturas do cartão de crédito do "
-"cliente."
+msgstr "Texto de identificação personalizado para as faturas do cartão de crédito do cliente."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1070
-msgid ""
-"Select the position where the PIX layout will be displayed on the checkout "
-"page."
-msgstr ""
-"Selecione a posição em que o layout do PIX será exibido na página de "
-"finalização."
+msgid "Select the position where the PIX layout will be displayed on the checkout page."
+msgstr "Selecione a posição em que o layout do PIX será exibido na página de finalização."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1096
 msgid "Show card brand icons"
@@ -4796,18 +4351,15 @@ msgstr "Habilitar exibição dos ícones da bandeira do cartão"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1099
 msgid "Show or hide card brand icons on the checkout page."
-msgstr ""
-"Mostrar ou ocultar os ícones da bandeira do cartão na página de finalização."
+msgstr "Mostrar ou ocultar os ícones da bandeira do cartão na página de finalização."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1100
 msgid "Enable to display card brand icons on the checkout page."
-msgstr ""
-"Ative para exibir os ícones da bandeira do cartão na página de finalização."
+msgstr "Ative para exibir os ícones da bandeira do cartão na página de finalização."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1103
 msgid "Allows you to show or hide card brand icons on the checkout."
-msgstr ""
-"Permite mostrar ou ocultar os ícones da bandeira do cartão na finalização."
+msgstr "Permite mostrar ou ocultar os ícones da bandeira do cartão na finalização."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1109
 msgid "Hide Rede logo"
@@ -4819,40 +4371,24 @@ msgstr "Ocultar o logo da Rede exibido com a descrição"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1112
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1116
-msgid ""
-"Hides the Rede logo displayed next to the payment method description on the "
-"checkout."
-msgstr ""
-"Oculta o logo da Rede exibido ao lado da descrição do método de pagamento na "
-"finalização."
+msgid "Hides the Rede logo displayed next to the payment method description on the checkout."
+msgstr "Oculta o logo da Rede exibido ao lado da descrição do método de pagamento na finalização."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1113
-msgid ""
-"By default the Rede logo is shown with the description. Enable to hide it."
-msgstr ""
-"Por padrão, o logo da Rede é exibido com a descrição. Ative para ocultá-lo."
+msgid "By default the Rede logo is shown with the description. Enable to hide it."
+msgstr "Por padrão, o logo da Rede é exibido com a descrição. Ative para ocultá-lo."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1122
 msgid "Card Type Restriction"
 msgstr "Restrição de tipo de cartão"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1125
-msgid ""
-"Choose which card types are accepted for payment. This setting controls "
-"whether customers can use credit cards, debit cards, or both."
-msgstr ""
-"Escolha quais tipos de cartão são aceitos para pagamento. Esta configuração "
-"controla se os clientes podem usar cartões de crédito, cartões de débito ou "
-"ambos."
+msgid "Choose which card types are accepted for payment. This setting controls whether customers can use credit cards, debit cards, or both."
+msgstr "Escolha quais tipos de cartão são aceitos para pagamento. Esta configuração controla se os clientes podem usar cartões de crédito, cartões de débito ou ambos."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1126
-msgid ""
-"Select the card types that will be accepted during payment processing. This "
-"helps control the payment flow based on your business needs."
-msgstr ""
-"Selecione os tipos de cartão que serão aceitos durante o processamento do "
-"pagamento. Isso ajuda a controlar o fluxo de pagamento com base nas "
-"necessidades do seu negócio."
+msgid "Select the card types that will be accepted during payment processing. This helps control the payment flow based on your business needs."
+msgstr "Selecione os tipos de cartão que serão aceitos durante o processamento do pagamento. Isso ajuda a controlar o fluxo de pagamento com base nas necessidades do seu negócio."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1129
 msgid "Debit Cards Only"
@@ -4867,12 +4403,8 @@ msgid "Both Credit and Debit Cards"
 msgstr "Cartões de crédito e débito"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1135
-msgid ""
-"Control which card types customers can use for payment. Choose \"Debit "
-"Only\" for the current debit gateway configuration."
-msgstr ""
-"Controle quais tipos de cartão os clientes podem usar para pagamento. "
-"Escolha \"Somente débito\" para a configuração atual do gateway de débito."
+msgid "Control which card types customers can use for payment. Choose \"Debit Only\" for the current debit gateway configuration."
+msgstr "Controle quais tipos de cartão os clientes podem usar para pagamento. Escolha \"Somente débito\" para a configuração atual do gateway de débito."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1142
 msgid "Hide Card Type Selector"
@@ -4883,31 +4415,16 @@ msgid "Do not show the card type selector on the checkout"
 msgstr "Não mostrar o seletor de tipo de cartão na finalização"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1145
-msgid ""
-"When enabled, the card type selector is hidden on the checkout. Available "
-"only when a single card type is accepted (\"Debit Cards Only\" or \"Credit "
-"Cards Only\")."
-msgstr ""
-"Quando ativado, o seletor de tipo de cartão fica oculto na finalização. "
-"Disponível apenas quando um único tipo de cartão é aceito (\"Somente cartões "
-"de débito\" ou \"Somente cartões de crédito\")."
+msgid "When enabled, the card type selector is hidden on the checkout. Available only when a single card type is accepted (\"Debit Cards Only\" or \"Credit Cards Only\")."
+msgstr "Quando ativado, o seletor de tipo de cartão fica oculto na finalização. Disponível apenas quando um único tipo de cartão é aceito (\"Somente cartões de débito\" ou \"Somente cartões de crédito\")."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1146
-msgid ""
-"Hide the card type selector from customers on the checkout page. It is only "
-"available when only debit or only credit cards are accepted."
-msgstr ""
-"Oculta o seletor de tipo de cartão dos clientes na página de finalização. Só "
-"está disponível quando apenas cartões de débito ou apenas cartões de crédito "
-"são aceitos."
+msgid "Hide the card type selector from customers on the checkout page. It is only available when only debit or only credit cards are accepted."
+msgstr "Oculta o seletor de tipo de cartão dos clientes na página de finalização. Só está disponível quando apenas cartões de débito ou apenas cartões de crédito são aceitos."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1149
-msgid ""
-"Hide the card type selector on the checkout. Available only when only debit "
-"or only credit cards are accepted."
-msgstr ""
-"Oculta o seletor de tipo de cartão na finalização. Disponível apenas quando "
-"apenas cartões de débito ou apenas cartões de crédito são aceitos."
+msgid "Hide the card type selector on the checkout. Available only when only debit or only credit cards are accepted."
+msgstr "Oculta o seletor de tipo de cartão na finalização. Disponível apenas quando apenas cartões de débito ou apenas cartões de crédito são aceitos."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1155
 msgid "Auto Capture"
@@ -4918,64 +4435,36 @@ msgid "Enable automatic capture for credit card transactions"
 msgstr "Habilitar captura automática para transações com cartão de crédito"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1158
-msgid ""
-"If disabled, payments will only be authorized and must be captured manually."
-msgstr ""
-"Se desativado, os pagamentos serão apenas autorizados e deverão ser "
-"capturados manualmente."
+msgid "If disabled, payments will only be authorized and must be captured manually."
+msgstr "Se desativado, os pagamentos serão apenas autorizados e deverão ser capturados manualmente."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1170
-msgid ""
-"When the card is NOT enrolled in 3DS (returnCode 204), choose “Continue "
-"without 3DS” to authorize the transaction even without authentication. "
-"Cancelling or timing out the 3DS challenge is ALWAYS declined."
-msgstr ""
-"Quando o cartão NÃO está registrado no 3DS (returnCode 204), escolha "
-"“Continuar sem 3DS” para autorizar a transação mesmo sem autenticação. "
-"Cancelamento ou timeout no desafio 3DS são SEMPRE recusados."
+msgid "When the card is NOT enrolled in 3DS (returnCode 204), choose “Continue without 3DS” to authorize the transaction even without authentication. Cancelling or timing out the 3DS challenge is ALWAYS declined."
+msgstr "Quando o cartão NÃO está registrado no 3DS (returnCode 204), escolha “Continuar sem 3DS” para autorizar a transação mesmo sem autenticação. Cancelamento ou timeout no desafio 3DS são SEMPRE recusados."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1171
-msgid ""
-"Applies only to cards not enrolled in 3DS. Cancelling/timing out the "
-"challenge declines the transaction."
-msgstr ""
-"Aplica-se apenas a cartões não registrados no 3DS. Cancelar/timeout do "
-"desafio recusa a transação."
+msgid "Applies only to cards not enrolled in 3DS. Cancelling/timing out the challenge declines the transaction."
+msgstr "Aplica-se apenas a cartões não registrados no 3DS. Cancelar/timeout do desafio recusa a transação."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1174
 msgid "Decline transaction (Recommended option)"
 msgstr "Recusar transação (Opção recomendada)"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1178
-msgid ""
-"Card not enrolled in 3DS: “Continue” authorizes without 3DS. Cancelling/"
-"timing out the challenge: always declines."
-msgstr ""
-"Cartão não registrado no 3DS: “Continuar” autoriza sem 3DS. Cancelamento/"
-"timeout do desafio: sempre recusa."
+msgid "Card not enrolled in 3DS: “Continue” authorizes without 3DS. Cancelling/timing out the challenge: always declines."
+msgstr "Cartão não registrado no 3DS: “Continuar” autoriza sem 3DS. Cancelamento/timeout do desafio: sempre recusa."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1183
 msgid "Template Style for Blocks Editor"
 msgstr "Estilo de template para o editor de Blocos"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1186
-msgid ""
-"Choose the visual style for the 3D Secure authentication interface. The "
-"modern template provides an enhanced user experience with improved design "
-"and usability."
-msgstr ""
-"Escolha o estilo visual para a interface de autenticação 3D Secure. O "
-"template moderno oferece uma experiência de usuário aprimorada com design e "
-"usabilidade melhorados."
+msgid "Choose the visual style for the 3D Secure authentication interface. The modern template provides an enhanced user experience with improved design and usability."
+msgstr "Escolha o estilo visual para a interface de autenticação 3D Secure. O template moderno oferece uma experiência de usuário aprimorada com design e usabilidade melhorados."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1187
-msgid ""
-"Select the template style that will be used during 3D Secure authentication. "
-"Modern template offers better visual appeal and user experience."
-msgstr ""
-"Selecione o estilo de template que será usado durante a autenticação 3D "
-"Secure. O template moderno oferece melhor apelo visual e experiência de "
-"usuário."
+msgid "Select the template style that will be used during 3D Secure authentication. Modern template offers better visual appeal and user experience."
+msgstr "Selecione o estilo de template que será usado durante a autenticação 3D Secure. O template moderno oferece melhor apelo visual e experiência de usuário."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1195
 msgid "Modern Template (PRO)"
@@ -4986,308 +4475,220 @@ msgid "Compact Template (PRO)"
 msgstr "Template Compacto (PRO)"
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1201
-msgid ""
-"Choose between basic and modern 3DS authentication templates. Modern "
-"template provides enhanced visual design and better user experience during "
-"payment authentication."
-msgstr ""
-"Escolha entre os templates de autenticação 3DS básico e moderno. O template "
-"moderno oferece design visual aprimorado e melhor experiência de usuário "
-"durante a autenticação do pagamento."
+msgid "Choose between basic and modern 3DS authentication templates. Modern template provides enhanced visual design and better user experience during payment authentication."
+msgstr "Escolha entre os templates de autenticação 3DS básico e moderno. O template moderno oferece design visual aprimorado e melhor experiência de usuário durante a autenticação do pagamento."
 
-#. translators: %d is the number of installments
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1242
-#, php-format
-msgid "%dx"
-msgstr "%dx"
-
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1246
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1243
 msgid "Maximum Number of Installments (Credit Cards Only)"
 msgstr "Número máximo de parcelas (somente cartões de crédito)"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1248
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1245
 msgid "Credit cards only - debit always uses single payment."
 msgstr "Somente cartões de crédito - débito sempre usa pagamento único."
 
-#. translators: %d is the number of installments
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1253
-msgid ""
-"Maximum number of installments available for credit card transactions. Debit "
-"cards are always processed in a single payment."
-msgstr ""
-"Número máximo de parcelas disponíveis para transações com cartão de crédito. "
-"Os cartões de débito são sempre processados em pagamento único."
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1270
+msgid "Defines whether the installment will apply interest or offer a discount. Save to load more settings."
+msgstr "Define se a parcela aplicará juros ou oferecerá desconto. Salve para carregar mais configurações."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1255
-msgid ""
-"Select the maximum number of installments allowed for credit card payments "
-"(up to 24). This setting does not affect debit card transactions, which are "
-"always processed as single payments."
-msgstr ""
-"Selecione o número máximo de parcelas permitido para pagamentos com cartão "
-"de crédito (até 24). Esta configuração não afeta transações com cartão de "
-"débito, que são sempre processadas como pagamentos únicos."
-
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1272
-msgid ""
-"Defines whether the installment will apply interest or offer a discount. "
-"Save to load more settings."
-msgstr ""
-"Define se a parcela aplicará juros ou oferecerá desconto. Salve para "
-"carregar mais configurações."
-
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1277
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1275
 msgid "Display interest percentage."
 msgstr "Exibir porcentagem de juros."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1279
-msgid ""
-"By enabling this feature, the percentage applied to each installment will be "
-"displayed to the customer during checkout."
-msgstr ""
-"Ao habilitar este recurso, a porcentagem aplicada a cada parcela será "
-"exibida ao cliente durante a finalização."
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1277
+msgid "By enabling this feature, the percentage applied to each installment will be displayed to the customer during checkout."
+msgstr "Ao habilitar este recurso, a porcentagem aplicada a cada parcela será exibida ao cliente durante a finalização."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1286
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1284
 msgid "Enables payment with interest on installments."
 msgstr "Habilita pagamento com juros nas parcelas."
 
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1287
+msgid "Allows payment with interest in installments. Save to continue configuration."
+msgstr "Permite pagamento com juros parcelado. Salve para continuar a configuração."
+
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1289
-msgid ""
-"Allows payment with interest in installments. Save to continue configuration."
-msgstr ""
-"Permite pagamento com juros parcelado. Salve para continuar a configuração."
+msgid "Applies an interest rate to each installment. Use this if you want to charge extra per installment."
+msgstr "Aplica uma taxa de juros a cada parcela. Use isto se quiser cobrar um valor extra por parcela."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1291
-msgid ""
-"Applies an interest rate to each installment. Use this if you want to charge "
-"extra per installment."
-msgstr ""
-"Aplica uma taxa de juros a cada parcela. Use isto se quiser cobrar um valor "
-"extra por parcela."
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1298
+msgid "Applies a discount per installment when selected. Useful to encourage multi-payment options."
+msgstr "Aplica um desconto por parcela quando selecionado. Útil para incentivar opções de pagamento múltiplo."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1300
-msgid ""
-"Applies a discount per installment when selected. Useful to encourage multi-"
-"payment options."
-msgstr ""
-"Aplica um desconto por parcela quando selecionado. Útil para incentivar "
-"opções de pagamento múltiplo."
-
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1308
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1306
 msgid "Minimum Interest"
 msgstr "Juros mínimo"
 
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1314
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1316
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1318
-msgid ""
-"Minimum interest percentage that will be applied regardless of installment "
-"number."
-msgstr ""
-"Porcentagem mínima de juros que será aplicada independentemente do número de "
-"parcelas."
+msgid "Minimum interest percentage that will be applied regardless of installment number."
+msgstr "Porcentagem mínima de juros que será aplicada independentemente do número de parcelas."
 
 #. translators: %d is the number of installments
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1327
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1325
 #, php-format
 msgid "Interest %dx"
 msgstr "Juros %dx"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1339
-msgid ""
-"This option defines the interest on the installment as a percentage. Only "
-"accepts numbers. For example, for 10% interest, enter 10. Leave it blank or "
-"enter zero for an installment without an interest rate."
-msgstr ""
-"Esta opção define os juros da parcela como porcentagem. Aceita apenas "
-"números. Por exemplo, para 10% de juros, digite 10. Deixe em branco ou "
-"digite zero para uma parcela sem taxa de juros."
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1337
+msgid "This option defines the interest on the installment as a percentage. Only accepts numbers. For example, for 10% interest, enter 10. Leave it blank or enter zero for an installment without an interest rate."
+msgstr "Esta opção define os juros da parcela como porcentagem. Aceita apenas números. Por exemplo, para 10% de juros, digite 10. Deixe em branco ou digite zero para uma parcela sem taxa de juros."
 
 #. translators: %d is the number of installments
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1345
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1343
 #, php-format
 msgid "Discount %dx"
 msgstr "Desconto %dx"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1356
-msgid ""
-"This option defines the discount on the installment as a percentage. Only "
-"accepts numbers. For example, for 10% discount, enter 10. Leave it blank or "
-"enter zero for an installment without a discount rate."
-msgstr ""
-"Esta opção define o desconto da parcela como porcentagem. Aceita apenas "
-"números. Por exemplo, para 10% de desconto, digite 10. Deixe em branco ou "
-"digite zero para uma parcela sem taxa de desconto."
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1354
+msgid "This option defines the discount on the installment as a percentage. Only accepts numbers. For example, for 10% discount, enter 10. Leave it blank or enter zero for an installment without a discount rate."
+msgstr "Esta opção define o desconto da parcela como porcentagem. Aceita apenas números. Por exemplo, para 10% de desconto, digite 10. Deixe em branco ou digite zero para uma parcela sem taxa de desconto."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1524
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1522
 msgid "Fields"
 msgstr "Campos"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1537
-msgid ""
-"Choose which checkout is previewed below so you can edit its labels/"
-"placeholders."
-msgstr ""
-"Escolha qual finalização é pré-visualizada abaixo para que você possa editar "
-"seus rótulos/placeholders."
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1535
+msgid "Choose which checkout is previewed below so you can edit its labels/placeholders."
+msgstr "Escolha qual finalização é pré-visualizada abaixo para que você possa editar seus rótulos/placeholders."
+
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1536
+msgid "Detected automatically from the WordPress checkout page. Block (Gutenberg) uses floating labels; the classic shortcode shows the label above the input, which allows setting a placeholder."
+msgstr "Detectado automaticamente da página de finalização do WordPress. O Bloco (Gutenberg) usa rótulos flutuantes; o shortcode clássico mostra o rótulo acima do campo, o que permite definir um placeholder."
 
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1538
-msgid ""
-"Detected automatically from the WordPress checkout page. Block (Gutenberg) "
-"uses floating labels; the classic shortcode shows the label above the input, "
-"which allows setting a placeholder."
-msgstr ""
-"Detectado automaticamente da página de finalização do WordPress. O Bloco "
-"(Gutenberg) usa rótulos flutuantes; o shortcode clássico mostra o rótulo "
-"acima do campo, o que permite definir um placeholder."
-
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1540
 msgid "Block (Gutenberg)"
 msgstr "Bloco (Gutenberg)"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1541
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1539
 msgid "Shortcode/Classic"
 msgstr "Shortcode/Clássico"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1546
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1544
 msgid "Select which checkout the preview uses."
 msgstr "Selecione qual finalização a pré-visualização usa."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1556
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1554
 msgid "Preview"
 msgstr "Pré-visualização"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1558
-msgid ""
-"Below is the result: the checkout form rendered with the selected checkout "
-"and template."
-msgstr ""
-"Abaixo está o resultado: o formulário de finalização renderizado com a "
-"finalização e o template selecionados."
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1556
+msgid "Below is the result: the checkout form rendered with the selected checkout and template."
+msgstr "Abaixo está o resultado: o formulário de finalização renderizado com a finalização e o template selecionados."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1559
-msgid ""
-"Click the pencil next to a label or placeholder to edit it, then use \"Save "
-"changes\" to apply."
-msgstr ""
-"Clique no lápis ao lado de um rótulo ou placeholder para editá-lo, depois "
-"use \"Salvar alterações\" para aplicar."
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1557
+msgid "Click the pencil next to a label or placeholder to edit it, then use \"Save changes\" to apply."
+msgstr "Clique no lápis ao lado de um rótulo ou placeholder para editá-lo, depois use \"Salvar alterações\" para aplicar."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1832
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1830
 msgid "Invalid card type."
 msgstr "Tipo de cartão inválido."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1835
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1833
 msgid "The selected card type is not accepted by this gateway."
 msgstr "O tipo de cartão selecionado não é aceito por este gateway."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1891
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1889
 msgid "Please enter a valid debit/credit card number"
 msgstr "Digite um número de cartão de débito/crédito válido"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1966
-msgid ""
-"3D Secure authentication required. Customer redirected to bank "
-"authentication."
-msgstr ""
-"Autenticação 3D Secure necessária. Cliente redirecionado para a autenticação "
-"do banco."
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1964
+msgid "3D Secure authentication required. Customer redirected to bank authentication."
+msgstr "Autenticação 3D Secure necessária. Cliente redirecionado para a autenticação do banco."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2000
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1998
 msgid "3D Secure authentication completed without challenge (frictionless)."
 msgstr "Autenticação 3D Secure concluída sem desafio (frictionless)."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2003
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2001
 msgid "Payment processed successfully without 3D Secure authentication."
 msgstr "Pagamento processado com sucesso sem autenticação 3D Secure."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2079
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2077
 msgid "Authentication completed successfully"
 msgstr "Autenticação realizada com sucesso"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2081
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2079
 msgid "Cardholder not authenticated"
 msgstr "Portador não autenticado"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2082
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2080
 msgid "Service not enabled. Please contact Rede"
 msgstr "Serviço não habilitado. Por favor, contate a Rede"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2083
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2081
 msgid "Cardholder not enrolled in the card network authentication program"
-msgstr ""
-"Portador não registrado no programa de autenticação da central do cartão"
+msgstr "Portador não registrado no programa de autenticação da central do cartão"
 
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2083
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2085
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2087
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2090
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2088
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2091
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2092
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2093
 #: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2094
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2095
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2096
 msgid "Required parameter is missing"
 msgstr "Parâmetro obrigatório não está presente"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2086
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2089
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2092
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2084
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2087
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2090
 msgid "Invalid parameter format"
 msgstr "Formato do parâmetro inválido"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2088
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2091
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2086
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2089
 msgid "Parameter sent with invalid length"
 msgstr "Parâmetro enviado com tamanho inválido"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2098
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2096
 msgid "ColorDepth: Required parameter is missing"
 msgstr "ColorDepth: Parâmetro obrigatório não está presente"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2099
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2097
 msgid "DeviceType3ds: Required parameter is missing"
 msgstr "DeviceType3ds: Parâmetro obrigatório não está presente"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2100
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2098
 msgid "JavaEnabled: Required parameter is missing"
 msgstr "JavaEnabled: Parâmetro obrigatório não está presente"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2101
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2099
 msgid "Language: Required parameter is missing"
 msgstr "Language: Parâmetro obrigatório não está presente"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2102
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2100
 msgid "TimeZoneOffset: Required parameter is missing"
 msgstr "TimeZoneOffset: Parâmetro obrigatório não está presente"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2103
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2101
 msgid "ScreenHeight: Required parameter is missing"
 msgstr "ScreenHeight: Parâmetro obrigatório não está presente"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2104
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2102
 msgid "ScreenWidth: Required parameter is missing"
 msgstr "ScreenWidth: Parâmetro obrigatório não está presente"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2105
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2103
 msgid "ColorDepth: Invalid parameter length"
 msgstr "ColorDepth: Tamanho do parâmetro inválido"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2106
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2104
 msgid "DeviceType3ds: Invalid parameter length"
 msgstr "DeviceType3ds: Tamanho do parâmetro inválido"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2107
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2105
 msgid "Language: Invalid parameter length"
 msgstr "Language: Tamanho do parâmetro inválido"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2108
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2106
 msgid "TimeZoneOffset: Invalid parameter length"
 msgstr "TimeZoneOffset: Tamanho do parâmetro inválido"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2109
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:2107
 msgid "ScreenHeight: Invalid parameter length"
 msgstr "ScreenHeight: Tamanho do parâmetro inválido"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebitBlocks.php:148
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebitBlocks.php:149
 #: Includes/templates/admin/lkn-rede-fields-preview.php:90
 #: Includes/templates/debitCard/redePaymentDebitCompactForm.php:264
 #: Includes/templates/debitCard/redePaymentDebitForm.php:239
@@ -5295,7 +4696,7 @@ msgstr "ScreenHeight: Tamanho do parâmetro inválido"
 msgid "Pay for your purchase with a debit card through"
 msgstr "Pague sua compra com cartão de débito através da"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebitBlocks.php:162
+#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebitBlocks.php:163
 #: Includes/templates/admin/lkn-rede-fields-preview.php:89
 #: Includes/templates/debitCard/redePaymentDebitCompactForm.php:70
 #: Includes/templates/debitCard/redePaymentDebitCompactForm.php:78
@@ -5374,33 +4775,23 @@ msgstr "Abra a câmera do seu celular e aponte-a para o QR Code na tela."
 
 #: Includes/templates/pix/paymentPixQRCode.php:16
 msgid "You will be redirected to the bank app to complete the payment."
-msgstr ""
-"Você será redirecionado para o aplicativo do banco para concluir o pagamento."
+msgstr "Você será redirecionado para o aplicativo do banco para concluir o pagamento."
 
 #: Includes/templates/pix/paymentPixQRCode.php:17
 msgid "Done! Now just confirm the details and complete the payment with Pix."
-msgstr ""
-"Pronto! Agora basta confirmar os detalhes e concluir o pagamento com Pix."
+msgstr "Pronto! Agora basta confirmar os detalhes e concluir o pagamento com Pix."
 
 #: Includes/templates/pix/paymentPixQRCode.php:20
 msgid "Next verification in (No. of attempts: 5):"
 msgstr "Próxima verificação em (Nº de tentativas: 5):"
 
 #: Includes/templates/pix/paymentPixQRCode.php:29
-msgid ""
-"? - By clicking this button, we will check if the payment has been "
-"successfully confirmed."
-msgstr ""
-"? - Ao clicar neste botão, verificaremos se o pagamento foi confirmado com "
-"sucesso."
+msgid "? - By clicking this button, we will check if the payment has been successfully confirmed."
+msgstr "? - Ao clicar neste botão, verificaremos se o pagamento foi confirmado com sucesso."
 
 #: Includes/views/notices/html-notice-woocommerce-missing.php:22
-msgid ""
-"Integration Rede Itaú for WooCommerce — Payment PIX, Credit Card and Debit "
-"Disabled"
-msgstr ""
-"Integration Rede Itaú for WooCommerce — Payment PIX, Credit Card and Debit "
-"Disabilitado"
+msgid "Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit Disabled"
+msgstr "Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit Disabilitado"
 
 #. translators: %s is the name of the plugin required for this one to work.
 #: Includes/views/notices/html-notice-woocommerce-missing.php:31
@@ -5417,12 +4808,8 @@ msgid "Recommendation:"
 msgstr "Recomendação:"
 
 #: Includes/views/notices/lkn-integration-rede-for-woocommerce-notice-download.php:3
-msgid ""
-"Install the free fraud prevention plugin for WooCommerce and increase the "
-"security of your orders."
-msgstr ""
-"Instale o plugin gratuito de prevenção a fraudes para WooCommerce e aumente "
-"a segurança dos seus pedidos."
+msgid "Install the free fraud prevention plugin for WooCommerce and increase the security of your orders."
+msgstr "Instale o plugin gratuito de prevenção a fraudes para WooCommerce e aumente a segurança dos seus pedidos."
 
 #: Includes/views/notices/lkn-integration-rede-for-woocommerce-notice-download.php:3
 msgid "Download"
@@ -5436,21 +4823,14 @@ msgstr "Dispensar este aviso"
 #. translators: %s: the gateway name MaxiPago, shown in bold.
 #: Includes/views/notices/lkn-integration-rede-for-woocommerce-notice-maxipago-removed.php:22
 #, php-format
-msgid ""
-"The %s gateway is no longer available in this plugin. Rede ended this "
-"payment service on October 15, 2026."
-msgstr ""
-"O gateway %s não está mais disponível neste plugin. A Rede encerrou este "
-"serviço de pagamento em 15 de outubro de 2026."
+msgid "The %s gateway is no longer available in this plugin. Rede ended this payment service on October 15, 2026."
+msgstr "O gateway %s não está mais disponível neste plugin. A Rede encerrou este serviço de pagamento em 15 de outubro de 2026."
 
 #. translators: %s: the words "Rede payments", shown in bold.
 #: Includes/views/notices/lkn-integration-rede-for-woocommerce-notice-maxipago-removed.php:28
 #, php-format
-msgid ""
-"%s by credit card, debit card, PIX and Google Pay keep working normally."
-msgstr ""
-"%s por cartão de crédito, cartão de débito, PIX e Google Pay continuam "
-"funcionando normalmente."
+msgid "%s by credit card, debit card, PIX and Google Pay keep working normally."
+msgstr "%s por cartão de crédito, cartão de débito, PIX e Google Pay continuam funcionando normalmente."
 
 #: Includes/views/notices/lkn-integration-rede-for-woocommerce-notice-maxipago-removed.php:29
 msgid "Rede payments"
@@ -5465,12 +4845,8 @@ msgid "Removed"
 msgstr "Removido"
 
 #: Includes/views/notices/lkn-integration-rede-for-woocommerce-notice-maxipago-removed.php:51
-msgid ""
-"If you use the MaxiPago payment gateway, we ask that you migrate to the Rede "
-"gateways."
-msgstr ""
-"Caso utilize o gateway de pagamento MaxiPago, solicitamos que migre para os "
-"gateways da Rede."
+msgid "If you use the MaxiPago payment gateway, we ask that you migrate to the Rede gateways."
+msgstr "Caso utilize o gateway de pagamento MaxiPago, solicitamos que migre para os gateways da Rede."
 
 #: Includes/views/notices/lkn-integration-rede-for-woocommerce-notice-maxipago-removed.php:54
 msgid "Go to payment settings"
@@ -5500,15 +4876,18 @@ msgstr "% de juros"
 msgid "Loading price..."
 msgstr "Carregando preço..."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:466
-msgid "The maximum number of installments comes from your Rede affiliation (PV) and may vary according to your account settings on Rede."
-msgstr "O número máximo de parcelas vem da sua afiliação Rede (PV) e pode variar conforme as configurações da sua conta na Rede."
+#, php-format
+#~ msgid "%dx"
+#~ msgstr "%dx"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:471
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeDebit.php:1252
-msgid "The maximum number of installments is defined by your Rede affiliation (PV) and may vary according to your account settings on Rede."
-msgstr "O número máximo de parcelas é definido pela sua afiliação Rede (PV) e pode variar conforme as configurações da sua conta na Rede."
+#~ msgid "Maximum number of installments available for credit card transactions. Debit cards are always processed in a single payment."
+#~ msgstr "Número máximo de parcelas disponíveis para transações com cartão de crédito. Os cartões de débito são sempre processados em pagamento único."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcRedeCredit.php:465
-msgid "The maximum accepted by Rede is defined by your PV (affiliation) and may vary according to your account settings on Rede."
-msgstr "O máximo aceito pela Rede é definido pelo seu PV (afiliação) e pode variar conforme as configurações da sua conta na Rede."
+#~ msgid "Select the maximum number of installments allowed for credit card payments (up to 24). This setting does not affect debit card transactions, which are always processed as single payments."
+#~ msgstr "Selecione o número máximo de parcelas permitido para pagamentos com cartão de crédito (até 24). Esta configuração não afeta transações com cartão de débito, que são sempre processadas como pagamentos únicos."
+
+#~ msgid "The maximum number of installments comes from your Rede affiliation (PV) and may vary according to your account settings on Rede."
+#~ msgstr "O número máximo de parcelas vem da sua afiliação Rede (PV) e pode variar conforme as configurações da sua conta na Rede."
+
+#~ msgid "The maximum number of installments is defined by your Rede affiliation (PV) and may vary according to your account settings on Rede."
+#~ msgstr "O número máximo de parcelas é definido pela sua afiliação Rede (PV) e pode variar conforme as configurações da sua conta na Rede."

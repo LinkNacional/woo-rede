@@ -84,7 +84,7 @@ final class LknIntegrationRedeForWoocommerceMaxipagoRemovedNotice
         $notice_id    = self::NOTICE_ID;
         $action       = self::AJAX_DISMISS;
         $nonce        = wp_create_nonce(self::NONCE_DISMISS);
-        $plugin_name  = __('Integration Rede Itaú for WooCommerce', 'woo-rede');
+        $plugin_name  = __('Rede Itaú Checkout for WooCommerce', 'woo-rede');
         $icon_url     = INTEGRATION_REDE_FOR_WOOCOMMERCE_DIR_URL . 'Includes/assets/WordpressAssets/icon-256x256.gif';
         $settings_url = admin_url('admin.php?page=wc-settings&tab=checkout');
 
