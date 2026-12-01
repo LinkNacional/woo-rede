@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Integration Rede Itaú for WooCommerce — Payment PIX, "
+"Project-Id-Version: Rede Itaú Checkout for WooCommerce — Payment PIX, "
 "Credit Card and Debit\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woo-rede\n"
 "POT-Creation-Date: 2026-11-25T13:07:03+00:00\n"
@@ -21,7 +21,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: integration-rede-for-woocommerce.php
 msgid ""
-"Integration Rede Itaú for WooCommerce — Payment PIX, Credit Card and Debit"
+"Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit"
 msgstr "Integração da Rede para WooCommerce"
 
 #. Description of the plugin
@@ -3484,8 +3484,8 @@ msgstr "Falhou"
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:248
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:333
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:497
-msgid "Integration Rede Itaú for WooCommerce"
-msgstr "Integration Rede Itaú for WooCommerce"
+msgid "Rede Itaú Checkout for WooCommerce"
+msgstr "Rede Itaú Checkout for WooCommerce"
 
 #: Includes/LknIntegrationRedeForWoocommerceMaxipagoRemovedNotice.php:103
 msgid "You do not have permission to dismiss this notice."
@@ -3564,8 +3564,8 @@ msgstr "Aviso: atualização importante do plugin PRO"
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateEmail.php:149
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:249
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:334
-msgid "Integration Rede Itaú for WooCommerce PRO"
-msgstr "Integration Rede Itaú for WooCommerce PRO"
+msgid "Rede Itaú Checkout for WooCommerce PRO"
+msgstr "Rede Itaú Checkout for WooCommerce PRO"
 
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateEmail.php:169
 msgid "Notice"
@@ -5396,10 +5396,10 @@ msgstr ""
 
 #: Includes/views/notices/html-notice-woocommerce-missing.php:22
 msgid ""
-"Integration Rede Itaú for WooCommerce — Payment PIX, Credit Card and Debit "
+"Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit "
 "Disabled"
 msgstr ""
-"Integration Rede Itaú for WooCommerce — Payment PIX, Credit Card and Debit "
+"Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit "
 "Disabilitado"
 
 #. translators: %s is the name of the plugin required for this one to work.

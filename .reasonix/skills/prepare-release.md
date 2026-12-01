@@ -5,7 +5,7 @@ description: Prepara release do woo-rede: atualiza versão em README.txt, CHANGE
 
 # prepare-release (woo-rede)
 
-Atualiza **todos** os arquivos que contêm o número de versão para uma nova release do plugin "Integration Rede Itaú for WooCommerce".
+Atualiza **todos** os arquivos que contêm o número de versão para uma nova release do plugin "Rede Itaú Checkout for WooCommerce".
 
 ## Parâmetros (via `arguments`)
 

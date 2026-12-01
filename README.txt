@@ -1,4 +1,4 @@
-=== Rede Itaú for WooCommerce — Payment PIX, Credit Card and Debit ===
+=== Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit ===
 
 Contributors: linknacional  
 Donate link: https://www.linknacional.com/wordpress/plugins/  
@@ -10,13 +10,13 @@ Requires PHP: 8.2
 License: GPL-3.0+  
 License URI: http://www.gnu.org/licenses/gpl-3.0.txt
 
-Payment Gateway for Rede Itaú for WooCommerce - PIX, Credit Card and Debit Cards.
+Payment Gateway for Rede Itaú Checkout for WooCommerce - PIX, Credit Card and Debit Cards.
 
 == Transform Your WooCommerce Store with Seamless Payments with PIX and Debit and credit card ==
 
 [WordPress](https://www.linknacional.com.br/wordpress/)  Integration [Rede for WooCommerce plugin](https://www.linknacional.com.br/wordpress/woocommerce/rede/) is the ultimate solution for enabling secure and efficient payment options in your online store with [Rede](https://www.userede.com.br/). With support for credit cards, debit cards, and PIX payments, this plugin empowers your business to offer a seamless checkout experience. Whether you want to enable installment payments, tokenized card storage for returning customers, or 3DS authentication, this plugin has you covered.
 
-### Why Choose Integration Rede Itaú for WooCommerce — Payment PIX, Credit Card and Debit?
+### Why Choose Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit?
 
 - Multiple Payment Options: Accept payments via credit cards, debit cards, and PIX.
 - Installments: Offer flexible installment plans to your customers.

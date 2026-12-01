@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-3.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Integration Rede Itaú for WooCommerce — Payment PIX, Credit Card and Debit 5.6.2\n"
+"Project-Id-Version: Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit 5.6.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woo-rede\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: integration-rede-for-woocommerce.php
-msgid "Integration Rede Itaú for WooCommerce — Payment PIX, Credit Card and Debit"
+msgid "Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit"
 msgstr ""
 
 #. Description of the plugin
@@ -3228,7 +3228,7 @@ msgstr ""
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:248
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:333
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:497
-msgid "Integration Rede Itaú for WooCommerce"
+msgid "Rede Itaú Checkout for WooCommerce"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceMaxipagoRemovedNotice.php:103
@@ -3298,7 +3298,7 @@ msgstr ""
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateEmail.php:149
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:249
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateNotice.php:334
-msgid "Integration Rede Itaú for WooCommerce PRO"
+msgid "Rede Itaú Checkout for WooCommerce PRO"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceProUpdateEmail.php:169
@@ -4787,7 +4787,7 @@ msgid "? - By clicking this button, we will check if the payment has been succes
 msgstr ""
 
 #: Includes/views/notices/html-notice-woocommerce-missing.php:22
-msgid "Integration Rede Itaú for WooCommerce — Payment PIX, Credit Card and Debit Disabled"
+msgid "Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit Disabled"
 msgstr ""
 
 #. translators: %s is the name of the plugin required for this one to work.

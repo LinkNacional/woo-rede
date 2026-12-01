@@ -172,8 +172,8 @@ $notice = new Notice();
 $html = renderNotice($notice) . renderNotice($notice);
 
 check('duas chamadas na mesma requisicao => UMA vez', 1 === substr_count($html, 'lkn-rede-notice--removed'));
-check('usa o padrao de aviso do woo-better (gif + nome + selo)', false !== strpos($html, 'Includes/assets/WordpressAssets/icon-256x256.gif') && false !== strpos($html, 'lkn-rede-notice__badge') && false !== strpos($html, 'Integration Rede Itaú for WooCommerce'));
-check('titulo traz o gateway no formato pedido', false !== strpos($html, 'Integration Rede Itaú for WooCommerce - MaxiPago gateway'));
+check('usa o padrao de aviso do woo-better (gif + nome + selo)', false !== strpos($html, 'Includes/assets/WordpressAssets/icon-256x256.gif') && false !== strpos($html, 'lkn-rede-notice__badge') && false !== strpos($html, 'Rede Itaú Checkout for WooCommerce'));
+check('titulo traz o gateway no formato pedido', false !== strpos($html, 'Rede Itaú Checkout for WooCommerce - MaxiPago gateway'));
 check('avisa que o gateway nao esta mais disponivel (tom neutro, sem cobranca)', false !== strpos($html, 'gateway is no longer available in this plugin'));
 check('nome MaxiPago em negrito', false !== strpos($html, '<strong>MaxiPago</strong>'));
 check('destaca "Rede payments" em negrito', false !== strpos($html, '<strong>Rede payments</strong>'));

@@ -1,5 +1,5 @@
-# Translation of Plugins - Rede Itaú for WooCommerce — Payment PIX, Credit Card and Debit - Stable Readme (latest release) in Portuguese (Brazil)
-# This file is distributed under the same license as the Plugins - Rede Itaú for WooCommerce — Payment PIX, Credit Card and Debit - Stable Readme (latest release) package.
+# Translation of Plugins - Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit - Stable Readme (latest release) in Portuguese (Brazil)
+# This file is distributed under the same license as the Plugins - Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit - Stable Readme (latest release) package.
 msgid ""
 msgstr ""
 "PO-Revision-Date: 2026-11-23 18:20:03+0000\n"
@@ -9,16 +9,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: GlotPress/4.1.0\n"
 "Language: pt_BR\n"
-"Project-Id-Version: Plugins - Rede Itaú for WooCommerce — Payment PIX, Credit Card and Debit - Stable Readme (latest release)\n"
+"Project-Id-Version: Plugins - Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit - Stable Readme (latest release)\n"
 
 #. Found in description paragraph.
 #, gp-priority: high
-msgid "Payment Gateway for Rede Itaú for WooCommerce - PIX, Credit Card and Debit Cards."
+msgid "Payment Gateway for Rede Itaú Checkout for WooCommerce - PIX, Credit Card and Debit Cards."
 msgstr "Gateway de Pagamento para Rede Itaú para WooCommerce - PIX, Cartão de Crédito e Cartões de Débito."
 
 #. Plugin name.
 #, gp-priority: high
-msgid "Rede Itaú for WooCommerce — Payment PIX, Credit Card and Debit"
+msgid "Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit"
 msgstr "Rede Itaú para WooCommerce - Pagamento PIX, Cartão de Crédito e Débito"
 
 #. Screenshot description.
@@ -124,7 +124,7 @@ msgid "External Libraries"
 msgstr "Bibliotecas Externas"
 
 #. Found in description header.
-msgid "Why Choose Integration Rede Itaú for WooCommerce — Payment PIX, Credit Card and Debit?"
+msgid "Why Choose Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit?"
 msgstr "Por que escolher a integração da Rede Itaú para WooCommerce - Pagamentos com PIX, Cartão de Crédito e Débito?"
 
 #. Found in description paragraph.
