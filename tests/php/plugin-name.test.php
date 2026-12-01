@@ -110,12 +110,18 @@ check('header do free mantém o text domain woo-rede', 'woo-rede' === headerText
 
 echo "\n=== Header do plugin PRO ===\n";
 
+// O PRO é outro repositório e só existe ao lado no ambiente local.
+// No CI do gratuito ele não é clonado, então as checagens são puladas.
 $proHeader = $proDir . '/rede-for-woocommerce-pro.php';
-check('header do PRO traz o nome novo com sufixo PRO', $proName === headerPluginName($proHeader));
-check(
-    'header do PRO mantém o Requires Plugins woo-rede',
-    file_exists($proHeader) && false !== strpos((string) file_get_contents($proHeader), 'Requires Plugins:  woocommerce, woo-rede')
-);
+if (is_dir($proDir)) {
+    check('header do PRO traz o nome novo com sufixo PRO', $proName === headerPluginName($proHeader));
+    check(
+        'header do PRO mantém o Requires Plugins woo-rede',
+        file_exists($proHeader) && false !== strpos((string) file_get_contents($proHeader), 'Requires Plugins:  woocommerce, woo-rede')
+    );
+} else {
+    echo "PULADO repo PRO ausente em $proDir (checagens do PRO rodam no repo dele)\n";
+}
 
 echo "\n=== README do wp.org ===\n";
 
