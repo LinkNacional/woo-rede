@@ -176,6 +176,12 @@
     background-color: #28a428;
 }
 
+#pix_page_qr_code {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
 .pix_img {
     width: 300px;
     height: auto;
@@ -222,7 +228,15 @@
 @media screen and (max-width: 586px) {
     .container_pix {
         width: 100%;
-        padding: 20px 0px;
+        max-width: 100%;
+        padding: 20px 16px;
+        box-sizing: border-box;
+    }
+
+    #pix_integration_new_content {
+        width: calc(100% - 12px);
+        max-width: calc(100% - 12px);
+        box-sizing: border-box;
     }
 
     .span_title_text {
@@ -234,6 +248,8 @@
     }
 
     .payment_check_button {
+        width: 100%;
+        max-width: 350px;
         font-size: 16px;
     }
 
@@ -248,9 +264,16 @@
     #copy_container {
         width: 100%;
         max-width: 360px;
+        box-sizing: border-box;
     }
 
     .input_copy_code {
-        max-width: 288px;
+        max-width: none;
+        min-width: 0;
+        flex: 1 1 auto;
+    }
+
+    .button_copy_code {
+        flex: 0 0 100px;
     }
 }
