@@ -12,23 +12,32 @@
       currency: 'BRL'
     })
 
-    const apiUrl = wpApiSettings.root + 'redeIntegration/verifyPixRedeStatus'
+    const restSettings = (typeof wpApiSettings !== 'undefined' && wpApiSettings && wpApiSettings.root)
+      ? wpApiSettings
+      : ((typeof lknPixRest !== 'undefined' && lknPixRest && lknPixRest.root) ? lknPixRest : null)
+    const apiUrl = restSettings ? restSettings.root + 'redeIntegration/verifyPixRedeStatus' : null
+    const restNonce = restSettings && restSettings.nonce ? restSettings.nonce : null
 
     $(document).ready(function ($) {
       const donationId = $('#donationId').val()
 
       async function checkPaymentStatus() {
         try {
+          if (!apiUrl) {
+            return false
+          }
           if (attempt !== 0) {
             attempt -= 1
           }
           $('.schedule_text').text(phpVarsPix.nextVerify + ' ' + attempt + '):')
+          const headers = { Accept: 'application/json' }
+          if (restNonce) {
+            headers['X-WP-Nonce'] = restNonce
+          }
           const response = await $.ajax({
             url: apiUrl,
             type: 'GET',
-            headers: {
-              Accept: 'application/json'
-            },
+            headers: headers,
             data: {
               donationId
             }

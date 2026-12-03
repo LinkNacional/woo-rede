@@ -1378,3 +1378,19 @@ msgid ""
 msgstr ""
 "Ajuste: o plugin PRO acompanha o novo nome (\"Rede Itaú Checkout for "
 "WooCommerce PRO\")."
+
+#. Found in changelog header.
+msgid "5.6.4 - 2026-12-03"
+msgstr "5.6.4 - 03/12/2026"
+
+#. Found in changelog list item.
+msgid ""
+"Fix: the PIX screen after checkout broke with <code>wpApiSettings is not "
+"defined</code> — the timer stayed at 0s and the \"I have already paid the "
+"PIX\" button never enabled. The script now depends on "
+"<code>wp-api-request</code> and has its own fallback for the REST URL."
+msgstr ""
+"Correção: a tela do Pix após o pedido quebrava com <code>wpApiSettings is "
+"not defined</code> — o timer ficava em 0s e o botão \"Já paguei o PIX\" "
+"não habilitava. O script agora declara <code>wp-api-request</code> como "
+"dependência e tem um fallback próprio para a URL da REST."

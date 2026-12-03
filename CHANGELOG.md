@@ -1,3 +1,6 @@
+# 5.6.4 - 03/12/26
+* Correção: a tela do Pix após o pedido quebrava com `wpApiSettings is not defined` — o timer ficava em 0s e o botão "Já paguei o PIX" não habilitava. O script agora declara `wp-api-request` como dependência e tem um fallback próprio para a URL da REST.
+
 # 5.6.3 - 01/12/26
 * Ajuste: o plugin passa a se chamar "Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit", acompanhando a migração do e.Rede para o Itaú Checkout. O slug (`woo-rede`), o text domain e as tags do wp.org continuam os mesmos, então traduções e atualizações não quebram.
 * Ajuste: o plugin PRO acompanha o novo nome ("Rede Itaú Checkout for WooCommerce PRO").
