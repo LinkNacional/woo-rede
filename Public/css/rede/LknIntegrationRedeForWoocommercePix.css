@@ -215,10 +215,7 @@
     #pix_integration_new_content {
         flex-direction: column-reverse;
         align-items: center;
-        margin: 20px 12px;
-        width: calc(100% - 24px);
-        max-width: calc(100% - 24px);
-        box-sizing: border-box;
+        margin: 20px 0px;
     }
 }
 
@@ -233,6 +230,13 @@
         width: 100%;
         max-width: 100%;
         padding: 20px 16px;
+        box-sizing: border-box;
+    }
+
+    #pix_integration_new_content {
+        margin: 20px 6px;
+        width: calc(100% - 12px);
+        max-width: calc(100% - 12px);
         box-sizing: border-box;
     }
 
