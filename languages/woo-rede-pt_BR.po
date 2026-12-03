@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woo-rede\n"
-"POT-Creation-Date: 2026-12-01T17:19:59+00:00\n"
+"POT-Creation-Date: 2026-12-03T17:44:52+00:00\n"
 "PO-Revision-Date: 2026-11-23 13:39+0000\n"
 "Last-Translator: \n"
 "Language-Team: Português do Brasil\n"
@@ -3782,33 +3782,33 @@ msgstr "TID"
 msgid "Due date: "
 msgstr "Vencimento: "
 
-#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:576
+#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:580
 msgid "COPIED"
 msgstr "COPIADO"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:577
+#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:581
 #: Includes/templates/pix/paymentPixQRCode.php:51
 msgid "COPY"
 msgstr "COPIAR"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:578
+#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:582
 msgid "Sharing is not supported in this browser."
 msgstr "Compartilhamento não é suportado neste navegador."
 
-#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:579
+#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:583
 #: Includes/templates/pix/paymentPixQRCode.php:27
 msgid "I have already paid the PIX"
 msgstr "Já efetuei o pagamento do PIX"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:580
+#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:584
 msgid "Payment successfully completed!"
 msgstr "Pagamento concluído com sucesso!"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:581
+#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:585
 msgid "Next verification in (N. attempts"
 msgstr "Próxima verificação em (N. tentativas"
 
-#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:582
+#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:586
 msgid "Payment via PIX"
 msgstr "Pagamento via PIX"
 

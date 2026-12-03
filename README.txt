@@ -5,7 +5,7 @@ Donate link: https://www.linknacional.com/wordpress/plugins/
 Tags: rede, pix, cartao credito, itau, pagamento  
 Requires at least: 6.0
 Tested up to: 7.1  
-Stable tag: 5.6.3
+Stable tag: 5.6.4
 Requires PHP: 8.2
 License: GPL-3.0+  
 License URI: http://www.gnu.org/licenses/gpl-3.0.txt
@@ -126,6 +126,9 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 ---
 
 == Changelog ==
+
+### 5.6.4 - 2026-12-03
+* Fix: the PIX screen shown after the order broke with `ReferenceError: wpApiSettings is not defined`; the timer stayed at 0s, the "I have already paid the PIX" button never enabled and no automatic status check ran. The script was enqueued with empty dependencies and read `wpApiSettings` without a guard inside `$(window).on('load')`, which killed the whole handler. It now depends on `wp-api-request`, falls back to its own localized `lknPixRest` (root and nonce), sends `X-WP-Nonce` and returns early when there is no REST root.
 
 ### 5.6.3 - 2026-12-01
 * Tweak: the plugin is now called "Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit", following the migration from e.Rede to Itaú Checkout. The slug (`woo-rede`), the text domain and the wp.org tags stay the same, so translations and updates keep working.
@@ -352,6 +355,9 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 ---
 
 == Upgrade Notice ==
+
+### 5.6.4 - 2026-12-03
+* Fixes the PIX screen freezing after checkout: the timer stayed at 0s and the payment check never ran.
 
 ### 5.6.2 - 2026-11-30
 * Lets you set the maximum installments freely (1 to 99) on the Rede Credit and Debit gateways, with the real ceiling enforced by your Rede PV.

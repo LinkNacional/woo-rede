@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-3.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit 5.6.3\n"
+"Project-Id-Version: Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit 5.6.4\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woo-rede\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-01T17:19:59+00:00\n"
+"POT-Creation-Date: 2026-12-03T17:44:52+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: woo-rede\n"
@@ -3779,33 +3779,33 @@ msgstr ""
 msgid "Due date: "
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:576
+#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:580
 msgid "COPIED"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:577
+#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:581
 #: Includes/templates/pix/paymentPixQRCode.php:51
 msgid "COPY"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:578
+#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:582
 msgid "Sharing is not supported in this browser."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:579
+#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:583
 #: Includes/templates/pix/paymentPixQRCode.php:27
 msgid "I have already paid the PIX"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:580
+#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:584
 msgid "Payment successfully completed!"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:581
+#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:585
 msgid "Next verification in (N. attempts"
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:582
+#: Includes/LknIntegrationRedeForWoocommerceWcPixRede.php:586
 msgid "Payment via PIX"
 msgstr ""
 
