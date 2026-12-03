@@ -129,6 +129,7 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 
 ### 5.6.4 - 2026-12-03
 * Fix: the PIX screen after checkout broke with `wpApiSettings is not defined` — the timer stayed at 0s and the "I have already paid the PIX" button never enabled. The script now depends on `wp-api-request` and has its own fallback for the REST URL.
+* Fix: on mobile the PIX QR Code looked small (about 30% of the screen) and the payment card was flush against the edges. The QR now fills the available width and the card has side margin and padding, without overflowing the screen.
 
 ### 5.6.3 - 2026-12-01
 * Tweak: the plugin is now called "Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit", following the migration from e.Rede to Itaú Checkout. The slug (`woo-rede`), the text domain and the wp.org tags stay the same, so translations and updates keep working.
@@ -357,7 +358,7 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 == Upgrade Notice ==
 
 ### 5.6.4 - 2026-12-03
-* Fixes the PIX screen freezing after checkout (timer stuck at 0s, payment check never ran).
+* Fixes the PIX screen freezing after checkout (timer stuck at 0s, payment check never ran) and the small QR Code on mobile.
 
 ### 5.6.2 - 2026-11-30
 * Lets you set the maximum installments freely (1 to 99) on the Rede Credit and Debit gateways, with the real ceiling enforced by your Rede PV.

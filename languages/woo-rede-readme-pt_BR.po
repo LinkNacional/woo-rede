@@ -1356,6 +1356,18 @@ msgid "5.6.1 - 2026-11-25"
 msgstr "5.6.1 - 25/11/2026"
 
 #. Found in changelog header.
+#. Found in changelog list item.
+msgid ""
+"Fix: on mobile the PIX QR Code looked small (about 30% of the screen) and "
+"the payment card was flush against the edges. The QR now fills the "
+"available width and the card has side margin and padding, without "
+"overflowing the screen."
+msgstr ""
+"Correção: no celular o QR Code do Pix aparecia pequeno, ocupando cerca de "
+"30% da tela, e o bloco de pagamento encostava nas laterais. O QR agora ocupa "
+"a largura disponível e o card ganhou margem e padding laterais, sem estourar "
+"a tela."
+
 msgid "5.6.3 - 2026-12-01"
 msgstr "5.6.3 - 01/12/2026"
 
