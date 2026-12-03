@@ -570,7 +570,11 @@ final class LknIntegrationRedeForWoocommerceWcPixRede extends WC_Payment_Gateway
                 wp_enqueue_style('integration-rede-pix-style-divi', INTEGRATION_REDE_FOR_WOOCOMMERCE_DIR_URL . 'Public/css/rede/LknIntegrationRedeForWoocommercePixDivi.css', array(), '1.0.0', 'all');
             }
 
-            wp_enqueue_script('integration-rede-pix-js', INTEGRATION_REDE_FOR_WOOCOMMERCE_DIR_URL . 'Public/js/pix/LknIntegrationRedeForWoocommercePix.js', array(), '1.0.0', 'all');
+            wp_enqueue_script('integration-rede-pix-js', INTEGRATION_REDE_FOR_WOOCOMMERCE_DIR_URL . 'Public/js/pix/LknIntegrationRedeForWoocommercePix.js', array('jquery', 'wp-api-request'), INTEGRATION_REDE_FOR_WOOCOMMERCE_VERSION, 'all');
+            wp_localize_script('integration-rede-pix-js', 'lknPixRest', array(
+                'root' => esc_url_raw(get_rest_url()),
+                'nonce' => wp_create_nonce('wp_rest')
+            ));
             wp_localize_script('integration-rede-pix-js', 'currentTheme', wp_get_theme()->get('Name'));
             wp_localize_script('integration-rede-pix-js', 'phpVarsPix', array(
                 'copied' => __('COPIED', 'woo-rede'),
