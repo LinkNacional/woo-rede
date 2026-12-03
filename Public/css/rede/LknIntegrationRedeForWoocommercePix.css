@@ -234,7 +234,6 @@
     }
 
     #pix_integration_new_content {
-        margin: 20px 6px;
         width: calc(100% - 12px);
         max-width: calc(100% - 12px);
         box-sizing: border-box;
