@@ -1,3 +1,6 @@
+# 5.6.7 - 08/12/26
+* Correção: o botão "Validar licença" do bloco PRO no plugin gratuito era renderizado desabilitado e sem handler — o lojista via o campo de licença liberado, mas não conseguia validar a chave. Agora o botão fica cinza e sem clique enquanto o campo está vazio, habilita assim que a licença é digitada e valida na hora pela rota `redePRO/validateLicense`, seguindo o fluxo que já existia.
+
 # 5.6.5 - 08/12/26
 * Ajuste: o bloco informativo de MCC abaixo do campo PV foi reescrito e virou de fato informativo. O texto agora define o que é o MCC, explica que algumas atividades têm regras próprias em parte das bandeiras e que a Rede pode recusar a transação com aquela bandeira — as demais seguem normalmente. Saiu a frase "isso não é uma falha do plugin", que levava o lojista a concluir que o problema era dele. O resumo dos detalhes passou a descrever o conteúdo ("Detalhes: MCC, tipo de atividade e bandeiras") e o card saiu do amarelo de alerta para o azul de informação (#72aee6 / #f0f6fc).
 

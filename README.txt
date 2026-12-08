@@ -5,7 +5,7 @@ Donate link: https://www.linknacional.com/wordpress/plugins/
 Tags: rede, pix, cartao credito, itau, pagamento  
 Requires at least: 6.0
 Tested up to: 7.1  
-Stable tag: 5.6.6
+Stable tag: 5.6.7
 Requires PHP: 8.2
 License: GPL-3.0+  
 License URI: http://www.gnu.org/licenses/gpl-3.0.txt
@@ -126,6 +126,9 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 ---
 
 == Changelog ==
+
+### 5.6.7 - 2026-12-08
+* Fix: the "Validate License" button in the free plugin's PRO block was rendered disabled and with no handler, so the merchant saw the license field unlocked but could not validate the key. The button now stays grey and without click while the field is empty, enables as soon as the license is typed, and validates in place through the existing `redePRO/validateLicense` route.
 
 ### 5.6.6 - 2026-12-08
 * Fix: an expired OAuth token in the cache is no longer reused when the token request fails with a credential error (401 `invalid_client`). Reusing it hid the real cause and let the charge request run with a dead token, which wrote a second transaction record on the same order.
@@ -365,6 +368,9 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 ---
 
 == Upgrade Notice ==
+
+### 5.6.7 - 2026-12-08
+* Enables the "Validate License" button as soon as a license key is typed, instead of leaving it disabled and inert.
 
 ### 5.6.6 - 2026-12-08
 * Stops reusing an expired OAuth token when the credential fails, clears the token cache when the environment changes, and fixes duplicated rows in the transactions report.
