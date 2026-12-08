@@ -92,6 +92,9 @@ function makeElement (tagName) {
     getAttribute: function (name) {
       return Object.prototype.hasOwnProperty.call(attributes, name) ? attributes[name] : null
     },
+    hasAttribute: function (name) {
+      return Object.prototype.hasOwnProperty.call(attributes, name)
+    },
     removeAttribute: function (name) {
       delete attributes[name]
     }
