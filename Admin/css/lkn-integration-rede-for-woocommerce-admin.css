@@ -738,21 +738,40 @@ input[id$="_send_configs"]:disabled {
     pointer-events: none !important;
 }
 
-/* Botão "Validar Licença" fake (showcase PRO): cinza e não clicável, sem ação.
-   Especificidade alta + !important para vencer .input-text/.components-button do WooCommerce. */
+/* Botão "Validar Licença" (real e fake): altura padronizada em QUALQUER estado.
+   O `.components-button` do wp-admin usa height:36px; fixar o mesmo valor nos
+   dois estados evita o botão "pular" de altura ao habilitar/desabilitar. */
+.woocommerce table.form-table input[id$="_validate_license"],
 .woocommerce table.form-table input[id$="_validate_license_fake"],
+input[id$="_validate_license"],
 input[id$="_validate_license_fake"] {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     width: fit-content;
-    height: auto;
-    padding: .5em 1.2em !important;
+    height: 36px;
+    min-height: 36px;
+    box-sizing: border-box;
+    padding: 0 20px !important;
+    line-height: 1;
+    vertical-align: middle;
+}
+
+/* Estado desabilitado: cinza. Precisa vencer, por especificidade, as regras do
+   wp-admin `.components-button.is-primary:disabled` (0,3,0) e
+   `.components-button.is-primary[aria-disabled=true]` (0,3,0), que pintam o
+   botão de azul com texto branco translúcido — era o "azul com texto azul claro".
+   Aqui o seletor tem (0,3,1) e ainda cobre o caso em que o WooCommerce remove o
+   atributo `disabled` (settings.js faz isso em todo `.woocommerce-save-button`)
+   e sobra apenas `aria-disabled`. */
+input.components-button[id$="_validate_license"]:disabled,
+input.components-button[id$="_validate_license"][aria-disabled="true"],
+input.components-button[id$="_validate_license_fake"]:disabled,
+input.components-button[id$="_validate_license_fake"][aria-disabled="true"] {
     background: #f0f0f1 !important;
     border: 1px solid #dcdcde !important;
     color: #a7aaad !important;
     box-shadow: none !important;
     text-shadow: none !important;
     cursor: not-allowed !important;
-    pointer-events: none !important;
 }

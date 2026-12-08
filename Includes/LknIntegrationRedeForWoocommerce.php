@@ -1092,6 +1092,13 @@ final class LknIntegrationRedeForWoocommerce
 
     public static function lknIntegrationRedeForWoocommercePluginRowMetaPro($plugin_meta, $plugin_file)
     {
+        // Com a licença PRO ativa o lojista já é PRO: o link de upgrade na linha
+        // do plugin deixa de fazer sentido (e era o "Seja pro" verde que aparecia
+        // junto de "Desativar | Configuração").
+        if (LknIntegrationRedeForWoocommerceHelper::isProLicenseValid()) {
+            return $plugin_meta;
+        }
+
         // Defina o URL e o texto do link
         $url = 'https://www.linknacional.com.br/wordpress/woocommerce/rede/';
         $link_text = sprintf(
