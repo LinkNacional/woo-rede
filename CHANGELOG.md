@@ -1,3 +1,6 @@
+# 5.6.8 - 08/12/26
+* Correção: o botão "Validar licença" do bloco PRO no plano gratuito não tinha tooltip de ajuda, ao contrário do botão exibido quando a licença já está salva. O texto de ajuda agora explica a ação do botão.
+
 # 5.6.7 - 08/12/26
 * Correção: o botão "Validar licença" do bloco PRO no plugin gratuito era renderizado desabilitado e sem handler — o lojista via o campo de licença liberado, mas não conseguia validar a chave. Agora o botão fica cinza e sem clique enquanto o campo está vazio, habilita assim que a licença é digitada e valida na hora pela rota `redePRO/validateLicense`, seguindo o fluxo que já existia.
 

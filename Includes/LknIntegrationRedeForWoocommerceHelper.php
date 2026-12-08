@@ -1320,6 +1320,7 @@ class LknIntegrationRedeForWoocommerceHelper
                     'default' => __('Validate License', 'woo-rede'),
                     'disabled' => true,
                     'description' => __('Click the button to validate your license.', 'woo-rede'),
+                    'desc_tip' => esc_attr__('Save to enable other options.', 'woo-rede'),
                     'custom_attributes' => array_merge(
                         array('data-title-description' => esc_attr__('Validates your license key to unlock all PRO features.', 'woo-rede')),
                         $badge
