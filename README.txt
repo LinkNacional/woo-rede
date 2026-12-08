@@ -5,7 +5,7 @@ Donate link: https://www.linknacional.com/wordpress/plugins/
 Tags: rede, pix, cartao credito, itau, pagamento  
 Requires at least: 6.0
 Tested up to: 7.1  
-Stable tag: 5.6.8
+Stable tag: 5.6.9
 Requires PHP: 8.2
 License: GPL-3.0+  
 License URI: http://www.gnu.org/licenses/gpl-3.0.txt
@@ -126,6 +126,9 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 ---
 
 == Changelog ==
+
+### 5.6.9 - 2026-12-08
+* Fix: with the PRO plugin active but no license yet, the free plugin built an inert "fake" validate button that could never validate anything. The PRO now always provides the real button, and it is enabled as soon as a license key is typed.
 
 ### 5.6.8 - 2026-12-08
 * Fix: the "Validate License" button in the PRO block had no help tooltip in the free plan, unlike the button shown when a license is already saved. The tooltip now explains what the button does.
@@ -371,6 +374,9 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 ---
 
 == Upgrade Notice ==
+
+### 5.6.9 - 2026-12-08
+* Stops rendering an inert validate-license button when PRO is active without a license.
 
 ### 5.6.8 - 2026-12-08
 * Adds the missing help tooltip to the "Validate License" button in the PRO block.

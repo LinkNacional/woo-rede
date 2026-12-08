@@ -1,3 +1,6 @@
+# 5.6.9 - 08/12/26
+* Correção: com o plugin PRO ativo e a licença ainda vazia, o plugin gratuito montava um botão "fake" de validar licença que não validava nada — a rota só existe com o PRO carregado. O PRO passou a fornecer sempre o botão real, desabilitado enquanto a chave está vazia e liberado assim que for digitada.
+
 # 5.6.8 - 08/12/26
 * Correção: o botão "Validar licença" do bloco PRO no plano gratuito não tinha tooltip de ajuda, ao contrário do botão exibido quando a licença já está salva. O texto de ajuda agora explica a ação do botão.
 

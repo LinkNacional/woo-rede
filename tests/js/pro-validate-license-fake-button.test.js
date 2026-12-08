@@ -1,17 +1,24 @@
 'use strict'
 /**
- * Teste (Node puro, sem WordPress) do botão "Validar licença" do bloco PRO do
- * plugin gratuito.
+ * Teste (Node puro, sem WordPress) da sincronização do botão "Validar licença".
  *
- * Cenário: versão PRO instalada, licença ainda vazia. O plugin gratuito libera
- * o campo de licença e exibe o botão de validação, mas ele nasce inerte:
- * `disabled` e sem handler. O lojista vê o recurso e não consegue usar.
+ * Contexto: com o PRO ativo e a licença ainda vazia, o filtro do PRO não emitia
+ * o botão de validação. O plugin gratuito então criava um `validate_license_fake`
+ * inerte: o botão aparecia cinza, com o texto antigo e sem validar nada — a rota
+ * só existe com o PRO carregado.
+ *
+ * Correção: o PRO passa a emitir sempre o botão real
+ * (`woocommerce_{gateway}_validate_license`), nascendo `disabled`. Este script
+ * sincroniza o estado com o campo: vazio => cinza e sem clique; digitou =>
+ * habilitado. O clique e a requisição ficam com o JS do próprio PRO, então aqui
+ * não se dispara requisição nenhuma (evita POST duplicado).
  *
  * Confere:
- *   1. campo vazio -> botão desabilitado e clique não dispara requisição;
- *   2. digitar -> botão habilita;
- *   3. clicar com licença -> POST em `redePRO/validateLicense` com a chave;
- *   4. apagar o campo -> botão volta a ficar desabilitado.
+ *   1. campo vazio -> botão desabilitado e com a classe de cinza;
+ *   2. digitar -> habilita;
+ *   3. apagar (ou só espaços) -> volta a desabilitar;
+ *   4. não escuta o botão `_fake`, que não tem rota;
+ *   5. sem campo real de licença (free sem PRO) -> não faz nada.
  *
  * Rodar: node tests/js/pro-validate-license-fake-button.test.js
  */
@@ -67,8 +74,7 @@ function makeElement (tagName) {
       },
       contains: function (name) {
         return -1 !== classes.indexOf(name)
-      },
-      _list: classes
+      }
     },
     addEventListener: function (event, handler) {
       listeners[event] = listeners[event] || []
@@ -88,44 +94,43 @@ function makeElement (tagName) {
     },
     removeAttribute: function (name) {
       delete attributes[name]
-    },
-    closest: function () {
-      return fieldset
-    },
-    appendChild: function () {},
-    querySelector: function () {
-      return null
-    },
-    _attributes: attributes,
-    _listeners: listeners
+    }
   }
 
   return node
 }
 
-const fieldset = makeElement('td')
-fieldset.appendChild = function () {}
-fieldset.querySelector = function () { return null }
-
-function buildHarness (licenseValue, restConfig) {
+/**
+ * @param {string} licenseValue valor inicial do campo de licença
+ * @param {boolean} withPro     se o formulário tem o campo real (PRO presente)
+ */
+function buildHarness (licenseValue, withPro) {
   const input = makeElement('input')
   input.value = licenseValue
 
   const button = makeElement('input')
   button.disabled = true
-  button.setAttribute('aria-disabled', 'true')
 
-  const calls = []
-  const byId = {
-    woocommerce_rede_credit_license: input,
-    woocommerce_rede_credit_validate_license_fake: button
+  const fakeButton = makeElement('input')
+  fakeButton.disabled = true
+
+  const byId = {}
+
+  if (withPro) {
+    byId.woocommerce_rede_credit_license = input
+    byId.woocommerce_rede_credit_validate_license = button
+  } else {
+    byId.woocommerce_rede_credit_license_fake = input
+    byId.woocommerce_rede_credit_validate_license_fake = fakeButton
   }
+
+  let fetchCalls = 0
 
   const win = {
     location: { search: '?page=wc-settings&tab=checkout&section=rede_credit' },
-    fetch: function (url, options) {
-      calls.push({ url: url, options: options })
-      return Promise.resolve({ ok: true, json: function () { return Promise.resolve(false) } })
+    fetch: function () {
+      fetchCalls++
+      return Promise.resolve({ json: function () { return Promise.resolve(true) } })
     }
   }
 
@@ -142,58 +147,48 @@ function buildHarness (licenseValue, restConfig) {
     JSON: JSON
   }
 
-  sandbox.lknRedeValidateLicense = restConfig
-
   vm.runInNewContext(fs.readFileSync(target, 'utf8'), sandbox)
 
-  return { input: input, button: button, calls: calls }
+  return {
+    input: input,
+    button: button,
+    fakeButton: fakeButton,
+    fetches: function () { return fetchCalls }
+  }
 }
 
 console.log('=== Campo vazio: botão cinza e sem clique ===')
-const empty = buildHarness('', { root: 'https://loja.test/wp-json/', nonce: 'abc', messages: {} })
+const empty = buildHarness('', true)
 check('botão nasce desabilitado', true === empty.button.disabled)
-check('botão marcado como aria-disabled', 'true' === empty.button.getAttribute('aria-disabled'))
+check('aria-disabled marcado', 'true' === empty.button.getAttribute('aria-disabled'))
 check('classe de cinza aplicada', empty.button.classList.contains('lkn-validate-disabled'))
-empty.button.emit('click')
-check('clique com campo vazio não chama a API', 0 === empty.calls.length)
 
 console.log('\n=== Digitou: botão habilita ===')
-const filled = buildHarness('', { root: 'https://loja.test/wp-json/', nonce: 'abc', messages: {} })
+const filled = buildHarness('', true)
 filled.input.value = 'LICENCA-DO-CLIENTE-123'
 filled.input.emit('input')
-check('botão habilita ao digitar', false === filled.button.disabled)
+check('habilita ao digitar', false === filled.button.disabled)
 check('aria-disabled removido', null === filled.button.getAttribute('aria-disabled'))
-
-console.log('\n=== Clique com licença: valida na hora ===')
-filled.button.emit('click')
-check('dispara uma requisição', 1 === filled.calls.length)
-const call = filled.calls[0] || { url: '', options: {} }
-check('rota correta', -1 !== String(call.url).indexOf('redePRO/validateLicense'))
-check('usa a raiz REST localizada', 0 === String(call.url).indexOf('https://loja.test/wp-json/'))
-check('método POST', 'POST' === String(call.options.method).toUpperCase())
-const body = String(call.options.body || '')
-check('envia a licença digitada', -1 !== body.indexOf('LICENCA-DO-CLIENTE-123'))
-check('envia nonce REST', 'abc' === (call.options.headers && call.options.headers['X-WP-Nonce']))
+check('classe de cinza removida', false === filled.button.classList.contains('lkn-validate-disabled'))
 
 console.log('\n=== Apagou o campo: volta a ficar cinza ===')
-const cleared = buildHarness('', { root: 'https://loja.test/wp-json/', nonce: 'abc', messages: {} })
-cleared.input.value = 'CHAVE'
-cleared.input.emit('input')
-check('habilita com conteúdo', false === cleared.button.disabled)
-cleared.input.value = '   '
-cleared.input.emit('input')
-check('desabilita com só espaços', true === cleared.button.disabled)
-check('classe de cinza volta', cleared.button.classList.contains('lkn-validate-disabled'))
+filled.input.value = '   '
+filled.input.emit('input')
+check('desabilita com só espaços', true === filled.button.disabled)
+check('classe de cinza volta', filled.button.classList.contains('lkn-validate-disabled'))
 
-console.log('\n=== Sem raiz REST: não quebra a tela ===')
-const noRest = buildHarness('CHAVE', null)
-let noRestError = null
-try {
-  noRest.button.emit('click')
-} catch (error) {
-  noRestError = error
-}
-check('não estoura exceção', null === noRestError)
+filled.input.value = 'CHAVE'
+filled.input.emit('change')
+check('habilita também no change', false === filled.button.disabled)
+
+console.log('\n=== Não dispara requisição própria ===')
+check('nenhum fetch feito pelo script', 0 === filled.fetches())
+
+console.log('\n=== Não mexe no botão fake (sem rota) ===')
+const noPro = buildHarness('CHAVE', false)
+noPro.input.value = 'OUTRA-CHAVE'
+noPro.input.emit('input')
+check('botão fake continua intocado', true === noPro.fakeButton.disabled)
 
 console.log('\npassed: ' + passed + '   failed: ' + failed)
 process.exit(failed > 0 ? 1 : 0)
