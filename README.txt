@@ -5,7 +5,7 @@ Donate link: https://www.linknacional.com/wordpress/plugins/
 Tags: rede, pix, cartao credito, itau, pagamento  
 Requires at least: 6.0
 Tested up to: 7.1  
-Stable tag: 5.6.4
+Stable tag: 5.6.5
 Requires PHP: 8.2
 License: GPL-3.0+  
 License URI: http://www.gnu.org/licenses/gpl-3.0.txt
@@ -126,6 +126,9 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 ---
 
 == Changelog ==
+
+### 5.6.5 - 2026-12-08
+* Tweak: the MCC information block below the PV field was rewritten and is now genuinely informational. The text defines what the MCC is, explains that some activities have their own rules for part of the brands and that Rede may decline the transaction with that brand — the others keep working normally. The sentence "that is not a failure of this plugin" is gone, since it led the store owner to conclude the problem was theirs. The details summary now describes the content ("Details: MCC, activity type and brands") and the card moved from the warning yellow to the informational blue (#72aee6 / #f0f6fc).
 
 ### 5.6.4 - 2026-12-03
 * Fix: the PIX screen after checkout broke with `wpApiSettings is not defined` — the timer stayed at 0s and the "I have already paid the PIX" button never enabled. The script now depends on `wp-api-request` and has its own fallback for the REST URL.
@@ -356,6 +359,9 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 ---
 
 == Upgrade Notice ==
+
+### 5.6.5 - 2026-12-08
+* Rewrites the MCC information block: it now explains the MCC and the per-brand rules without blaming the plugin, and turns the admin card blue.
 
 ### 5.6.4 - 2026-12-03
 * Fixes the PIX screen freezing after checkout (timer stuck at 0s, payment check never ran) and the small QR Code on mobile.

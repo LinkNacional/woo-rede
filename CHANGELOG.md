@@ -1,3 +1,6 @@
+# 5.6.5 - 08/12/26
+* Ajuste: o bloco informativo de MCC abaixo do campo PV foi reescrito e virou de fato informativo. O texto agora define o que é o MCC, explica que algumas atividades têm regras próprias em parte das bandeiras e que a Rede pode recusar a transação com aquela bandeira — as demais seguem normalmente. Saiu a frase "isso não é uma falha do plugin", que levava o lojista a concluir que o problema era dele. O resumo dos detalhes passou a descrever o conteúdo ("Detalhes: MCC, tipo de atividade e bandeiras") e o card saiu do amarelo de alerta para o azul de informação (#72aee6 / #f0f6fc).
+
 # 5.6.4 - 03/12/26
 * Correção: a tela do Pix após o pedido quebrava com `wpApiSettings is not defined` — o timer ficava em 0s e o botão "Já paguei o PIX" não habilitava. O script agora declara `wp-api-request` como dependência e tem um fallback próprio para a URL da REST.
 * Correção: no celular o QR Code do Pix aparecia pequeno, ocupando cerca de 30% da tela, e o bloco de pagamento encostava nas laterais. O QR agora ocupa a largura disponível e o card ganhou margem e padding laterais, sem estourar a tela.

@@ -77,7 +77,13 @@ echo "=== Tabela de MCCs ===\n";
 $html = MccInfo::render_block();
 
 check('bloco tem a classe lkn-rede-mcc', false !== strpos($html, 'class="lkn-rede-mcc"'));
-check('explica que o problema nao e do plugin', false !== strpos($html, 'that is not a failure of this plugin'));
+check('titulo do bloco e Informativo', false !== strpos($html, 'lkn-rede-mcc__title') && false !== strpos($html, '>Information<'));
+check('abre definindo o que e MCC', false !== strpos($html, 'MCC is the code that identifies the business activity of the store in card purchases.'));
+check('falha descrita por bandeira, nao no geral', false !== strpos($html, 'Rede may decline the transaction with that brand, while the others keep working normally.'));
+check('nao afirma falha do plugin', false === strpos($html, 'failure of this plugin'));
+check('tem rodape de solucao', false !== strpos($html, 'lkn-rede-mcc__footer') && false !== strpos($html, 'If you want other brands to be accepted at your store, request the enrollment through Rede.'));
+check('resumo do details e descritivo do conteudo', false !== strpos($html, 'Details: MCC, activity type and brands'));
+check('resumo nao e mais uma chamada para acao', false === strpos($html, 'View which brands'));
 check('tem a tabela dentro de <details>', false !== strpos($html, '<details') && false !== strpos($html, 'lkn-rede-mcc__table'));
 check('cabecalho MCC / Activity / Brands', false !== strpos($html, '>MCC<') && false !== strpos($html, '>Activity<') && false !== strpos($html, '>Brands<'));
 

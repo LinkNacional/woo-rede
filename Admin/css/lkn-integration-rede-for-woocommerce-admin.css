@@ -350,19 +350,26 @@ textarea:disabled {
 }
 
 /* Bloco de MCC (programas de monitoramento das bandeiras) do campo PV.
-   Fica dentro do .lkn-rede-field-body, abaixo da descrição do campo. */
+   Fica dentro do .lkn-rede-field-body, abaixo da descrição do campo.
+   Azul de notice-info do core: o bloco é só informativo, e o amarelo de
+   notice-warning anterior fazia o lojista ler como erro na configuração. */
 #lknIntegrationRedeForWoocommerceSettingsLayoutDiv tr td div.lkn-rede-mcc {
     width: 100%;
     max-width: 720px;
     margin: 10px 0 4px;
     padding: 10px 12px;
-    border-left: 3px solid #dba617;
-    background: #fcf9e8;
+    border-left: 3px solid #72aee6;
+    background: #f0f6fc;
     border-radius: 3px;
     font-size: 13px;
     line-height: 1.5;
     color: #2c3338;
     box-sizing: border-box;
+}
+
+.lkn-rede-mcc__title {
+    margin: 0 0 6px;
+    font-weight: 600;
 }
 
 .lkn-rede-mcc__intro,

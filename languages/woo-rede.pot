@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-3.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit 5.6.4\n"
+"Project-Id-Version: Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit 5.6.5\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woo-rede\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -3235,28 +3235,36 @@ msgstr ""
 msgid "You do not have permission to dismiss this notice."
 msgstr ""
 
-#: Includes/LknIntegrationRedeForWoocommerceMccInfo.php:130
-msgid "Some business activities, identified by the MCC code, must be registered with the card brand monitoring programs. Without this registration Rede may decline the transaction — that is not a failure of this plugin."
-msgstr ""
-
-#: Includes/LknIntegrationRedeForWoocommerceMccInfo.php:131
-msgid "Which MCCs require registration?"
-msgstr ""
-
 #: Includes/LknIntegrationRedeForWoocommerceMccInfo.php:132
-msgid "MCC"
+msgid "Information"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceMccInfo.php:133
-msgid "Activity"
+msgid "MCC is the code that identifies the business activity of the store in card purchases."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceMccInfo.php:134
-msgid "Brands"
+msgid "Some activities have their own rules for part of the brands. When the enrollment in a brand's monitoring program is not active, Rede may decline the transaction with that brand, while the others keep working normally."
+msgstr ""
+
+#: Includes/LknIntegrationRedeForWoocommerceMccInfo.php:135
+msgid "Details: MCC, activity type and brands"
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceMccInfo.php:136
-msgid "To register, contact Rede and request enrollment in the monitoring program of each brand."
+msgid "MCC"
+msgstr ""
+
+#: Includes/LknIntegrationRedeForWoocommerceMccInfo.php:137
+msgid "Activity"
+msgstr ""
+
+#: Includes/LknIntegrationRedeForWoocommerceMccInfo.php:138
+msgid "Brands"
+msgstr ""
+
+#: Includes/LknIntegrationRedeForWoocommerceMccInfo.php:140
+msgid "If you want other brands to be accepted at your store, request the enrollment through Rede."
 msgstr ""
 
 #: Includes/LknIntegrationRedeForWoocommerceMccInfo.php:150
