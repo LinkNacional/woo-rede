@@ -244,7 +244,15 @@ final class LknIntegrationRedeForWoocommerce
         // Hook para verificar e corrigir ambiente dos pedidos Rede
         $this->loader->add_action('admin_init', $this, 'check_and_fix_rede_orders_environment');
 
-        $this->loader->add_action('admin_notices', $this, 'lkn_admin_notice');
+        // Aviso de recomendação do plugin de antifraude. Classe própria, com ação
+        // AJAX exclusiva do Rede (a antiga `lkn_dismiss_fraud_notice` era
+        // compartilhada com o Cielo e o primeiro handler vencia a disputa, então
+        // a dispensa de um dos plugins nunca era gravada). A option de dispensa é
+        // COMPARTILHADA: fechar em qualquer um dos dois silencia os dois para sempre.
+        $fraud_notice = new LknIntegrationRedeForWoocommerceFraudNotice();
+        $this->loader->add_action('admin_enqueue_scripts', $fraud_notice, 'enqueue_assets');
+        $this->loader->add_action('admin_notices', $fraud_notice, 'maybe_render_notice');
+        $this->loader->add_action('wp_ajax_' . LknIntegrationRedeForWoocommerceFraudNotice::AJAX_DISMISS, $fraud_notice, 'dismiss_notice');
 
         // Aviso crítico para atualização do plugin PRO
         $this->loader->add_action('admin_notices', $this, 'lkn_pro_update_critical_notice');
@@ -314,9 +322,6 @@ final class LknIntegrationRedeForWoocommerce
 
         // Hook AJAX para gerar novas chaves Google Pay
         $this->loader->add_action('wp_ajax_lkn_generate_new_google_pay_keys', $this, 'lkn_generate_new_google_pay_keys');
-        
-        // Hook AJAX para dispensar notificação de fraude
-        $this->loader->add_action('wp_ajax_lkn_dismiss_fraud_notice', $this, 'lkn_dismiss_fraud_notice');
 
         // Hooks para exportação XLS em ações em massa (HPOS e Legacy)
         $this->loader->add_filter('bulk_actions-edit-shop_order', $plugin_admin, 'add_bulk_order_actions');
@@ -357,33 +362,6 @@ final class LknIntegrationRedeForWoocommerce
         }
     }
     
-    /**
-     * Handler AJAX para dispensar notificação de fraude
-     */
-    public function lkn_dismiss_fraud_notice(): void {
-        // Verificar nonce
-        if ( ! isset($_POST['nonce']) || ! wp_verify_nonce( sanitize_text_field(wp_unslash($_POST['nonce'])), 'lkn_dismiss_fraud_notice_nonce' ) ) {
-            wp_send_json_error( __( 'Invalid nonce.', 'woo-rede' ) );
-        }
-
-        // Check user capability
-        if ( ! current_user_can( 'manage_woocommerce' ) ) {
-            wp_send_json_error( __( 'Insufficient permissions.', 'woo-rede' ) );
-        }
-        
-        // Atualizar option para marcar como dispensada
-        update_option('lkn_fraud_notice_dismissed', 'yes');
-        $updated = get_option('lkn_fraud_notice_dismissed') === 'yes';
-        
-        if ($updated) {
-            wp_send_json_success(array(
-                'message' => __('Notice dismissed successfully.', 'woo-rede')
-            ));
-        } else {
-            wp_send_json_error(__('Error updating option.', 'woo-rede'));
-        }
-    }
-
     /**
      * Endpoint AJAX para retornar dados de parcelas do Rede Credit
      */
@@ -893,27 +871,6 @@ final class LknIntegrationRedeForWoocommerce
                     return $new_label;
                 }
             }
-        }
-    }
-
-    /**
-     * Show admin notice for fraud detection plugin
-     */
-    public function lkn_admin_notice(): void
-    {
-        // Verificar se usuario já dispensou a notificação
-        $notice_dismissed = get_option('lkn_fraud_notice_dismissed', 'no');
-        
-        if ($notice_dismissed === 'no' && (!file_exists(WP_PLUGIN_DIR . '/fraud-scam-detection-woocommerce/fraud-scam-detection-woocommerce.php') && !file_exists(WP_PLUGIN_DIR . '/fraud-and-scam-detection-for-woocommerce/fraud-scam-detection-woocommerce.php'))) {
-            // Enfileirar script para dismiss da notificação
-            wp_enqueue_script('lkn-rede-dismiss-notice', INTEGRATION_REDE_FOR_WOOCOMMERCE_DIR_URL . 'Admin/js/lkn-dismiss-fraud-notice.js', array('jquery'), $this->version, true);
-            wp_localize_script('lkn-rede-dismiss-notice', 'lknRedeDismissNotice', array(
-                'ajax_url' => admin_url('admin-ajax.php'),
-                'nonce' => wp_create_nonce('lkn_dismiss_fraud_notice_nonce'),
-                'action' => 'lkn_dismiss_fraud_notice'
-            ));
-            
-            require INTEGRATION_REDE_FOR_WOOCOMMERCE_DIR . 'Includes/views/notices/lkn-integration-rede-for-woocommerce-notice-download.php';
         }
     }
 

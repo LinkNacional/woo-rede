@@ -117,23 +117,27 @@ final class LknIntegrationRedeForWoocommerceMccInfo
 
         return sprintf(
             '<div class="lkn-rede-mcc">'
-            . '<p class="lkn-rede-mcc__intro">%1$s</p>'
+            . '<p class="lkn-rede-mcc__title">%1$s</p>'
+            . '<p class="lkn-rede-mcc__intro">%2$s</p>'
+            . '<p class="lkn-rede-mcc__intro">%3$s</p>'
             . '<details class="lkn-rede-mcc__details">'
-            . '<summary>%2$s</summary>'
+            . '<summary>%4$s</summary>'
             . '<table class="lkn-rede-mcc__table">'
-            . '<thead><tr><th scope="col">%3$s</th><th scope="col">%4$s</th><th scope="col">%5$s</th></tr></thead>'
-            . '<tbody>%6$s</tbody>'
+            . '<thead><tr><th scope="col">%5$s</th><th scope="col">%6$s</th><th scope="col">%7$s</th></tr></thead>'
+            . '<tbody>%8$s</tbody>'
             . '</table>'
             . '</details>'
-            . '<p class="lkn-rede-mcc__footer">%7$s</p>'
+            . '<p class="lkn-rede-mcc__footer">%9$s</p>'
             . '</div>',
-            esc_html__('Some business activities, identified by the MCC code, must be registered with the card brand monitoring programs. Without this registration Rede may decline the transaction — that is not a failure of this plugin.', 'woo-rede'),
-            esc_html__('Which MCCs require registration?', 'woo-rede'),
+            esc_html__('Information', 'woo-rede'),
+            esc_html__('MCC is the code that identifies the business activity of the store in card purchases.', 'woo-rede'),
+            esc_html__('Some activities have their own rules for part of the brands. When the enrollment in a brand\'s monitoring program is not active, Rede may decline the transaction with that brand, while the others keep working normally.', 'woo-rede'),
+            esc_html__('Details: MCC, activity type and brands', 'woo-rede'),
             esc_html__('MCC', 'woo-rede'),
             esc_html__('Activity', 'woo-rede'),
             esc_html__('Brands', 'woo-rede'),
             $rows,
-            esc_html__('To register, contact Rede and request enrollment in the monitoring program of each brand.', 'woo-rede')
+            esc_html__('If you want other brands to be accepted at your store, request the enrollment through Rede.', 'woo-rede')
         );
     }
 

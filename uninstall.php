@@ -44,3 +44,8 @@ delete_option('lkn_rede_pro_update_email_sent');
 // plugin traria o aviso de volta mesmo depois de dispensado.
 delete_option('lkn_rede_maxipago_removed_notice_dismissed');
 delete_option('lkn_rede_maxipago_deprecation_notice_dismissed');
+
+// Dispensa do aviso de recomendação do antifraude. A dispensa é compartilhada
+// com o lkn-wc-gateway-cielo, então só removemos a option do Rede — apagar a do
+// Cielo aqui faria o aviso voltar nele mesmo sem o usuário pedir.
+delete_option('lkn_fraud_notice_dismissed');
