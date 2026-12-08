@@ -15,7 +15,7 @@
  * @wordpress-plugin
  * Plugin Name:       Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit
  * Description:       Receive payments with credit and debit cards from different brands, using 3DS authentication and advanced fraud protection features.
- * Version:           5.6.9
+ * Version:           5.6.6
  * Requires at least: 6.0
  * Requires PHP:      8.2
  * Author:            Link Nacional
