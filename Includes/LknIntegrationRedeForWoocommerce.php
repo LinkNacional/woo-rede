@@ -1852,7 +1852,7 @@ final class LknIntegrationRedeForWoocommerce
             global $wpdb;
             
             // Query base estática
-            $base_sql = "SELECT o.id 
+            $base_sql = "SELECT DISTINCT o.id 
                         FROM {$wpdb->prefix}wc_orders o
                         INNER JOIN {$wpdb->prefix}wc_orders_meta om ON o.id = om.order_id
                         WHERE om.meta_key = 'lkn_rede_transaction_data'
