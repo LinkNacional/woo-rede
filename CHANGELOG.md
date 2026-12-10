@@ -1,3 +1,9 @@
+# 5.6.7 - 10/12/26
+* Correção: o nome do plugin em pt_BR aparecia como "Integração da Rede para WooCommerce" em vez do nome oficial "Rede Itaú Checkout para WooCommerce — Pagamento PIX, Cartão de Crédito e Débito".
+* Correção: o aviso de dependência do WooCommerce em pt_BR terminava em "…Debit Disabilitado"; agora o nome do plugin segue o oficial e o aviso fecha em "Débito desativado".
+* Correção: o aviso crítico de atualização do PRO em pt_BR dizia "Integração Rede para WooCommerce Pro"; passou a usar o nome oficial do plugin.
+* Correção: o readme pt_BR foi realinhado com o README.txt — saíram msgids que não existem mais no readme, entraram os blocos do changelog 5.6.x e os CTAs foram traduzidos (dois deles imprimiam barra invertida por escape duplicado).
+
 # 5.6.6 - 08/12/26
 * Correção: token OAuth expirado no cache não é mais reutilizado quando a requisição de token falha por credencial (401 `invalid_client`). O token morto escondia a causa real e a cobrança seguia, gravando um segundo registro de transação no mesmo pedido.
 * Correção: trocar o ambiente (sandbox <-> produção) agora limpa o token OAuth em cache do gateway, como já acontecia ao trocar o PV ou o token.
