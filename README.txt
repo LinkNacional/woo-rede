@@ -5,7 +5,7 @@ Donate link: https://www.linknacional.com/wordpress/plugins/
 Tags: rede, pix, cartao credito, itau, pagamento  
 Requires at least: 6.0
 Tested up to: 7.1  
-Stable tag: 5.6.6
+Stable tag: 5.6.7
 Requires PHP: 8.2
 License: GPL-3.0+  
 License URI: http://www.gnu.org/licenses/gpl-3.0.txt
@@ -126,6 +126,12 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 ---
 
 == Changelog ==
+
+### 5.6.7 - 2026-12-10
+* Fix: the pt_BR plugin name showed "Integração da Rede para WooCommerce" instead of the official name "Rede Itaú Checkout para WooCommerce — Pagamento PIX, Cartão de Crédito e Débito".
+* Fix: the WooCommerce dependency notice in pt_BR ended with "…Debit Disabilitado"; the plugin name now follows the official one and the notice ends with "Débito desativado".
+* Fix: the critical PRO update notice in pt_BR said "Integração Rede para WooCommerce Pro" and now uses the official plugin name.
+* Fix: the pt_BR readme was realigned with README.txt — msgids that no longer exist are gone, the 5.6.x changelog blocks were added and the CTAs were translated (two of them printed a backslash because of double escaping).
 
 ### 5.6.6 - 2026-12-08
 * Fix: an expired OAuth token in the cache is no longer reused when the token request fails with a credential error (401 `invalid_client`). Reusing it hid the real cause and let the charge request run with a dead token, which wrote a second transaction record on the same order.
@@ -372,6 +378,9 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 ---
 
 == Upgrade Notice ==
+
+### 5.6.7 - 2026-12-10
+* Fixes the pt_BR plugin name, the dependency and PRO update notices, and realigns the pt_BR readme with the current README.txt (missing 5.6.x changelog entries and two CTAs with an extra escape).
 
 ### 5.6.6 - 2026-12-08
 * Stops reusing an expired OAuth token when the credential fails, clears the token cache when the environment changes, fixes duplicated rows in the transactions report, makes the PRO "Validate License" button work from an empty field, keeps it grey and correctly sized while disabled, and hides the "Be pro" link once the license is active.

@@ -346,6 +346,36 @@ msgstr "Correção: um token OAuth expirado no cache não é mais reutilizado qu
 
 #. Found in changelog header.
 #, gp-priority: low
+msgid "5.6.7 - 2026-12-10"
+msgstr "5.6.7 - 10/12/2026"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: the pt_BR plugin name showed \"Integração da Rede para WooCommerce\" instead of the official name \"Rede Itaú Checkout for WooCommerce — Payment PIX, Cartão de Crédito e Débito\"."
+msgstr "Correção: o nome do plugin em pt_BR aparecia como \"Integração da Rede para WooCommerce\" em vez do nome oficial \"Rede Itaú Checkout para WooCommerce — Pagamento PIX, Cartão de Crédito e Débito\"."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: the WooCommerce dependency notice in pt_BR ended with \"…Debit Disabilitado\"; the plugin name now follows the official one and the notice ends with \"Débito desativado\"."
+msgstr "Correção: o aviso de dependência do WooCommerce em pt_BR terminava em \"…Debit Disabilitado\"; o nome do plugin agora segue o oficial e o aviso fecha em \"Débito desativado\"."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: the critical PRO update notice in pt_BR said \"Integração Rede para WooCommerce Pro\" and now uses the official plugin name."
+msgstr "Correção: o aviso crítico de atualização do PRO em pt_BR dizia \"Integração Rede para WooCommerce Pro\"; passou a usar o nome oficial do plugin."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: the pt_BR readme was realigned with README.txt — msgids that no longer exist are gone, the 5.6.x changelog blocks were added and the CTAs were translated (two of them printed a backslash because of double escaping)."
+msgstr "Correção: o readme pt_BR foi realinhado com o README.txt — saíram msgids que não existem mais no readme, entraram os blocos do changelog 5.6.x e os CTAs foram traduzidos (dois deles imprimiam barra invertida por escape duplicado)."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fixes the pt_BR plugin name, the dependency and PRO update notices, and realigns the pt_BR readme with the current README.txt (missing 5.6.x changelog entries and two CTAs with an extra escape)."
+msgstr "Corrige o nome do plugin em pt_BR, os avisos de dependência e de atualização do PRO, e realinha o readme pt_BR com o README.txt atual (blocos do changelog 5.6.x ausentes e dois CTAs com escape a mais)."
+
+#. Found in changelog header.
+#, gp-priority: low
 msgid "5.6.6 - 2026-12-08"
 msgstr "5.6.6 - 08/12/2026"
 
