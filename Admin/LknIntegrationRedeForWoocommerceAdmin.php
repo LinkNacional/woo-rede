@@ -145,6 +145,23 @@ final class LknIntegrationRedeForWoocommerceAdmin
 
         if ('wc-settings' === $page && 'checkout' === $tab && in_array($section, $gateways, true)) {
             wp_enqueue_script('lknIntegrationRedeForWoocommerceAdminClearLogsButton', plugin_dir_url(__FILE__) . 'js/lkn-integration-rede-for-woocommerce-admin-clear-logs-button.js', array('jquery'), $this->version, false);
+            // Botão "Validar licença" do bloco PRO falso: nasce cinza e só habilita
+            // quando o campo de licença tem conteúdo. Sem isso o lojista vê o recurso
+            // e não consegue usar — o botão sai com disabled no HTML e sem handler.
+            $validate_js_path = plugin_dir_path(__FILE__) . 'js/lkn-integration-rede-for-woocommerce-validate-license.js';
+            $validate_js_ver  = $this->version . '.' . (file_exists($validate_js_path) ? filemtime($validate_js_path) : '0');
+            wp_enqueue_script('lknIntegrationRedeForWoocommerceValidateLicense', plugin_dir_url(__FILE__) . 'js/lkn-integration-rede-for-woocommerce-validate-license.js', array('jquery'), $validate_js_ver, true);
+            wp_localize_script('lknIntegrationRedeForWoocommerceValidateLicense', 'lknRedeValidateLicense', array(
+                'root' => esc_url_raw(rest_url()),
+                'nonce' => wp_create_nonce('wp_rest'),
+                'messages' => array(
+                    'validating' => __('Validando...', 'woo-rede'),
+                    'success' => __('Licença validada com sucesso!', 'woo-rede'),
+                    'error' => __('Licença inválida ou expirada!', 'woo-rede'),
+                    'empty' => __('Informe a licença.', 'woo-rede'),
+                    'offline' => __('Não foi possível validar agora. Tente novamente.', 'woo-rede'),
+                ),
+            ));
             // Cache-bust por filemtime: garante que alterações no JS do layout (ex.: preview
             // do template compacto) carreguem sem depender de bump da versão do plugin.
             $layout_js_path = plugin_dir_path(__FILE__) . 'js/lkn-integration-rede-for-woocommerce-settings-layout.js';

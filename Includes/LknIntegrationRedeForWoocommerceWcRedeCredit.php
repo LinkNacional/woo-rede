@@ -1419,6 +1419,7 @@ final class LknIntegrationRedeForWoocommerceWcRedeCredit extends LknIntegrationR
         $old_settings = get_option('woocommerce_' . $this->id . '_settings', array());
         $old_pv = isset($old_settings['pv']) ? $old_settings['pv'] : '';
         $old_token = isset($old_settings['token']) ? $old_settings['token'] : '';
+        $old_environment = isset($old_settings['environment']) ? $old_settings['environment'] : '';
 
         $saved = parent::process_admin_options();
 
@@ -1426,7 +1427,12 @@ final class LknIntegrationRedeForWoocommerceWcRedeCredit extends LknIntegrationR
         $new_pv = $this->get_option('pv');
         $new_token = $this->get_option('token');
         
-        if ($old_pv !== $new_pv || $old_token !== $new_token) {
+        $new_environment = $this->get_option('environment', 'test');
+
+        // Trocar o ambiente (test<->production) também precisa invalidar o cache:
+        // o token de um ambiente não vale no outro, e manter o antigo vivo foi o
+        // que mascarou a falha de credencial no relato 18446.
+        if ($old_pv !== $new_pv || $old_token !== $new_token || $old_environment !== $new_environment) {
             // Limpar tokens OAuth2 em cache para este gateway em ambos ambientes
             $environments = array('test', 'production');
             

@@ -233,7 +233,17 @@
                 descriptionTitle.className = 'lkn-field-description';
 
                 const titleTh = th.querySelector('label');
-                const fieldId = titleTh.getAttribute('for');
+                let fieldId = titleTh.getAttribute('for');
+                // O JS do PRO remove o `for` do label do botão de validar licença
+                // (para o clique no texto não disparar a validação). Sem o `for`,
+                // o card ficava sem a descrição do título, porque é daqui que ela
+                // é lida. Cai para o próprio campo da linha nesse caso.
+                if (!fieldId) {
+                    const rowField = td.querySelector('input[id], select[id], textarea[id], button[id]');
+                    if (rowField && rowField.id) {
+                        fieldId = rowField.id;
+                    }
+                }
 
                 let textContent = titleTh.childNodes[0].textContent.trim();
                 // Se o input tiver data-title-label, usa ele

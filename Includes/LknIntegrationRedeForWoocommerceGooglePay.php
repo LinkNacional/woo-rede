@@ -89,7 +89,9 @@ final class LknIntegrationRedeForWoocommerceGooglePay extends LknIntegrationRede
         if (isset($_GET['page']) && isset($_GET['section'])) {
             if ('wc-settings' == $_GET['page'] && $_GET['section'] == $this->id) {
                 $proVersionActive = LknIntegrationRedeForWoocommerceHelper::isProLicenseValid();
-                if($proVersionActive) {
+                // O script do botao vale tambem com a licenca invalida/vazia: e ele
+                // que da o handler do clique e libera o botao quando a chave e digitada.
+                if (defined('REDE_FOR_WOOCOMMERCE_PRO_VERSION')) {
                     wp_enqueue_script('LknRedeForWoocommerceProLicenseButton', REDE_FOR_WOOCOMMERCE_DIR_URL . '/Admin/js/LknRedeForWoocommerceProValidateLicenseButton.js', array('jquery', 'wp-api'), REDE_FOR_WOOCOMMERCE_PRO_VERSION, 'all');
                     wp_localize_script('LknRedeForWoocommerceProLicenseButton', 'LknRedeForWoocommerceProTranslations', array(
                         'ValidateLicense' => __('Validate License', 'woo-rede'),
@@ -376,42 +378,48 @@ final class LknIntegrationRedeForWoocommerceGooglePay extends LknIntegrationRede
                     'type'  => 'title',
                 );
 
-                if ($proVersionActive) {
+                if (defined('REDE_FOR_WOOCOMMERCE_PRO_VERSION')) {
 
                     $licenseResult = base64_decode(get_option('lknRedeForWoocommerceProLicense', base64_encode('inactive')), true);
                     $licenseResult = ('active' === $licenseResult) ? true : false;
-    
+
                     $license = $this->get_option('license');
-                    if ( ! empty( $license ) ) {
-                        $new_form_fields = array();
-                        foreach ( $this->form_fields as $key => $field ) {
-                            $new_form_fields[ $key ] = $field;
-                            if ( $key === 'google_pay_pro' ) {
-                                $new_form_fields['license'] = array(
-                                    'title' => esc_attr__('License', 'woo-rede'),
-                                    'type' => 'password',
-                                    'description' => esc_attr__('License for Rede plugin extensions.', 'woo-rede'),
-                                    'desc_tip' => esc_attr__('License for Rede for WooCommerce plugin extensions.', 'woo-rede'),
-                                    'default' => '',
-                                    'custom_attributes' => array(
-                                        'data-title-description' => esc_attr__("Save to enable other options.", 'woo-rede')
-                                    ),
-                                );
-                                $new_form_fields['validate_license'] = array(
-                                    'title'       => __( 'Validate License', 'woo-rede' ),
-                                    'type'        => 'button',
-                                    'description' => __( 'Click the button to validate your license.', 'woo-rede' ),
-                                    'desc_tip'    => __( 'Click the button to validate your license.', 'woo-rede' ),
-                                    'id'          => 'validateLicense',
-                                    'class'       => 'woocommerce-save-button components-button is-primary',
-                                );
-                            }
+
+                    // Campos reais de licenca emitidos SEMPRE que o PRO esta carregado.
+                    // Com a chave vazia o botao nasce desabilitado e o script libera ao
+                    // digitar. Antes, sem chave valida nada era emitido e o gratuito
+                    // caia nos campos "_fake", sem rota para validar.
+                    $new_form_fields = array();
+                    foreach ( $this->form_fields as $key => $field ) {
+                        $new_form_fields[ $key ] = $field;
+                        if ( $key === 'google_pay_pro' ) {
+                            $new_form_fields['license'] = array(
+                                'title' => esc_attr__('License', 'woo-rede'),
+                                'type' => 'password',
+                                'description' => esc_attr__('License for Rede plugin extensions.', 'woo-rede'),
+                                'desc_tip' => esc_attr__('License for Rede for WooCommerce plugin extensions.', 'woo-rede'),
+                                'default' => '',
+                                'custom_attributes' => array(
+                                    'data-title-description' => esc_attr__("Save to enable other options.", 'woo-rede')
+                                ),
+                            );
+                            $new_form_fields['validate_license'] = array(
+                                'title'       => __( 'Validate License', 'woo-rede' ),
+                                'type'        => 'button',
+                                'description' => __( 'Click the button to validate your license.', 'woo-rede' ),
+                                'desc_tip'    => __( 'Click the button to validate your license.', 'woo-rede' ),
+                                'id'          => 'validateLicense',
+                                'class'       => 'woocommerce-save-button components-button is-primary',
+                                'disabled'    => empty($license),
+                                'custom_attributes' => array(
+                                    'data-title-description' => esc_attr__('Validates your license key to unlock all PRO features.', 'woo-rede'),
+                                ),
+                            );
                         }
-                        $this->form_fields = $new_form_fields;
                     }
-    
+                    $this->form_fields = $new_form_fields;
+
                     wp_enqueue_script('lkn-wc-rede-pro-license-admin', REDE_FOR_WOOCOMMERCE_DIR_URL . '/Admin/js/LknRedeForWoocommerceProLicenseExpired.js', array('wp-i18n'), REDE_FOR_WOOCOMMERCE_PRO_VERSION, 'all');
-                    // License check removed for FREE version
                     wp_localize_script(
                         'lkn-wc-rede-pro-license-admin',
                         'lknPhpAttr',

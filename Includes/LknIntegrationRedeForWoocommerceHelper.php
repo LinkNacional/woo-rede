@@ -837,7 +837,7 @@ class LknIntegrationRedeForWoocommerceHelper
                     $order, $customErrorResponse, 'N/A', 'N/A', $order->get_billing_first_name() . ' ' . $order->get_billing_last_name(),
                     1, $order->get_total(), $order_currency, '', $credentials['pv'], $credentials['token'],
                     $order_id . '-' . time(), $order_id, true, 'OAuth', 'N/A',
-                    null, '', '', '', $response_code, isset($oauth_data['error']) ? $oauth_data['error'] : __('OAuth token generation failed', 'woo-rede')
+                    array('environment' => $credentials['environment']), '', '', '', $response_code, isset($oauth_data['error']) ? $oauth_data['error'] : __('OAuth token generation failed', 'woo-rede')
                 );
                 $order->save();
             }
@@ -918,14 +918,12 @@ class LknIntegrationRedeForWoocommerceHelper
         // Token não existe ou expirou, tenta gerar novo
         $token_data = self::generate_rede_oauth_token_for_gateway($gateway_id, $order_id);
         
-        // Se falhou ao gerar novo token
+        // Se falhou ao gerar novo token, NÃO reutiliza o token expirado do cache.
+        // Reutilizar mascarava o erro real de credencial (401 invalid_client) e
+        // deixava o POST da cobrança seguir com token vencido, gravando um
+        // segundo registro no mesmo pedido (relato 18446). Credencial inválida
+        // precisa falhar de forma clara, antes de qualquer requisição de cobrança.
         if ($token_data === false) {
-            // Se há um token em cache (mesmo expirado), usa ele como fallback
-            if ($cached_token && isset($cached_token['token'])) {
-                return $cached_token['token'];
-            }
-            
-            // Se não há token em cache, retorna null para forçar erro na API
             return null;
         }
         
@@ -1322,6 +1320,7 @@ class LknIntegrationRedeForWoocommerceHelper
                     'default' => __('Validate License', 'woo-rede'),
                     'disabled' => true,
                     'description' => __('Click the button to validate your license.', 'woo-rede'),
+                    'desc_tip' => esc_attr__('Save to enable other options.', 'woo-rede'),
                     'custom_attributes' => array_merge(
                         array('data-title-description' => esc_attr__('Validates your license key to unlock all PRO features.', 'woo-rede')),
                         $badge

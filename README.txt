@@ -5,7 +5,7 @@ Donate link: https://www.linknacional.com/wordpress/plugins/
 Tags: rede, pix, cartao credito, itau, pagamento  
 Requires at least: 6.0
 Tested up to: 7.1  
-Stable tag: 5.6.5
+Stable tag: 5.6.6
 Requires PHP: 8.2
 License: GPL-3.0+  
 License URI: http://www.gnu.org/licenses/gpl-3.0.txt
@@ -126,6 +126,19 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 ---
 
 == Changelog ==
+
+### 5.6.6 - 2026-12-08
+* Fix: an expired OAuth token in the cache is no longer reused when the token request fails with a credential error (401 `invalid_client`). Reusing it hid the real cause and let the charge request run with a dead token, which wrote a second transaction record on the same order.
+* Fix: changing the environment (sandbox <-> production) now clears the cached OAuth token for the gateway, just like changing the PV or the token already did. A token from one environment was staying alive and being reused after the switch.
+* Fix: the OAuth failure record now reports the real environment instead of always showing "Sandbox".
+* Fix: the Rede transactions report no longer lists the same order twice when it has more than one transaction record (duplicated rows and inflated total count).
+* Fix: the "Validate License" button in the free plugin's PRO block was rendered disabled and with no handler, so the merchant saw the license field unlocked but could not validate the key. The button now stays grey and without click while the field is empty, enables as soon as the license is typed, and validates in place through the existing `redePRO/validateLicense` route.
+* Fix: that same button had no help tooltip, unlike the one shown when a license is already saved. The tooltip now explains what the button does.
+* Fix: with the PRO plugin active but no license yet, the free plugin built an inert "fake" validate button that could never validate anything. The PRO now always provides the real button, and it is enabled as soon as a license key is typed.
+* Fix: the "Validate License" button card rendered without its subtitle. The PRO script removes the `for` attribute from that button's label (so clicking the text does not trigger validation), and the layout read the title description from that very `for`; without it the card came out with no description. When the label has no `for`, the description is now read from the input in the same row.
+* Fix: with the license field empty, the validate button went back to blue with faded text after a page reload. wp-admin paints `.components-button.is-primary:disabled` blue, and WooCommerce's `settings.js` removes `disabled` from every `.woocommerce-save-button` on each form mutation — the validate button carries that class. The button now stays grey with a blocked cursor, and the state is reapplied after form mutations.
+* Tweak: the "Validate License" button height is now standardized at 36px in both enabled and disabled states, with the same padding, so it does not resize when the license is typed.
+* Tweak: the "Be pro" link in the plugin row is no longer rendered when the PRO license is active.
 
 ### 5.6.5 - 2026-12-08
 * Tweak: the MCC information block below the PV field was rewritten and is now genuinely informational. The text defines what the MCC is, explains that some activities have their own rules for part of the brands and that Rede may decline the transaction with that brand — the others keep working normally. The sentence "that is not a failure of this plugin" is gone, since it led the store owner to conclude the problem was theirs. The details summary now describes the content ("Details: MCC, activity type and brands") and the card moved from the warning yellow to the informational blue (#72aee6 / #f0f6fc).
@@ -359,6 +372,9 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 ---
 
 == Upgrade Notice ==
+
+### 5.6.6 - 2026-12-08
+* Stops reusing an expired OAuth token when the credential fails, clears the token cache when the environment changes, fixes duplicated rows in the transactions report, makes the PRO "Validate License" button work from an empty field, keeps it grey and correctly sized while disabled, and hides the "Be pro" link once the license is active.
 
 ### 5.6.5 - 2026-12-08
 * Rewrites the MCC information block: it now explains the MCC and the per-brand rules without blaming the plugin, and turns the admin card blue.

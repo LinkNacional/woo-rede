@@ -1,3 +1,16 @@
+# 5.6.6 - 08/12/26
+* Correção: token OAuth expirado no cache não é mais reutilizado quando a requisição de token falha por credencial (401 `invalid_client`). O token morto escondia a causa real e a cobrança seguia, gravando um segundo registro de transação no mesmo pedido.
+* Correção: trocar o ambiente (sandbox <-> produção) agora limpa o token OAuth em cache do gateway, como já acontecia ao trocar o PV ou o token.
+* Correção: o registro de falha do OAuth passa a informar o ambiente real, em vez de sempre "Sandbox".
+* Correção: o relatório de transações Rede não lista mais o mesmo pedido duas vezes quando ele tem mais de um registro de transação.
+* Correção: o botão "Validar licença" do bloco PRO no plugin gratuito era renderizado desabilitado e sem handler — o lojista via o campo de licença liberado, mas não conseguia validar a chave. Agora o botão fica cinza e sem clique enquanto o campo está vazio, habilita assim que a licença é digitada e valida na hora pela rota `redePRO/validateLicense`, seguindo o fluxo que já existia.
+* Correção: o mesmo botão não tinha tooltip de ajuda, ao contrário do botão exibido quando a licença já está salva. O texto de ajuda agora explica a ação do botão.
+* Correção: com o plugin PRO ativo e a licença ainda vazia, o plugin gratuito montava um botão "fake" de validar licença que não validava nada — a rota só existe com o PRO carregado. O PRO passou a fornecer sempre o botão real, desabilitado enquanto a chave está vazia e liberado assim que for digitada.
+* Correção: o card do botão "Validar licença" aparecia sem o subtítulo. O JS do PRO remove o `for` do label desse botão (para o clique no texto não disparar a validação) e o layout lia o `data-title-description` justamente a partir desse `for`; sem ele o card saía sem descrição. Agora, quando o label não tem `for`, a descrição é lida do próprio input da linha.
+* Correção: com o campo de licença vazio o botão de validar voltava ao azul com o texto apagado depois de recarregar a tela. O wp-admin pinta `.components-button.is-primary:disabled` de azul, e o `settings.js` do WooCommerce remove o `disabled` de todo `.woocommerce-save-button` em cada mutação do formulário — o botão de validar carrega essa classe. O botão agora fica cinza, com cursor bloqueado, e o estado é reaplicado depois das mutações do formulário.
+* Ajuste: a altura do botão "Validar licença" foi padronizada em 36px entre habilitado e desabilitado, com o mesmo padding, para o botão não mudar de tamanho ao digitar a chave.
+* Ajuste: o link "Seja pro" na linha do plugin não é mais gerado quando a licença PRO está ativa.
+
 # 5.6.5 - 08/12/26
 * Ajuste: o bloco informativo de MCC abaixo do campo PV foi reescrito e virou de fato informativo. O texto agora define o que é o MCC, explica que algumas atividades têm regras próprias em parte das bandeiras e que a Rede pode recusar a transação com aquela bandeira — as demais seguem normalmente. Saiu a frase "isso não é uma falha do plugin", que levava o lojista a concluir que o problema era dele. O resumo dos detalhes passou a descrever o conteúdo ("Detalhes: MCC, tipo de atividade e bandeiras") e o card saiu do amarelo de alerta para o azul de informação (#72aee6 / #f0f6fc).
 
