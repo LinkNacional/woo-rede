@@ -477,7 +477,8 @@ msgstr "(%s%% de juros)"
 #: Includes/LknIntegrationRedeForWoocommerce.php:907
 msgid "⚠️ Plugin Update Required - Rede Integration for WooCommerce Pro"
 msgstr ""
-"⚠️ Atualização do Plugin Necessária - Integração Rede para WooCommerce Pro"
+"⚠️ Atualização do Plugin Necessária - Rede Itaú Checkout para WooCommerce "
+"PRO"
 
 #: Includes/LknIntegrationRedeForWoocommerce.php:910
 msgid "Important:"
