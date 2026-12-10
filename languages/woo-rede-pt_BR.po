@@ -21,7 +21,9 @@ msgstr ""
 #. Plugin Name of the plugin
 #: integration-rede-for-woocommerce.php
 msgid "Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit"
-msgstr "Integração da Rede para WooCommerce"
+msgstr ""
+"Rede Itaú Checkout para WooCommerce — Pagamento PIX, Cartão de Crédito e "
+"Débito"
 
 #. Description of the plugin
 #: integration-rede-for-woocommerce.php
@@ -5413,8 +5415,8 @@ msgid ""
 "Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit "
 "Disabled"
 msgstr ""
-"Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit "
-"Disabilitado"
+"Rede Itaú Checkout para WooCommerce — Pagamento PIX, Cartão de Crédito e "
+"Débito desativado"
 
 #. translators: %s is the name of the plugin required for this one to work.
 #: Includes/views/notices/html-notice-woocommerce-missing.php:31
