@@ -1075,6 +1075,51 @@ final class LknIntegrationRedeForWoocommerceWcEndpoint
                 return false;
             }
 
+            // SEGURANÇA: esta rota é exclusiva do 3D Secure de cartão. Sem esta
+            // guarda, um pedido de PIX poderia ser levado ao fluxo de cartão.
+            if (!$this->is_card_gateway($order->get_payment_method())) {
+                return false;
+            }
+
+            // SEGURANÇA: replay. Pedido já pago ou já marcado como concluído
+            // não pode ser concluído de novo pelo mesmo callback.
+            if (
+                $validation_type === 'success' &&
+                ($order->is_paid() || $order->get_meta('_wc_rede_transaction_status') === 'completed')
+            ) {
+                return false;
+            }
+
+            // SEGURANÇA: a reference recebida tem que ser a mesma gerada no
+            // checkout. Persistida em `_wc_rede_expected_reference` no instante
+            // da cobrança. `hash_equals` evita comparação sensível a tempo.
+            $expected_reference = $order->get_meta('_wc_rede_expected_reference');
+            if (!empty($expected_reference)) {
+                $received_reference = sanitize_text_field($webhook_data['reference'] ?? '');
+                if (!hash_equals((string) $expected_reference, $received_reference)) {
+                    return false;
+                }
+            }
+
+            // SEGURANÇA: integridade dos metas gravados no charge-time. A
+            // assinatura amarra (order_id, reference, valor cobrado) ao salt do
+            // site. Sem ela, qualquer código com `manage_woocommerce` poderia
+            // reescrever `_wc_rede_charge_amount` e o binding de valor não
+            // valeria nada.
+            $stored_signature = $order->get_meta('_wc_rede_charge_signature');
+            if (!empty($stored_signature)) {
+                $signed_reference = (string) $order->get_meta('_wc_rede_expected_reference');
+                $signed_amount = (int) $order->get_meta('_wc_rede_charge_amount');
+                $computed_signature = LknIntegrationRedeForWoocommerceHelper::sign_charge_payload(
+                    $order->get_id(),
+                    $signed_reference,
+                    $signed_amount
+                );
+                if (!hash_equals((string) $stored_signature, $computed_signature)) {
+                    return false;
+                }
+            }
+
             return $this->verify_transaction_with_rede_api($order, $tid, $webhook_data, $validation_type);
             
         } catch (Exception $e) {
@@ -1157,7 +1202,7 @@ final class LknIntegrationRedeForWoocommerceWcEndpoint
             $api_amount = $authorization['amount'] ?? 0;
             $api_status = $authorization['status'] ?? '';
             
-            // Verifica se TID, reference e amount correspondem
+            // Verifica se TID e reference correspondem
             if ($api_tid !== $tid) {
                 return false;
             }
@@ -1165,13 +1210,28 @@ final class LknIntegrationRedeForWoocommerceWcEndpoint
             if ($api_reference !== $webhook_data['reference']) {
                 return false;
             }
-            
-            if($api_status === 'Declined' && $validation_type === 'success') {
+
+            // SEGURANÇA: o fluxo de sucesso só aceita transação aprovada.
+            // Antes a checagem era uma denylist (rejeitava apenas 'Declined'),
+            // então uma autorização 3DS 'Pending' — transação legítima do
+            // próprio comprador, ainda não aprovada — passava e o pedido era
+            // marcado como pago pelo returnCode do request. Agora é allowlist.
+            if ($validation_type === 'success' && $api_status !== 'Approved') {
                 return false;
             }
 
             if($api_status === 'Approved' && $validation_type === 'failure') {
                 return false;
+            }
+
+            // SEGURANÇA: o valor autorizado na Rede precisa ser o mesmo
+            // cobrado no checkout. Sem isso o endpoint aceitaria uma
+            // autorização de valor diferente da do pedido.
+            if ($validation_type === 'success') {
+                $expected_amount = $this->get_charge_time_amount($order);
+                if ((int) $api_amount !== $expected_amount) {
+                    return false;
+                }
             }
             
             return true;
@@ -1179,6 +1239,42 @@ final class LknIntegrationRedeForWoocommerceWcEndpoint
         } catch (Exception $e) {
             return false;
         }
+    }
+
+    /**
+     * Retorna o valor cobrado em centavos para comparar com authorization.amount.
+     *
+     * A fonte de verdade é o valor persistido no charge-time
+     * (`_wc_rede_charge_amount`), gravado no instante em que o payload foi
+     * montado. Recalcular aqui seria frágil: entre o checkout e o retorno 3DS
+     * o lojista pode editar o pedido, as casas decimais da loja podem mudar e,
+     * com conversão BRL ativa, a cotação pode mudar — qualquer uma delas faria
+     * um pagamento legítimo ser rejeitado.
+     *
+     * O recálculo abaixo permanece apenas como fallback para pedidos cobrados
+     * antes da gravação do meta, onde o valor não foi persistido.
+     *
+     * @param WC_Order $order O pedido do WooCommerce
+     * @return int Valor em centavos, como a Rede devolve em authorization.amount
+     */
+    private function get_charge_time_amount($order)
+    {
+        $persisted = $order->get_meta('_wc_rede_charge_amount');
+        if ($persisted !== '' && $persisted !== null && $persisted !== false) {
+            return (int) $persisted;
+        }
+
+        $gateway_mapping = $this->get_gateway_mapping();
+        $payment_method = $order->get_payment_method();
+        $gateway_id = $gateway_mapping[$payment_method]['gateway_id'] ?? self::DEFAULT_GATEWAY;
+
+        $decimals = get_option('woocommerce_price_num_decimals', 2);
+        $convert_to_brl_enabled = LknIntegrationRedeForWoocommerceHelper::is_convert_to_brl_enabled($gateway_id);
+
+        $order_total = LknIntegrationRedeForWoocommerceHelper::convert_order_total_to_brl($order->get_total(), $order, $convert_to_brl_enabled);
+        $order_total = wc_format_decimal($order_total, $decimals);
+
+        return (int) str_replace('.', '', number_format($order_total, 2, '.', ''));
     }
 
     private function query_rede_transaction_by_reference($reference)

@@ -819,6 +819,18 @@ final class LknIntegrationRedeForWoocommerceWcRedeCredit extends LknIntegrationR
         $access_token = $this->get_oauth_token($order_id);
 
         $amount = str_replace(".", "", number_format($order_total, 2, '.', ''));
+
+        // SEGURANÇA: persiste o valor EXATO enviado à Rede. O webhook 3DS
+        // compara contra este valor, não contra um recálculo feito no retorno.
+        if ($order) {
+            $order->update_meta_data('_wc_rede_charge_amount', (int) $amount);
+            $order->update_meta_data('_wc_rede_expected_reference', (string) $reference);
+            $order->update_meta_data(
+                '_wc_rede_charge_signature',
+                LknIntegrationRedeForWoocommerceHelper::sign_charge_payload($order->get_id(), (string) $reference, (int) $amount)
+            );
+            $order->save();
+        }
         
         if ($this->environment === 'production') {
             $apiUrl = 'https://api.userede.com.br/erede/v2/transactions';
