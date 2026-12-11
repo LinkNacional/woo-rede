@@ -1253,6 +1253,26 @@ class LknIntegrationRedeForWoocommerceHelper
     }
 
     /**
+     * Preserva campos que não vieram no POST do save do gateway.
+     *
+     * @param array<int,string> $keys Campos que não podem ser zerados por omissão.
+     * @param array<string,mixed> $stored Configuração já salva.
+     * @param array<string,mixed> $settings Configuração montada a partir do POST.
+     * @param array<int,string> $postedKeys Campos que realmente vieram no POST.
+     * @return array<string,mixed>
+     */
+    final public static function mergePreservingStored(array $stored, array $settings, array $keys, array $postedKeys): array
+    {
+        foreach ($keys as $key) {
+            if (! in_array($key, $postedKeys, true) && array_key_exists($key, $stored)) {
+                $settings[$key] = $stored[$key];
+            }
+        }
+
+        return $settings;
+    }
+
+    /**
      * Retorna o modo efetivo de restrição de tipo de cartão de um gateway.
      * Recurso PRO: sem licença ativa, o gateway não restringe o tipo — aceita
      * crédito e débito (equivale a "both", independentemente do valor salvo).

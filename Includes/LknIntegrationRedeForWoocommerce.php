@@ -224,6 +224,28 @@ final class LknIntegrationRedeForWoocommerce
 
         $this->loader->add_action('admin_notices', $this->wc_rede_class, 'softDescriptorNotice');
 
+        // Credenciais do gateway: se a tabela do formulário não for submetida, o
+        // save do WooCommerce grava vazio para todo campo ausente do POST e a
+        // loja perde PV/token. Preserva o valor salvo quando o campo não veio —
+        // campo enviado vazio continua sendo limpeza intencional.
+        $lknRedePreserveGateways = array(
+            $this->wc_rede_credit_class->id,
+            $this->wc_rede_debit_class->id,
+            $this->LknIntegrationRedeForWoocommercePixRedeClass->id,
+            $this->LknIntegrationRedeForWoocommerceGooglePayClass->id,
+        );
+
+        foreach ($lknRedePreserveGateways as $lknRedePreserveGateway) {
+            $this->loader->add_filter(
+                'woocommerce_settings_api_sanitized_fields_' . $lknRedePreserveGateway,
+                function ($settings) use ($lknRedePreserveGateway) {
+                    return $this->preserveGatewayCredentialsOnSave($settings, $lknRedePreserveGateway);
+                },
+                5,
+                1
+            );
+        }
+
         // Recursos PRO dos gateways de cartão: ao salvar, força os padrões quando não há
         // licença ativa (cobre HTML manipulado e os campos "fake" replicados no FREE).
         foreach (array($this->wc_rede_credit_class->id, $this->wc_rede_debit_class->id) as $lknRedeProGateway) {
@@ -1232,6 +1254,39 @@ final class LknIntegrationRedeForWoocommerce
         );
 
         return $plugin_meta;
+    }
+
+    /**
+     * Preserva credenciais já salvas quando o campo não veio no POST.
+     *
+     * @param array  $settings Configurações sanitizadas do gateway.
+     * @param string $gatewayId ID do gateway (ex.: rede_credit).
+     * @return array
+     */
+    public function preserveGatewayCredentialsOnSave($settings, $gatewayId)
+    {
+        if (! is_array($settings) || ! is_string($gatewayId) || '' === $gatewayId) {
+            return $settings;
+        }
+
+        $stored = get_option('woocommerce_' . $gatewayId . '_settings', array());
+
+        if (! is_array($stored) || empty($stored)) {
+            return $settings;
+        }
+
+        $keys = array('pv', 'token', 'environment', 'title', 'description');
+        $prefix = 'woocommerce_' . $gatewayId . '_';
+        $postedKeys = array();
+
+        foreach ($keys as $key) {
+            // `isset` cobre string vazia: campo enviado vazio é limpeza intencional.
+            if (isset($_POST[$prefix . $key])) { // phpcs:ignore WordPress.Security.NonceVerification.Missing -- Nonce e capability são verificados pelo save do WooCommerce antes deste filtro.
+                $postedKeys[] = $key;
+            }
+        }
+
+        return LknIntegrationRedeForWoocommerceHelper::mergePreservingStored($stored, $settings, $keys, $postedKeys);
     }
 
     /**
