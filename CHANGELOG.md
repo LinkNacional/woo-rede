@@ -1,3 +1,6 @@
+# 5.6.8 - 11/12/26
+* Segurança: o webhook público de sucesso do 3D Secure passou a exigir que a transação esteja aprovada na Rede e a conferir o valor autorizado contra o valor cobrado no checkout. Antes a validação aceitava estados de autorização que não deveriam concluir o pedido como pago.
+
 # 5.6.7 - 10/12/26
 * Correção: o nome do plugin em pt_BR aparecia como "Integração da Rede para WooCommerce" em vez do nome oficial "Rede Itaú Checkout para WooCommerce — Pagamento PIX, Cartão de Crédito e Débito".
 * Correção: o aviso de dependência do WooCommerce em pt_BR terminava em "…Debit Disabilitado"; agora o nome do plugin segue o oficial e o aviso fecha em "Débito desativado".

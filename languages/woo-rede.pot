@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-3.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit 5.6.7\n"
+"Project-Id-Version: Rede Itaú Checkout for WooCommerce — Payment PIX, Credit Card and Debit 5.6.8\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woo-rede\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
