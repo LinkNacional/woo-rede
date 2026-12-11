@@ -202,6 +202,27 @@ check('success + Approved + amount menor => rejeitado', callValidator($order, $w
 primeGateway('Approved', 10100);
 check('success + Approved + amount maior => rejeitado', callValidator($order, $webhook, 'success'), false);
 
+echo "\n=== o valor persistido no checkout vence o recálculo ===\n";
+// Pedido cujo total atual é 100.00 (recálculo daria 10000), mas o valor
+// efetivamente enviado à Rede no checkout foi 99.00 (9900). Isso acontece
+// quando o lojista edita o pedido, muda as casas decimais ou a cotação BRL
+// muda durante o desafio 3DS. O validador tem que usar o valor cobrado.
+$orderCharged9900 = new FakeOrder('100.00', 'BRL', array('_wc_rede_charge_amount' => '9900'));
+
+primeGateway('Approved', 9900);
+check(
+    'success usa o valor persistido (9900) e aceita',
+    callValidator($orderCharged9900, $webhook, 'success'),
+    true
+);
+
+primeGateway('Approved', 10000);
+check(
+    'success rejeita o total recalculado quando o cobrado foi 9900',
+    callValidator($orderCharged9900, $webhook, 'success'),
+    false
+);
+
 echo "\n=== TID obrigatório (regressão 5.5.3) ===\n";
 primeGateway('Approved');
 $noTid = array('tid' => '', 'reference' => '460-1796666296', 'returnCode' => '00');

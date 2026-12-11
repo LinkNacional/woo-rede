@@ -282,6 +282,16 @@ final class LknIntegrationRedeForWoocommerceWcRedeDebit extends LknIntegrationRe
         $access_token = $this->get_oauth_token($order_id);
         
         $amount = str_replace(".", "", number_format($order_total, 2, '.', ''));
+
+        // SEGURANÇA: persiste o valor EXATO enviado à Rede. O webhook 3DS
+        // precisa comparar contra este valor, não contra um recálculo feito
+        // no retorno — entre o checkout e o retorno o lojista pode editar o
+        // pedido, mudar as casas decimais da loja ou a cotação BRL pode
+        // mudar, e aí um pagamento legítimo seria rejeitado.
+        if ($order) {
+            $order->update_meta_data('_wc_rede_charge_amount', (int) $amount);
+            $order->save();
+        }
         
         if ($this->environment === 'production') {
             $apiUrl = 'https://api.userede.com.br/erede/v2/transactions';

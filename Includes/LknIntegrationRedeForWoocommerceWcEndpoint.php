@@ -1197,18 +1197,28 @@ final class LknIntegrationRedeForWoocommerceWcEndpoint
     }
 
     /**
-     * Reproduz a transformação de valor usada no momento da cobrança.
+     * Retorna o valor cobrado em centavos para comparar com authorization.amount.
      *
-     * O gateway envia `(int) str_replace('.', '', number_format($order_total, 2, '.', ''))`
-     * depois de converter o total para BRL e formatar com as casas decimais da
-     * loja. O validador do webhook precisa comparar contra esse mesmo valor,
-     * senão o binding de amount rejeitaria pagamentos legítimos.
+     * A fonte de verdade é o valor persistido no charge-time
+     * (`_wc_rede_charge_amount`), gravado no instante em que o payload foi
+     * montado. Recalcular aqui seria frágil: entre o checkout e o retorno 3DS
+     * o lojista pode editar o pedido, as casas decimais da loja podem mudar e,
+     * com conversão BRL ativa, a cotação pode mudar — qualquer uma delas faria
+     * um pagamento legítimo ser rejeitado.
+     *
+     * O recálculo abaixo permanece apenas como fallback para pedidos cobrados
+     * antes da gravação do meta, onde o valor não foi persistido.
      *
      * @param WC_Order $order O pedido do WooCommerce
      * @return int Valor em centavos, como a Rede devolve em authorization.amount
      */
     private function get_charge_time_amount($order)
     {
+        $persisted = $order->get_meta('_wc_rede_charge_amount');
+        if ($persisted !== '' && $persisted !== null && $persisted !== false) {
+            return (int) $persisted;
+        }
+
         $gateway_mapping = $this->get_gateway_mapping();
         $payment_method = $order->get_payment_method();
         $gateway_id = $gateway_mapping[$payment_method]['gateway_id'] ?? self::DEFAULT_GATEWAY;
