@@ -290,6 +290,11 @@ final class LknIntegrationRedeForWoocommerceWcRedeDebit extends LknIntegrationRe
         // mudar, e aí um pagamento legítimo seria rejeitado.
         if ($order) {
             $order->update_meta_data('_wc_rede_charge_amount', (int) $amount);
+            $order->update_meta_data('_wc_rede_expected_reference', (string) $reference);
+            $order->update_meta_data(
+                '_wc_rede_charge_signature',
+                LknIntegrationRedeForWoocommerceHelper::sign_charge_payload($order->get_id(), (string) $reference, (int) $amount)
+            );
             $order->save();
         }
         

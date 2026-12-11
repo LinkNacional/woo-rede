@@ -354,6 +354,16 @@ msgstr "5.6.8 - 11/12/2026"
 msgid "Security: the public 3D Secure success webhook now requires the transaction to be approved at Rede and compares the authorized amount with the amount charged at checkout. The previous validation accepted authorization states that should not complete the order as paid."
 msgstr "Segurança: o webhook público de sucesso do 3D Secure passou a exigir que a transação esteja aprovada na Rede e a conferir o valor autorizado contra o valor cobrado no checkout. Antes a validação aceitava estados de autorização que não deveriam concluir o pedido como pago."
 
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Security: the reference generated at checkout is now persisted and checked with <code>hash_equals</code> on the return, and an HMAC signature binds the reference to the charged amount. Any tampering with those metadata fields invalidates the callback."
+msgstr "Segurança: a reference gerada no checkout agora é persistida e conferida com <code>hash_equals</code> no retorno, e uma assinatura HMAC amarra a reference ao valor cobrado. Qualquer adulteração desses metadados invalida o callback."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Security: the success webhook rejects an already paid order (replay) and an order whose payment method is not a card."
+msgstr "Segurança: o webhook de sucesso recusa pedido já pago (replay) e pedido cujo método de pagamento não é cartão."
+
 #. Found in changelog header.
 #, gp-priority: low
 msgid "5.6.7 - 2026-12-10"
@@ -381,8 +391,8 @@ msgstr "Correção: o readme pt_BR foi realinhado com o README.txt — saíram m
 
 #. Found in changelog list item.
 #, gp-priority: low
-msgid "Tightens the 3D Secure success webhook: it now requires an approved transaction at Rede and binds the authorized amount to the checkout value."
-msgstr "Endurece o webhook de sucesso do 3D Secure: agora exige uma transação aprovada na Rede e amarra o valor autorizado ao valor do checkout."
+msgid "Tightens the 3D Secure success webhook: it now requires an approved transaction at Rede, binds the authorized amount to the checkout value, checks the reference with <code>hash_equals</code>, signs the charged amount with an HMAC, and blocks replay."
+msgstr "Endurece o webhook de sucesso do 3D Secure: agora exige uma transação aprovada na Rede, amarra o valor autorizado ao valor do checkout, confere a reference com <code>hash_equals</code>, assina o valor cobrado com HMAC e bloqueia replay."
 
 #. Found in changelog list item.
 #, gp-priority: low

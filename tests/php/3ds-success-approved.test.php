@@ -2,19 +2,24 @@
 /**
  * Teste puro (sem WordPress) do validador do webhook 3DS de sucesso.
  *
- * Relato REDE-041 / WOOREDE-5.6.4-001: o fluxo de sucesso rejeitava apenas
- * `Declined` e nunca exigia `Approved`, então uma autorização `Pending`
- * (transação 3DS legítima do próprio atacante, ainda não aprovada) passava
- * na validação. Depois disso `process_3ds_order_status()` confiava no
- * `returnCode=00` do request e marcava o pedido como pago.
+ * Relato REDE-041 / WOOREDE-5.6.4-001: o fluxo de sucesso aceitava uma
+ * autorização `Pending` e não conferia o valor. Depois disso o pedido era
+ * marcado como pago pelo `returnCode` da requisição.
  *
- * O teste trava o comportamento do validador pelo lado observável:
- *   A. `success` + status `Pending` => rejeitado (o furo do relato);
- *   B. `success` + status `Approved` + amount correto => aceito;
- *   C. `success` + status `Declined` => rejeitado (regressão);
- *   D. `failure` + status `Approved` => rejeitado (regressão);
- *   E. `success` + `Approved` com amount diferente do cobrado => rejeitado;
- *   F. `success` sem TID => rejeitado (regressão do 5.5.3).
+ * Este teste trava o comportamento do validador (validate_webhook_security)
+ * pelo lado observável:
+ *   A. `success` + status não aprovado => rejeitado;
+ *   B. `success` + `Approved` + amount correto => aceito;
+ *   C. `success` + `Declined` => rejeitado (regressão);
+ *   D. `failure` + `Approved` => rejeitado (regressão);
+ *   E. amount autorizado diferente do cobrado => rejeitado;
+ *   F. o valor persistido no checkout vence o recálculo;
+ *   G. TID ausente => rejeitado (regressão 5.5.3);
+ *   H. reference diferente da persistida => rejeitado (hash_equals);
+ *   I. assinatura de integridade adulterada => rejeitado;
+ *   J. pedido já pago => rejeitado (replay);
+ *   K. gateway que não é de cartão => rejeitado;
+ *   L. pedido legado (sem os metas novos) => aceito (compatibilidade).
  *
  * Rodar:
  *   php tests/php/3ds-success-approved.test.php
@@ -66,6 +71,10 @@ function sanitize_text_field($value)
 {
     return is_string($value) ? trim($value) : '';
 }
+function wp_hash($data, $scheme = 'auth')
+{
+    return hash_hmac('sha256', $data . '|' . $scheme, 'test-site-salt');
+}
 function wc_get_logger()
 {
     return new class {
@@ -95,16 +104,22 @@ class FakeOrder
     private $total;
     private $currency;
     private $meta;
+    private $payment_method;
+    private $paid;
+    private $id;
 
-    public function __construct($total = '100.00', $currency = 'BRL', array $meta = array())
+    public function __construct($total = '100.00', $currency = 'BRL', array $meta = array(), $payment_method = 'rede_debit', $paid = false, $id = 460)
     {
         $this->total = $total;
         $this->currency = $currency;
         $this->meta = $meta;
+        $this->payment_method = $payment_method;
+        $this->paid = $paid;
+        $this->id = $id;
     }
     public function get_payment_method()
     {
-        return 'rede_debit';
+        return $this->payment_method;
     }
     public function get_total()
     {
@@ -114,10 +129,27 @@ class FakeOrder
     {
         return $this->currency;
     }
+    public function get_id()
+    {
+        return $this->id;
+    }
+    public function is_paid()
+    {
+        return $this->paid;
+    }
     public function get_meta($key)
     {
         return $this->meta[$key] ?? '';
     }
+}
+
+/**
+ * Assinatura de integridade do par (reference, valor cobrado).
+ * Duplica a fórmula do contrato para o teste não depender da implementação.
+ */
+function expected_signature($order_id, $reference, $amount_cents)
+{
+    return wp_hash($order_id . '|' . $reference . '|' . (int) $amount_cents, 'lkn_rede_charge');
 }
 
 /**
@@ -145,7 +177,7 @@ function primeGateway($status, $amount = 10000, $tid = 'TID-123', $reference = '
 }
 
 /**
- * Invoca o método privado verify_transaction_with_rede_api sem construtor.
+ * Invoca validate_webhook_security (entrada real do handler) sem construtor.
  */
 function callValidator($order, array $webhook_data, $validation_type)
 {
@@ -153,10 +185,10 @@ function callValidator($order, array $webhook_data, $validation_type)
 
     $ref = new ReflectionClass($ENDPOINT);
     $obj = $ref->newInstanceWithoutConstructor();
-    $method = $ref->getMethod('verify_transaction_with_rede_api');
+    $method = $ref->getMethod('validate_webhook_security');
     $method->setAccessible(true);
 
-    return $method->invoke($obj, $order, $webhook_data['tid'] ?? '', $webhook_data, $validation_type);
+    return $method->invoke($obj, $order, $webhook_data, $validation_type);
 }
 
 $passed = 0;
@@ -178,8 +210,9 @@ function check($description, $actual, $expected)
     echo "         obtido:   " . var_export($actual, true) . "\n";
 }
 
+$REFERENCE = '460-1796666296';
 $order = new FakeOrder();
-$webhook = array('tid' => 'TID-123', 'reference' => '460-1796666296', 'returnCode' => '00');
+$webhook = array('tid' => 'TID-123', 'reference' => $REFERENCE, 'returnCode' => '00');
 
 echo "\n=== success: só Approved passa ===\n";
 primeGateway('Pending');
@@ -203,30 +236,73 @@ primeGateway('Approved', 10100);
 check('success + Approved + amount maior => rejeitado', callValidator($order, $webhook, 'success'), false);
 
 echo "\n=== o valor persistido no checkout vence o recálculo ===\n";
-// Pedido cujo total atual é 100.00 (recálculo daria 10000), mas o valor
-// efetivamente enviado à Rede no checkout foi 99.00 (9900). Isso acontece
-// quando o lojista edita o pedido, muda as casas decimais ou a cotação BRL
-// muda durante o desafio 3DS. O validador tem que usar o valor cobrado.
+// Total atual 100.00 (recálculo daria 10000), mas o cobrado foi 99.00.
 $orderCharged9900 = new FakeOrder('100.00', 'BRL', array('_wc_rede_charge_amount' => '9900'));
 
 primeGateway('Approved', 9900);
-check(
-    'success usa o valor persistido (9900) e aceita',
-    callValidator($orderCharged9900, $webhook, 'success'),
-    true
-);
+check('success usa o valor persistido (9900) e aceita', callValidator($orderCharged9900, $webhook, 'success'), true);
 
 primeGateway('Approved', 10000);
-check(
-    'success rejeita o total recalculado quando o cobrado foi 9900',
-    callValidator($orderCharged9900, $webhook, 'success'),
-    false
-);
+check('success rejeita o total recalculado quando o cobrado foi 9900', callValidator($orderCharged9900, $webhook, 'success'), false);
 
 echo "\n=== TID obrigatório (regressão 5.5.3) ===\n";
 primeGateway('Approved');
-$noTid = array('tid' => '', 'reference' => '460-1796666296', 'returnCode' => '00');
+$noTid = array('tid' => '', 'reference' => $REFERENCE, 'returnCode' => '00');
 check('success sem TID => rejeitado', callValidator($order, $noTid, 'success'), false);
+
+echo "\n=== reference persistida no checkout (hash_equals) ===\n";
+$boundMeta = array(
+    '_wc_rede_charge_amount' => '10000',
+    '_wc_rede_expected_reference' => $REFERENCE,
+    '_wc_rede_charge_signature' => expected_signature(460, $REFERENCE, 10000),
+);
+$orderBound = new FakeOrder('100.00', 'BRL', $boundMeta);
+
+primeGateway('Approved', 10000);
+check('reference igual à persistida => aceito', callValidator($orderBound, $webhook, 'success'), true);
+
+$forgedReference = '460-1796666999';
+primeGateway('Approved', 10000, 'TID-123', $forgedReference);
+$webhookForgedRef = array('tid' => 'TID-123', 'reference' => $forgedReference, 'returnCode' => '00');
+check(
+    'reference diferente da persistida => rejeitado',
+    callValidator($orderBound, $webhookForgedRef, 'success'),
+    false
+);
+
+echo "\n=== assinatura de integridade ===\n";
+// Atacante troca o valor persistido depois do charge. A assinatura foi gerada
+// sobre 9900; agora o meta diz 10000 e a API devolve 10000. Sem assinatura,
+// o binding de amount passaria.
+$tamperedMeta = array(
+    '_wc_rede_charge_amount' => '10000',
+    '_wc_rede_expected_reference' => $REFERENCE,
+    '_wc_rede_charge_signature' => expected_signature(460, $REFERENCE, 9900),
+);
+$orderTampered = new FakeOrder('100.00', 'BRL', $tamperedMeta);
+
+primeGateway('Approved', 10000);
+check(
+    'assinatura adulterada => rejeitado',
+    callValidator($orderTampered, $webhook, 'success'),
+    false
+);
+
+echo "\n=== replay e gateway ===\n";
+primeGateway('Approved', 10000);
+$orderPaid = new FakeOrder('100.00', 'BRL', array('_wc_rede_transaction_status' => 'completed'), 'rede_debit', true);
+check('pedido já pago => rejeitado (replay)', callValidator($orderPaid, $webhook, 'success'), false);
+
+primeGateway('Approved', 10000);
+$orderPix = new FakeOrder('100.00', 'BRL', array(), 'integration_rede_pix');
+check('gateway PIX no /s => rejeitado', callValidator($orderPix, $webhook, 'success'), false);
+
+echo "\n=== compatibilidade com pedido legado ===\n";
+// Pedido cobrado antes dos metas novos existirem: sem reference persistida e
+// sem assinatura. O comportamento anterior tem que continuar valendo.
+$orderLegacy = new FakeOrder('100.00', 'BRL', array());
+primeGateway('Approved', 10000);
+check('pedido legado (sem metas novos) => aceito', callValidator($orderLegacy, $webhook, 'success'), true);
 
 echo "\n----------------------------------------\n";
 echo "Passou: $passed  |  Falhou: $failed\n";

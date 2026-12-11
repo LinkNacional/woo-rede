@@ -649,6 +649,11 @@ final class LknIntegrationRedeForWoocommerceGooglePay extends LknIntegrationRede
         // SEGURANÇA: persiste o valor EXATO enviado à Rede, para o webhook 3DS
         // comparar contra o cobrado em vez de recalcular no retorno.
         $order->update_meta_data('_wc_rede_charge_amount', $totalCents);
+        $order->update_meta_data('_wc_rede_expected_reference', (string) $order->get_order_number());
+        $order->update_meta_data(
+            '_wc_rede_charge_signature',
+            LknIntegrationRedeForWoocommerceHelper::sign_charge_payload($order->get_id(), (string) $order->get_order_number(), $totalCents)
+        );
         $auto_capture = $this->get_option('auto_capture', 'yes') === 'yes';
 
         // 3. Reconstrói o token a partir dos campos separados (agora sempre strings simples)

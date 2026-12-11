@@ -121,6 +121,29 @@ class LknIntegrationRedeForWoocommerceHelper
         }
     }
 
+    /**
+     * Assinatura de integridade do par (reference, valor cobrado).
+     *
+     * O webhook 3DS confia em dois metas gravados no charge-time
+     * (`_wc_rede_expected_reference` e `_wc_rede_charge_amount`). Sem
+     * assinatura, qualquer plugin com `manage_woocommerce` poderia reescrever
+     * esses metas e o binding de valor viraria teatro. A assinatura amarra os
+     * dois valores ao order_id e usa o salt do site, que não é acessível pela
+     * aplicação.
+     *
+     * @param int    $order_id       ID do pedido
+     * @param string $reference      Reference gerada no checkout
+     * @param int    $amount_cents   Valor cobrado em centavos
+     * @return string Assinatura HMAC
+     */
+    final public static function sign_charge_payload($order_id, $reference, $amount_cents)
+    {
+        return wp_hash(
+            (int) $order_id . '|' . (string) $reference . '|' . (int) $amount_cents,
+            'lkn_rede_charge'
+        );
+    }
+
     final public static function getTransactionBrandDetails($tid, $instance)
     {
         // Usar OAuth2 para API v2

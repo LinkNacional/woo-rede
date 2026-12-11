@@ -129,6 +129,8 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 
 ### 5.6.8 - 2026-12-11
 * Security: the public 3D Secure success webhook now requires the transaction to be approved at Rede and compares the authorized amount with the amount charged at checkout. The previous validation accepted authorization states that should not complete the order as paid.
+* Security: the reference generated at checkout is now persisted and checked with `hash_equals` on the return, and an HMAC signature binds the reference to the charged amount. Any tampering with those metadata fields invalidates the callback.
+* Security: the success webhook rejects an already paid order (replay) and an order whose payment method is not a card.
 
 ### 5.6.7 - 2026-12-10
 * Fix: the pt_BR plugin name showed "Integração da Rede para WooCommerce" instead of the official name "Rede Itaú Checkout para WooCommerce — Pagamento PIX, Cartão de Crédito e Débito".
@@ -383,7 +385,7 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 == Upgrade Notice ==
 
 ### 5.6.8 - 2026-12-11
-* Tightens the 3D Secure success webhook: it now requires an approved transaction at Rede and binds the authorized amount to the checkout value.
+* Tightens the 3D Secure success webhook: it now requires an approved transaction at Rede, binds the authorized amount to the checkout value, checks the reference with `hash_equals`, signs the charged amount with an HMAC, and blocks replay.
 
 ### 5.6.7 - 2026-12-10
 * Fixes the pt_BR plugin name, the dependency and PRO update notices, and realigns the pt_BR readme with the current README.txt (missing 5.6.x changelog entries and two CTAs with an extra escape).

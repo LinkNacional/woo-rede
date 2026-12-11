@@ -1,5 +1,7 @@
 # 5.6.8 - 11/12/26
 * Segurança: o webhook público de sucesso do 3D Secure passou a exigir que a transação esteja aprovada na Rede e a conferir o valor autorizado contra o valor cobrado no checkout. Antes a validação aceitava estados de autorização que não deveriam concluir o pedido como pago.
+* Segurança: a reference gerada no checkout agora é persistida e conferida com `hash_equals` no retorno, e uma assinatura HMAC amarra a reference ao valor cobrado. Qualquer adulteração desses metadados invalida o callback.
+* Segurança: o webhook de sucesso recusa pedido já pago (replay) e pedido cujo método de pagamento não é cartão.
 
 # 5.6.7 - 10/12/26
 * Correção: o nome do plugin em pt_BR aparecia como "Integração da Rede para WooCommerce" em vez do nome oficial "Rede Itaú Checkout para WooCommerce — Pagamento PIX, Cartão de Crédito e Débito".

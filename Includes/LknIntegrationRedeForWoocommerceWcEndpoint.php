@@ -1075,6 +1075,51 @@ final class LknIntegrationRedeForWoocommerceWcEndpoint
                 return false;
             }
 
+            // SEGURANÇA: esta rota é exclusiva do 3D Secure de cartão. Sem esta
+            // guarda, um pedido de PIX poderia ser levado ao fluxo de cartão.
+            if (!$this->is_card_gateway($order->get_payment_method())) {
+                return false;
+            }
+
+            // SEGURANÇA: replay. Pedido já pago ou já marcado como concluído
+            // não pode ser concluído de novo pelo mesmo callback.
+            if (
+                $validation_type === 'success' &&
+                ($order->is_paid() || $order->get_meta('_wc_rede_transaction_status') === 'completed')
+            ) {
+                return false;
+            }
+
+            // SEGURANÇA: a reference recebida tem que ser a mesma gerada no
+            // checkout. Persistida em `_wc_rede_expected_reference` no instante
+            // da cobrança. `hash_equals` evita comparação sensível a tempo.
+            $expected_reference = $order->get_meta('_wc_rede_expected_reference');
+            if (!empty($expected_reference)) {
+                $received_reference = sanitize_text_field($webhook_data['reference'] ?? '');
+                if (!hash_equals((string) $expected_reference, $received_reference)) {
+                    return false;
+                }
+            }
+
+            // SEGURANÇA: integridade dos metas gravados no charge-time. A
+            // assinatura amarra (order_id, reference, valor cobrado) ao salt do
+            // site. Sem ela, qualquer código com `manage_woocommerce` poderia
+            // reescrever `_wc_rede_charge_amount` e o binding de valor não
+            // valeria nada.
+            $stored_signature = $order->get_meta('_wc_rede_charge_signature');
+            if (!empty($stored_signature)) {
+                $signed_reference = (string) $order->get_meta('_wc_rede_expected_reference');
+                $signed_amount = (int) $order->get_meta('_wc_rede_charge_amount');
+                $computed_signature = LknIntegrationRedeForWoocommerceHelper::sign_charge_payload(
+                    $order->get_id(),
+                    $signed_reference,
+                    $signed_amount
+                );
+                if (!hash_equals((string) $stored_signature, $computed_signature)) {
+                    return false;
+                }
+            }
+
             return $this->verify_transaction_with_rede_api($order, $tid, $webhook_data, $validation_type);
             
         } catch (Exception $e) {
