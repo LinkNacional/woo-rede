@@ -1097,6 +1097,16 @@ final class LknIntegrationRedeForWoocommerceWcEndpoint
                 return false;
             }
 
+            // SEGURANÇA: os callbacks 3DS só podem agir em pedido ainda em
+            // pagamento pendente ou que falhou. Sem isso, o callback de falha
+            // devolvia um pedido estornado/cancelado/concluído para pending, e
+            // um pedido estornado pago fora do callback 3DS (`is_paid()` é
+            // false em refunded) era aceito de novo pelo callback de sucesso.
+            $current_status = $order->get_status();
+            if (!in_array($current_status, array('pending', 'failed'), true)) {
+                return false;
+            }
+
             // SEGURANÇA: replay. Pedido já pago ou já marcado como concluído
             // não pode ser concluído de novo pelo mesmo callback.
             if (

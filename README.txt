@@ -5,7 +5,7 @@ Donate link: https://www.linknacional.com/wordpress/plugins/
 Tags: rede, pix, cartao credito, itau, pagamento  
 Requires at least: 6.0
 Tested up to: 7.1  
-Stable tag: 5.6.9
+Stable tag: 5.6.10
 Requires PHP: 8.2
 License: GPL-3.0+  
 License URI: http://www.gnu.org/licenses/gpl-3.0.txt
@@ -126,6 +126,9 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 ---
 
 == Changelog ==
+
+### 5.6.10 - 2026-12-15
+* Security: the 3D Secure success and failure callbacks now only act on orders whose status is pending or failed. Previously the failure callback moved a refunded, cancelled or completed order back to pending, and a refunded order paid outside the 3DS callback was accepted again by the success callback.
 
 ### 5.6.9 - 2026-12-15
 * Security: the PIX webhook (PRO listener and legacy listener) now validates the transaction directly at the Rede API (TID and `Approved` status) before marking the order as paid. Previously the listener trusted only the payload.
@@ -388,6 +391,9 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 ---
 
 == Upgrade Notice ==
+
+### 5.6.10 - 2026-12-15
+* Restricts the 3D Secure success and failure callbacks to orders that are still pending or failed, blocking state regressions (such as a refunded order moving back to pending) and replay on refunded orders.
 
 ### 5.6.9 - 2026-12-15
 * Hardens the PIX webhook: validates the transaction at Rede before marking the order as paid, acknowledges unknown TIDs with 200 instead of 404 (stops the retry storm), limits the lookup to 1 order and sanitizes the TID.
