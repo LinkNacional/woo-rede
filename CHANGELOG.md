@@ -1,3 +1,6 @@
+# 5.6.11 - 15/12/26
+* Segurança: os callbacks 3DS de sucesso e falha agora só atuam em pedido com status pending ou failed. Antes o callback de falha devolvia pedido estornado, cancelado ou concluído para pending, e um pedido estornado pago fora do callback 3DS era aceito de novo pelo callback de sucesso.
+
 # 5.6.9 - 15/12/26
 * Segurança: o webhook PIX (listener PRO e legacy) passou a validar a transação server-to-server na API da Rede (TID existente e status `Approved`) antes de marcar o pedido como pago; antes confiava só no payload.
 * Correção: o webhook PIX respondia 404 vazio para TID desconhecido; a Rede tratava como falha e reenviava a cada ~2 minutos por até 14 dias, gerando um storm de requisições. Agora responde 200 e guarda cache negativo de 6h por TID desconhecido.
