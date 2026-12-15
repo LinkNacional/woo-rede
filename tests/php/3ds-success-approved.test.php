@@ -107,8 +107,9 @@ class FakeOrder
     private $payment_method;
     private $paid;
     private $id;
+    private $status;
 
-    public function __construct($total = '100.00', $currency = 'BRL', array $meta = array(), $payment_method = 'rede_debit', $paid = false, $id = 460)
+    public function __construct($total = '100.00', $currency = 'BRL', array $meta = array(), $payment_method = 'rede_debit', $paid = false, $id = 460, $status = 'pending')
     {
         $this->total = $total;
         $this->currency = $currency;
@@ -116,6 +117,7 @@ class FakeOrder
         $this->payment_method = $payment_method;
         $this->paid = $paid;
         $this->id = $id;
+        $this->status = $status;
     }
     public function get_payment_method()
     {
@@ -136,6 +138,10 @@ class FakeOrder
     public function is_paid()
     {
         return $this->paid;
+    }
+    public function get_status()
+    {
+        return $this->status;
     }
     public function get_meta($key)
     {
@@ -296,6 +302,36 @@ check('pedido já pago => rejeitado (replay)', callValidator($orderPaid, $webhoo
 primeGateway('Approved', 10000);
 $orderPix = new FakeOrder('100.00', 'BRL', array(), 'integration_rede_pix');
 check('gateway PIX no /s => rejeitado', callValidator($orderPix, $webhook, 'success'), false);
+
+echo "\n=== status do pedido: só pending ou failed ===\n";
+primeGateway('Approved', 10000);
+$orderRefunded = new FakeOrder('100.00', 'BRL', array('_wc_rede_charge_amount' => '10000'), 'rede_debit', false, 461, 'refunded');
+check('success + pedido estornado => rejeitado', callValidator($orderRefunded, $webhook, 'success'), false);
+
+primeGateway('Pending', 10000);
+check('failure + pedido estornado => rejeitado', callValidator($orderRefunded, $webhook, 'failure'), false);
+
+primeGateway('Approved', 10000);
+$orderCancelled = new FakeOrder('100.00', 'BRL', array('_wc_rede_charge_amount' => '10000'), 'rede_debit', false, 462, 'cancelled');
+check('success + pedido cancelado => rejeitado', callValidator($orderCancelled, $webhook, 'success'), false);
+
+primeGateway('Pending', 10000);
+check('failure + pedido cancelado => rejeitado', callValidator($orderCancelled, $webhook, 'failure'), false);
+
+primeGateway('Approved', 10000);
+$orderCompleted = new FakeOrder('100.00', 'BRL', array('_wc_rede_charge_amount' => '10000'), 'rede_debit', false, 463, 'completed');
+check('success + pedido completed sem meta => rejeitado', callValidator($orderCompleted, $webhook, 'success'), false);
+
+primeGateway('Pending', 10000);
+check('failure + pedido completed => rejeitado', callValidator($orderCompleted, $webhook, 'failure'), false);
+
+primeGateway('Approved', 10000);
+$orderFailed = new FakeOrder('100.00', 'BRL', array(), 'rede_debit', false, 464, 'failed');
+check('success + pedido failed => aceito', callValidator($orderFailed, $webhook, 'success'), true);
+
+primeGateway('Pending', 10000);
+$orderFailedF = new FakeOrder('100.00', 'BRL', array(), 'rede_debit', false, 464, 'failed');
+check('failure + pedido failed => aceito', callValidator($orderFailedF, $webhook, 'failure'), true);
 
 echo "\n=== compatibilidade com pedido legado ===\n";
 // Pedido cobrado antes dos metas novos existirem: sem reference persistida e
