@@ -346,8 +346,8 @@ msgstr "Correção: um token OAuth expirado no cache não é mais reutilizado qu
 
 #. Found in changelog header.
 #, gp-priority: low
-msgid "5.6.11 - 2026-12-15"
-msgstr "5.6.11 - 15/12/2026"
+msgid "5.6.10 - 2026-12-15"
+msgstr "5.6.10 - 15/12/2026"
 
 #. Found in changelog list item.
 #, gp-priority: low

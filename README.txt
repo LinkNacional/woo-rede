@@ -5,7 +5,7 @@ Donate link: https://www.linknacional.com/wordpress/plugins/
 Tags: rede, pix, cartao credito, itau, pagamento  
 Requires at least: 6.0
 Tested up to: 7.1  
-Stable tag: 5.6.11
+Stable tag: 5.6.10
 Requires PHP: 8.2
 License: GPL-3.0+  
 License URI: http://www.gnu.org/licenses/gpl-3.0.txt
@@ -127,7 +127,7 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 
 == Changelog ==
 
-### 5.6.11 - 2026-12-15
+### 5.6.10 - 2026-12-15
 * Security: the 3D Secure success and failure callbacks now only act on orders whose status is pending or failed. Previously the failure callback moved a refunded, cancelled or completed order back to pending, and a refunded order paid outside the 3DS callback was accepted again by the success callback.
 
 ### 5.6.9 - 2026-12-15
@@ -392,7 +392,7 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 
 == Upgrade Notice ==
 
-### 5.6.11 - 2026-12-15
+### 5.6.10 - 2026-12-15
 * Restricts the 3D Secure success and failure callbacks to orders that are still pending or failed, blocking state regressions (such as a refunded order moving back to pending) and replay on refunded orders.
 
 ### 5.6.9 - 2026-12-15
