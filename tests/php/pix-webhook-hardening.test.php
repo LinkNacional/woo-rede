@@ -21,6 +21,7 @@ if (! defined('ABSPATH')) {
 
 $GLOBALS['OPTS'] = array();
 $GLOBALS['TRANSIENTS'] = array();
+$GLOBALS['TRANSIENT_TTL'] = array();
 $GLOBALS['QUERIES'] = array();
 $GLOBALS['API_CODE'] = 200;
 $GLOBALS['API_BODY'] = '';
@@ -55,6 +56,7 @@ function get_transient($key)
 function set_transient($key, $value, $expiration = 0)
 {
     $GLOBALS['TRANSIENTS'][$key] = $value;
+    $GLOBALS['TRANSIENT_TTL'][$key] = $expiration;
     return true;
 }
 function delete_transient($key)
@@ -194,6 +196,7 @@ function check(string $label, $actual, $expected): void
 function resetPix(): void
 {
     $GLOBALS['TRANSIENTS'] = array();
+    $GLOBALS['TRANSIENT_TTL'] = array();
     $GLOBALS['QUERIES'] = array();
     $GLOBALS['API_CODE'] = 200;
     $GLOBALS['API_BODY'] = '';
@@ -279,6 +282,137 @@ resetPix();
 $req = new FakePixRequest(array('events' => array('PV.UPDATE_TRANSACTION_PIX')));
 $res = $GLOBALS['ENDPOINT']->redePixListenerPro($req);
 check('sem TID responde 400', $res->get_status(), 400);
+
+
+echo "\n=== H. pedido já pago (replay) não altera nada e não consulta API ===\n";
+resetPix();
+$orderPaid = new FakePixOrder(904, 'processing', 'rede_pix');
+$GLOBALS['ORDER_BY_TID']['TID-REPLAY-1'] = $orderPaid;
+$res = $GLOBALS['ENDPOINT']->redePixListenerPro(new FakePixRequest(array(
+    'data' => array('id' => 'TID-REPLAY-1'),
+    'events' => array('PV.UPDATE_TRANSACTION_PIX'),
+)));
+check('replay responde 200', $res->get_status(), 200);
+check('pedido já pago segue processing', $orderPaid->get_status(), 'processing');
+check('replay não consulta API', $GLOBALS['API_CALLS'], 0);
+check('replay não grava nota', count($orderPaid->notes), 0);
+
+echo "\n=== I. evento inválido não altera pedido nem consulta API ===\n";
+resetPix();
+$orderEvent = new FakePixOrder(905, 'pending', 'rede_pix');
+$GLOBALS['ORDER_BY_TID']['TID-EVENT-1'] = $orderEvent;
+$res = $GLOBALS['ENDPOINT']->redePixListenerPro(new FakePixRequest(array(
+    'data' => array('id' => 'TID-EVENT-1'),
+    'events' => array('PV.CANCEL_TRANSACTION_PIX'),
+)));
+check('evento inválido responde 200', $res->get_status(), 200);
+check('evento inválido mantém pending', $orderEvent->get_status(), 'pending');
+check('evento inválido não consulta API', $GLOBALS['API_CALLS'], 0);
+
+echo "\n=== J. falha da API e TID divergente rejeitam o webhook ===\n";
+resetPix();
+$orderApiError = new FakePixOrder(906, 'pending', 'rede_pix');
+$GLOBALS['ORDER_BY_TID']['TID-APIERR-1'] = $orderApiError;
+$GLOBALS['API_CODE'] = 500;
+$GLOBALS['API_BODY'] = 'erro';
+$res = $GLOBALS['ENDPOINT']->redePixListenerPro(new FakePixRequest(array(
+    'data' => array('id' => 'TID-APIERR-1'),
+    'events' => array('PV.UPDATE_TRANSACTION_PIX'),
+)));
+check('API 500 responde 403', $res->get_status(), 403);
+check('API 500 mantém pending', $orderApiError->get_status(), 'pending');
+
+resetPix();
+$orderMismatch = new FakePixOrder(907, 'pending', 'rede_pix');
+$GLOBALS['ORDER_BY_TID']['TID-MISMATCH-1'] = $orderMismatch;
+$GLOBALS['API_BODY'] = json_encode(array('authorization' => array('tid' => 'OUTRO-TID', 'status' => 'Approved')));
+$res = $GLOBALS['ENDPOINT']->redePixListenerPro(new FakePixRequest(array(
+    'data' => array('id' => 'TID-MISMATCH-1'),
+    'events' => array('PV.UPDATE_TRANSACTION_PIX'),
+)));
+check('TID divergente na API responde 403', $res->get_status(), 403);
+check('TID divergente mantém pending', $orderMismatch->get_status(), 'pending');
+
+echo "\n=== K. cache negativo tem TTL de 6h e é por TID ===\n";
+resetPix();
+$GLOBALS['ENDPOINT']->redePixListenerPro(new FakePixRequest(array(
+    'data' => array('id' => 'TID-CACHE-1'),
+    'events' => array('PV.UPDATE_TRANSACTION_PIX'),
+)));
+$cacheKey = 'lkn_rede_pix_pro_unknown_tid_' . md5('TID-CACHE-1');
+check('transient do TID desconhecido criado', isset($GLOBALS['TRANSIENTS'][$cacheKey]), true);
+check('TTL do cache negativo é 21600s (6h)', $GLOBALS['TRANSIENT_TTL'][$cacheKey], 21600);
+$GLOBALS['QUERIES'] = array();
+$GLOBALS['ENDPOINT']->redePixListenerPro(new FakePixRequest(array(
+    'data' => array('id' => 'TID-CACHE-2'),
+    'events' => array('PV.UPDATE_TRANSACTION_PIX'),
+)));
+check('outro TID desconhecido não usa o cache anterior', count($GLOBALS['QUERIES']), 2);
+
+echo "\n=== L. TID é sanitizado antes da busca ===\n";
+resetPix();
+$GLOBALS['ENDPOINT']->redePixListenerPro(new FakePixRequest(array(
+    'data' => array('id' => '  TID-SANITIZE-1  '),
+    'events' => array('PV.UPDATE_TRANSACTION_PIX'),
+)));
+check('PRO busca com TID sanitizado', $GLOBALS['QUERIES'][0]['meta_value'], 'TID-SANITIZE-1');
+check('FREE busca com TID sanitizado', $GLOBALS['QUERIES'][1]['meta_value'], 'TID-SANITIZE-1');
+
+resetPix();
+$GLOBALS['ENDPOINT']->redePixListenerLegacy(new FakePixRequest(array(
+    'data' => array('id' => '  TID-LEGACY-SAN  '),
+    'events' => array('PV.UPDATE_TRANSACTION_PIX'),
+)));
+check('legacy busca com TID sanitizado', $GLOBALS['QUERIES'][0]['meta_value'], 'TID-LEGACY-SAN');
+
+echo "\n=== M. gateway de outro método não é marcado pago ===\n";
+resetPix();
+$orderOther = new FakePixOrder(908, 'pending', 'bacs');
+$GLOBALS['ORDER_BY_TID']['TID-OTHER-1'] = $orderOther;
+$GLOBALS['API_BODY'] = json_encode(array('authorization' => array('tid' => 'TID-OTHER-1', 'status' => 'Approved')));
+$res = $GLOBALS['ENDPOINT']->redePixListenerPro(new FakePixRequest(array(
+    'data' => array('id' => 'TID-OTHER-1'),
+    'events' => array('PV.UPDATE_TRANSACTION_PIX'),
+)));
+check('gateway bacs responde 200', $res->get_status(), 200);
+check('gateway bacs segue pending', $orderOther->get_status(), 'pending');
+check('gateway bacs não consulta API', $GLOBALS['API_CALLS'], 0);
+
+echo "\n=== N. legacy valida transação na API e rejeita Pending ===\n";
+resetPix();
+$legacyPending = new FakePixOrder(909, 'pending', 'integration_rede_pix');
+$GLOBALS['ORDER_BY_TID']['TID-LEG-PEND-1'] = $legacyPending;
+$GLOBALS['API_BODY'] = json_encode(array('authorization' => array('tid' => 'TID-LEG-PEND-1', 'status' => 'Pending')));
+$res = $GLOBALS['ENDPOINT']->redePixListenerLegacy(new FakePixRequest(array(
+    'data' => array('id' => 'TID-LEG-PEND-1'),
+    'events' => array('PV.UPDATE_TRANSACTION_PIX'),
+)));
+check('legacy transação Pending responde 403', $res->get_status(), 403);
+check('legacy pedido segue pending', $legacyPending->get_status(), 'pending');
+
+resetPix();
+$legacyOk = new FakePixOrder(910, 'pending', 'integration_rede_pix');
+$GLOBALS['ORDER_BY_TID']['TID-LEG-OK-1'] = $legacyOk;
+$GLOBALS['API_BODY'] = json_encode(array('authorization' => array('tid' => 'TID-LEG-OK-1', 'status' => 'Approved')));
+$res = $GLOBALS['ENDPOINT']->redePixListenerLegacy(new FakePixRequest(array(
+    'data' => array('id' => 'TID-LEG-OK-1'),
+    'events' => array('PV.UPDATE_TRANSACTION_PIX'),
+)));
+check('legacy transação Approved responde 200', $res->get_status(), 200);
+check('legacy pedido vira processing', $legacyOk->get_status(), 'processing');
+
+echo "\n=== O. pedido do gateway FREE (integration_rede_pix) pelo listener PRO valida ===\n";
+resetPix();
+$freePending = new FakePixOrder(911, 'pending', 'integration_rede_pix');
+$GLOBALS['ORDER_BY_TID']['TID-FREE-PRO-1'] = $freePending;
+$GLOBALS['API_BODY'] = json_encode(array('authorization' => array('tid' => 'TID-FREE-PRO-1', 'status' => 'Pending')));
+$res = $GLOBALS['ENDPOINT']->redePixListenerPro(new FakePixRequest(array(
+    'data' => array('id' => 'TID-FREE-PRO-1'),
+    'events' => array('PV.UPDATE_TRANSACTION_PIX'),
+)));
+check('integration_rede_pix Pending pelo listener PRO responde 403', $res->get_status(), 403);
+check('integration_rede_pix segue pending', $freePending->get_status(), 'pending');
+check('nota de rejeição registrada', count($freePending->notes), 1);
 
 echo "\n----------------------------------------\n";
 echo "Passou: {$passed}  |  Falhou: {$failed}\n";
