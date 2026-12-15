@@ -346,6 +346,31 @@ msgstr "Correção: um token OAuth expirado no cache não é mais reutilizado qu
 
 #. Found in changelog header.
 #, gp-priority: low
+msgid "5.6.9 - 2026-12-15"
+msgstr "5.6.9 - 15/12/2026"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Security: the PIX webhook (PRO listener and legacy listener) now validates the transaction directly at the Rede API (TID and <code>Approved</code> status) before marking the order as paid. Previously the listener trusted only the payload."
+msgstr "Segurança: o webhook PIX (listener PRO e legacy) passou a validar a transação server-to-server na API da Rede (TID existente e status <code>Approved</code>) antes de marcar o pedido como pago; antes confiava só no payload."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: the PIX webhook responded with an empty 404 for an unknown TID; Rede treated it as a failure and retried every ~2 minutes for up to 14 days, causing a request storm. It now acknowledges with 200 and keeps a 6-hour negative cache per unknown TID."
+msgstr "Correção: o webhook PIX respondia 404 vazio para TID desconhecido; a Rede tratava como falha e reenviava a cada ~2 minutos por até 14 dias, gerando um storm de requisições. Agora responde 200 e guarda cache negativo de 6h por TID desconhecido."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: the order lookup in the webhook used <code>limit =&gt; -1</code>; it now uses <code>limit =&gt; 1</code>, and the TID from the payload is sanitized."
+msgstr "Correção: a busca de pedido no webhook usava <code>limit =&gt; -1</code>; passou a usar <code>limit =&gt; 1</code>, e o TID do payload agora é sanitizado."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Hardens the PIX webhook: validates the transaction at Rede before marking the order as paid, acknowledges unknown TIDs with 200 instead of 404 (stops the retry storm), limits the lookup to 1 order and sanitizes the TID."
+msgstr "Endurece o webhook PIX: valida a transação na Rede antes de marcar o pedido como pago, reconhece TID desconhecido com 200 em vez de 404 (corta o loop de retry), limita a busca a 1 pedido e sanitiza o TID."
+
+#. Found in changelog header.
+#, gp-priority: low
 msgid "5.6.8 - 2026-12-11"
 msgstr "5.6.8 - 11/12/2026"
 

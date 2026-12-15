@@ -5,7 +5,7 @@ Donate link: https://www.linknacional.com/wordpress/plugins/
 Tags: rede, pix, cartao credito, itau, pagamento  
 Requires at least: 6.0
 Tested up to: 7.1  
-Stable tag: 5.6.8
+Stable tag: 5.6.9
 Requires PHP: 8.2
 License: GPL-3.0+  
 License URI: http://www.gnu.org/licenses/gpl-3.0.txt
@@ -126,6 +126,11 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 ---
 
 == Changelog ==
+
+### 5.6.9 - 2026-12-15
+* Security: the PIX webhook (PRO listener and legacy listener) now validates the transaction directly at the Rede API (TID and `Approved` status) before marking the order as paid. Previously the listener trusted only the payload.
+* Fix: the PIX webhook responded with an empty 404 for an unknown TID; Rede treated it as a failure and retried every ~2 minutes for up to 14 days, causing a request storm. It now acknowledges with 200 and keeps a 6-hour negative cache per unknown TID.
+* Fix: the order lookup in the webhook used `limit => -1`; it now uses `limit => 1`, and the TID from the payload is sanitized.
 
 ### 5.6.8 - 2026-12-11
 * Security: the public 3D Secure success webhook now requires the transaction to be approved at Rede and compares the authorized amount with the amount charged at checkout. The previous validation accepted authorization states that should not complete the order as paid.
@@ -383,6 +388,9 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 ---
 
 == Upgrade Notice ==
+
+### 5.6.9 - 2026-12-15
+* Hardens the PIX webhook: validates the transaction at Rede before marking the order as paid, acknowledges unknown TIDs with 200 instead of 404 (stops the retry storm), limits the lookup to 1 order and sanitizes the TID.
 
 ### 5.6.8 - 2026-12-11
 * Tightens the 3D Secure success webhook: it now requires an approved transaction at Rede, binds the authorized amount to the checkout value, checks the reference with `hash_equals`, signs the charged amount with an HMAC, and blocks replay.

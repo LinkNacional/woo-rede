@@ -1,3 +1,8 @@
+# 5.6.9 - 15/12/26
+* Segurança: o webhook PIX (listener PRO e legacy) passou a validar a transação server-to-server na API da Rede (TID existente e status `Approved`) antes de marcar o pedido como pago; antes confiava só no payload.
+* Correção: o webhook PIX respondia 404 vazio para TID desconhecido; a Rede tratava como falha e reenviava a cada ~2 minutos por até 14 dias, gerando um storm de requisições. Agora responde 200 e guarda cache negativo de 6h por TID desconhecido.
+* Correção: a busca de pedido no webhook usava `limit => -1`; passou a usar `limit => 1`, e o TID do payload agora é sanitizado.
+
 # 5.6.8 - 11/12/26
 * Segurança: o webhook público de sucesso do 3D Secure passou a exigir que a transação esteja aprovada na Rede e a conferir o valor autorizado contra o valor cobrado no checkout. Antes a validação aceitava estados de autorização que não deveriam concluir o pedido como pago.
 * Segurança: a reference gerada no checkout agora é persistida e conferida com `hash_equals` no retorno, e uma assinatura HMAC amarra a reference ao valor cobrado. Qualquer adulteração desses metadados invalida o callback.
