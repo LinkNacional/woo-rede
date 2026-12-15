@@ -274,7 +274,7 @@ final class LknIntegrationRedeForWoocommerceWcEndpoint
 
         // Argumentos para buscar pedidos com o gateway FREE
         $args = array(
-            'limit' => -1,
+            'limit' => 1,
             'status' => array_keys(wc_get_order_statuses()),
             'meta_key' => '_wc_rede_integration_pix_transaction_tid',
             'meta_value' => $tid,
@@ -327,12 +327,14 @@ final class LknIntegrationRedeForWoocommerceWcEndpoint
     private function validate_pix_transaction_with_rede_api($order, $tid)
     {
         try {
-            $pixOptions = get_option('woocommerce_' . self::GATEWAY_PIX_FREE . '_settings');
+            // Gateway do pedido (integration_rede_pix ou rede_pix)
+            $gateway_id = $order->get_payment_method();
+            $pixOptions = get_option('woocommerce_' . $gateway_id . '_settings');
             $environment = $pixOptions['environment'] ?? 'test';
 
             // Obter token OAuth2 válido
             LknIntegrationRedeForWoocommerceHelper::refresh_expired_rede_oauth_tokens(20);
-            $token_data = LknIntegrationRedeForWoocommerceHelper::get_cached_rede_oauth_token_for_gateway(self::GATEWAY_PIX_FREE, $environment);
+            $token_data = LknIntegrationRedeForWoocommerceHelper::get_cached_rede_oauth_token_for_gateway($gateway_id, $environment);
 
             if (!$token_data || empty($token_data['token'])) {
                 return false;
@@ -413,7 +415,7 @@ final class LknIntegrationRedeForWoocommerceWcEndpoint
             ));
         }
 
-        $tid = $requestParams['data']['id'] ?? null;
+        $tid = isset($requestParams['data']['id']) ? sanitize_text_field($requestParams['data']['id']) : '';
 
         // Log 1: Verificação de TID
         if ($validPROLicense && ($redePixOptions['advanced_debug'] ?? 'no') === 'yes') {
@@ -438,9 +440,15 @@ final class LknIntegrationRedeForWoocommerceWcEndpoint
             return new WP_REST_Response('', 400);
         }
 
+        // Cache negativo: TID já consultado e sem pedido não volta ao banco
+        $unknownCacheKey = 'lkn_rede_pix_pro_unknown_tid_' . md5($tid);
+        if (get_transient($unknownCacheKey)) {
+            return new WP_REST_Response('', 200);
+        }
+
         // Primeiro, buscar no gateway PRO
         $args = array(
-            'limit' => -1,
+            'limit' => 1,
             'status' => array_keys(wc_get_order_statuses()),
             'meta_key' => '_wc_rede_pix_transaction_tid',
             'meta_value' => $tid,
@@ -466,7 +474,7 @@ final class LknIntegrationRedeForWoocommerceWcEndpoint
         // Se não encontrou no PRO, buscar no gateway FREE
         if (!$order) {
             $args = array(
-                'limit' => -1,
+                'limit' => 1,
                 'status' => array_keys(wc_get_order_statuses()),
                 'meta_key' => '_wc_rede_integration_pix_transaction_tid',
                 'meta_value' => $tid,
@@ -502,7 +510,8 @@ final class LknIntegrationRedeForWoocommerceWcEndpoint
                     'timestamp' => current_time('mysql')
                 ));
             }
-            return new WP_REST_Response('', 404);
+            set_transient($unknownCacheKey, 1, 6 * 3600);
+            return new WP_REST_Response('', 200);
         }
 
         // Log 5: Validação do evento
@@ -553,6 +562,13 @@ final class LknIntegrationRedeForWoocommerceWcEndpoint
                     $paymentCompleteStatus = $redePixOptions['payment_complete_status'] ?? '';
                     if (empty($paymentCompleteStatus)) {
                         $paymentCompleteStatus = 'processing';
+                    }
+                    
+                    // SEGURANÇA: valida a transação server-to-server na API da Rede antes
+                    // de alterar o status, prevenindo webhook forgery (mesma classe do CVE-2026-0939).
+                    if (!$this->validate_pix_transaction_with_rede_api($order, $tid)) {
+                        $order->add_order_note('[' . self::GATEWAY_PIX_PRO . '] ' . __('PIX webhook rejected: Rede API validation failed', 'woo-rede'));
+                        return new WP_REST_Response('', 403);
                     }
                     
                     $order->set_date_paid(current_time('timestamp', true));
