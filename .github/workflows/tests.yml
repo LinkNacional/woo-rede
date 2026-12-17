@@ -6,6 +6,9 @@ on:
       - pre-release
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   js:
     name: JS (Node)
