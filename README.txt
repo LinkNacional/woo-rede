@@ -5,7 +5,7 @@ Donate link: https://www.linknacional.com/wordpress/plugins/
 Tags: rede, pix, cartao credito, itau, pagamento  
 Requires at least: 6.0
 Tested up to: 7.1  
-Stable tag: 5.6.10
+Stable tag: 5.6.11
 Requires PHP: 8.2
 License: GPL-3.0+  
 License URI: http://www.gnu.org/licenses/gpl-3.0.txt
@@ -126,6 +126,10 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 ---
 
 == Changelog ==
+
+### 5.6.11 - 2026-12-17
+* Fix: the 3D Secure failure callback arrives from Rede without a TID (returnCode 64, threeDSecure.returnCode 202) and was rejected by the security validation, leaving the order without the real failure reason. The failure callback without a TID is now accepted by validating the persisted reference and the charge-time signature, and the order records `_wc_rede_transaction_status = failed` with the Rede response.
+* Fix: the `return_code` field in `lkn_rede_transaction_data` repeated the same message as `return_message`; it now carries only the code.
 
 ### 5.6.10 - 2026-12-15
 * Security: the 3D Secure success and failure callbacks now only act on orders whose status is pending or failed. Previously the failure callback moved a refunded, cancelled or completed order back to pending, and a refunded order paid outside the 3DS callback was accepted again by the success callback.
@@ -391,6 +395,9 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 ---
 
 == Upgrade Notice ==
+
+### 5.6.11 - 2026-12-17
+* Fixes the 3D Secure failure callback: requests without a TID are validated by reference and signature instead of being rejected, so the order records the real failure reason.
 
 ### 5.6.10 - 2026-12-15
 * Restricts the 3D Secure success and failure callbacks to orders that are still pending or failed, blocking state regressions (such as a refunded order moving back to pending) and replay on refunded orders.
