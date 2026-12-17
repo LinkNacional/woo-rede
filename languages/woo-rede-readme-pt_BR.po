@@ -346,6 +346,26 @@ msgstr "Correção: um token OAuth expirado no cache não é mais reutilizado qu
 
 #. Found in changelog header.
 #, gp-priority: low
+msgid "5.6.11 - 2026-12-17"
+msgstr "5.6.11 - 17/12/2026"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: the 3D Secure failure callback arrives from Rede without a TID (returnCode 64, threeDSecure.returnCode 202) and was rejected by the security validation, leaving the order without the real failure reason. The failure callback without a TID is now accepted by validating the persisted reference and the charge-time signature, and the order records `_wc_rede_transaction_status = failed` with the Rede response."
+msgstr "Correção: o callback 3DS de falha chega da Rede sem TID (returnCode 64, threeDSecure.returnCode 202) e era rejeitado pela validação de segurança, deixando o pedido sem o motivo real da falha. O callback de falha sem TID agora é aceito validando a reference persistida e a assinatura do charge-time, e o pedido registra `_wc_rede_transaction_status = failed` com o retorno da Rede."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: the `return_code` field in `lkn_rede_transaction_data` repeated the same message as `return_message`; it now carries only the code."
+msgstr "Correção: o campo `return_code` do `lkn_rede_transaction_data` repetia a mesma mensagem de `return_message`; agora traz só o código."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fixes the 3D Secure failure callback: requests without a TID are validated by reference and signature instead of being rejected, so the order records the real failure reason."
+msgstr "Corrige o callback 3DS de falha: requisições sem TID são validadas por reference e assinatura em vez de rejeitadas, para o pedido registrar o motivo real da falha."
+
+#. Found in changelog header.
+#, gp-priority: low
 msgid "5.6.10 - 2026-12-15"
 msgstr "5.6.10 - 15/12/2026"
 

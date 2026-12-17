@@ -1,3 +1,7 @@
+# 5.6.11 - 17/12/26
+* Correção: o callback 3DS de falha chega da Rede sem TID (returnCode 64, threeDSecure.returnCode 202) e era rejeitado pela validação de segurança; o pedido ficava sem o motivo real da falha. Agora o callback de falha sem TID é aceito validando a reference persistida e a assinatura do charge-time, e o pedido registra `_wc_rede_transaction_status = failed` com o retorno da Rede.
+* Correção: o campo `return_code` do `lkn_rede_transaction_data` repetia a mesma mensagem de `return_message`; agora traz só o código.
+
 # 5.6.10 - 15/12/26
 * Segurança: os callbacks 3DS de sucesso e falha agora só atuam em pedido com status pending ou failed. Antes o callback de falha devolvia pedido estornado, cancelado ou concluído para pending, e um pedido estornado pago fora do callback 3DS era aceito de novo pelo callback de sucesso.
 

@@ -2163,7 +2163,9 @@ class LknIntegrationRedeForWoocommerceHelper
         $abecs_gateway_id = (is_object($gatewayInstance) && isset($gatewayInstance->id)) ? $gatewayInstance->id : '';
         $translatedReturnMessage = LknIntegrationRedeForWoocommerceAbecsCodes::resolveForGateway($abecs_gateway_id, $returnCode, $returnMessage);
         $returnCodeRaw = !empty($returnCode) ? (string) $returnCode : '';
-        $returnCodeFormatted = '' !== $returnCodeRaw ? $returnCodeRaw . ' - ' . $translatedReturnMessage : 'N/A';
+        // `return_message` já traz a mensagem traduzida; colar a mesma frase
+        // aqui duplicava o texto no bloco `response` do pedido.
+        $returnCodeFormatted = '' !== $returnCodeRaw ? $returnCodeRaw : 'N/A';
 
         // Environment baseado no gateway
         $environment = 'Sandbox';
