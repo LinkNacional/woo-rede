@@ -1084,10 +1084,13 @@ final class LknIntegrationRedeForWoocommerceWcEndpoint
 
             // SEGURANÇA: o webhook 3DS vem de fora (retorno da Rede no navegador
             // do cliente), então NÃO se pode exigir login. A autenticação é feita
-            // validando o TID server-to-server na API da Rede. Sem TID não há como
-            // autenticar a chamada — rejeita (antes, um TID vazio fazia com que a
-            // checagem fosse simplesmente ignorada, permitindo webhook forgery).
-            if($tid === '') {
+            // validando o TID server-to-server na API da Rede. O callback de
+            // falha real da Rede pode chegar sem TID (returnCode 64,
+            // threeDSecure.returnCode 202): nesse caso a autenticação é pela
+            // reference persistida no checkout + assinatura do charge-time,
+            // sem chamar a API. O fluxo de sucesso continua exigindo TID.
+            $has_tid = ($tid !== '');
+            if (!$has_tid && $validation_type !== 'failure') {
                 return false;
             }
 
@@ -1120,8 +1123,16 @@ final class LknIntegrationRedeForWoocommerceWcEndpoint
             // checkout. Persistida em `_wc_rede_expected_reference` no instante
             // da cobrança. `hash_equals` evita comparação sensível a tempo.
             $expected_reference = $order->get_meta('_wc_rede_expected_reference');
+            $received_reference = sanitize_text_field($webhook_data['reference'] ?? '');
+
+            // Sem TID não há consulta à API: a reference persistida passa a
+            // ser obrigatória, senão o callback de falha aceitaria qualquer
+            // reference em pedido legado.
+            if (!$has_tid && empty($expected_reference)) {
+                return false;
+            }
+
             if (!empty($expected_reference)) {
-                $received_reference = sanitize_text_field($webhook_data['reference'] ?? '');
                 if (!hash_equals((string) $expected_reference, $received_reference)) {
                     return false;
                 }
@@ -1133,6 +1144,12 @@ final class LknIntegrationRedeForWoocommerceWcEndpoint
             // reescrever `_wc_rede_charge_amount` e o binding de valor não
             // valeria nada.
             $stored_signature = $order->get_meta('_wc_rede_charge_signature');
+
+            // Sem TID, a assinatura do charge-time também é obrigatória.
+            if (!$has_tid && empty($stored_signature)) {
+                return false;
+            }
+
             if (!empty($stored_signature)) {
                 $signed_reference = (string) $order->get_meta('_wc_rede_expected_reference');
                 $signed_amount = (int) $order->get_meta('_wc_rede_charge_amount');
@@ -1144,6 +1161,12 @@ final class LknIntegrationRedeForWoocommerceWcEndpoint
                 if (!hash_equals((string) $stored_signature, $computed_signature)) {
                     return false;
                 }
+            }
+
+            if (!$has_tid) {
+                // Callback de falha sem TID: já validado por gateway de cartão,
+                // status pending/failed, reference (hash_equals) e assinatura.
+                return true;
             }
 
             return $this->verify_transaction_with_rede_api($order, $tid, $webhook_data, $validation_type);
